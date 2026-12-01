@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T12:18:01.840589+00:00",
+  "fetched_at": "2026-12-01T00:02:36.032828+00:00",
   "opportunities": [
     {
       "notice_id": "69c567dbc7b04e79b55440786e61fd07",
@@ -24,6 +24,18 @@
       "naics_code": "541715",
       "link": "https://sam.gov/workspace/contract/opp/63f288acf69644c084d9daab7ae34a7e/view",
       "relevance_score": 40
+    },
+    {
+      "notice_id": "30fcfd0b2e8c4e9f8688a7cff0d3cd82",
+      "title": "Sources Sought Notice: Defense, Aerospace & Range Construction — Simplified Acquisition of Base Engineering Requirements (DARC SABER), Vandenberg Space Force Base, CA",
+      "agency": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.SPACE SYSTEMS COMMAND.FA4610 30 CONS PK",
+      "posted_date": "2026-11-30",
+      "response_deadline": "2026-12-16T12:00:00-08:00",
+      "notice_type": "Sources Sought",
+      "solicitation_number": "DARC-SABER",
+      "naics_code": "236220",
+      "link": "https://sam.gov/workspace/contract/opp/30fcfd0b2e8c4e9f8688a7cff0d3cd82/view",
+      "relevance_score": 35
     },
     {
       "notice_id": "2c490d2182554dc189d0366922cf3119",
@@ -62,6 +74,18 @@
       "relevance_score": 34
     },
     {
+      "notice_id": "6fdbdc3659434d6a8cc6aeb241c14246",
+      "title": "Cap Assemblies",
+      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
+      "posted_date": "2026-11-30",
+      "response_deadline": "2026-12-02T15:00:00-06:00",
+      "notice_type": "Solicitation",
+      "solicitation_number": "80NSSC27949255Q",
+      "naics_code": "339999",
+      "link": "https://sam.gov/workspace/contract/opp/6fdbdc3659434d6a8cc6aeb241c14246/view",
+      "relevance_score": 31
+    },
+    {
       "notice_id": "318e7d62afe946449c3ae7a0730dc069",
       "title": "Modeling the dynamics of the Earth’s natural and artificial radiation belts with the CIMI model",
       "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
@@ -71,30 +95,6 @@
       "solicitation_number": "80NSSC27949224Q",
       "naics_code": "611310",
       "link": "https://sam.gov/workspace/contract/opp/318e7d62afe946449c3ae7a0730dc069/view",
-      "relevance_score": 31
-    },
-    {
-      "notice_id": "0d066648ad374f69b192a8c73bf3f559",
-      "title": "Haskel Booster & Components",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
-      "posted_date": "2026-11-19",
-      "response_deadline": "2026-11-25T13:00:00-06:00",
-      "notice_type": "Combined Synopsis/Solicitation",
-      "solicitation_number": "80NSSC27949318Q",
-      "naics_code": "561210",
-      "link": "https://sam.gov/workspace/contract/opp/0d066648ad374f69b192a8c73bf3f559/view",
-      "relevance_score": 31
-    },
-    {
-      "notice_id": "463bbd94f0d54a878bcdc875e62f8e55",
-      "title": "Stock replenishment of valves for LH2 Pad B launch readiness.",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
-      "posted_date": "2026-11-18",
-      "response_deadline": "2026-11-24T15:00:00-06:00",
-      "notice_type": "Solicitation",
-      "solicitation_number": "80NSSC26949068Q",
-      "naics_code": "423840",
-      "link": "https://sam.gov/workspace/contract/opp/463bbd94f0d54a878bcdc875e62f8e55/view",
       "relevance_score": 31
     }
   ]
