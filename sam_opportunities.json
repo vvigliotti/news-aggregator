@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T00:02:36.032828+00:00",
+  "fetched_at": "2026-12-02T14:11:41.291553+00:00",
   "opportunities": [
     {
       "notice_id": "69c567dbc7b04e79b55440786e61fd07",
@@ -50,6 +50,18 @@
       "relevance_score": 35
     },
     {
+      "notice_id": "92ba791dc69b4f6aba4a38cd0293113e",
+      "title": "Venture-Class Acquisition of Dedicated and Rideshare (VADR) Launch Services",
+      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA KENNEDY SPACE CENTER",
+      "posted_date": "2026-12-01",
+      "response_deadline": "2026-12-23T16:00:00-05:00",
+      "notice_type": "Combined Synopsis/Solicitation",
+      "solicitation_number": "80KSC021R0034_On-Ramp_Issue02",
+      "naics_code": "481212",
+      "link": "https://sam.gov/workspace/contract/opp/92ba791dc69b4f6aba4a38cd0293113e/view",
+      "relevance_score": 34
+    },
+    {
       "notice_id": "b56c1ebfd7c346a7879529e643fe9b2d",
       "title": "EGS REPLENISHMENT OF TACKY MAT",
       "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
@@ -62,39 +74,27 @@
       "relevance_score": 34
     },
     {
-      "notice_id": "411819b0246f48b891a8a5167cc1ec5b",
-      "title": "Venture-Class Acquisition of Dedicated and Rideshare (VADR) Launch Services",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA KENNEDY SPACE CENTER",
-      "posted_date": "2026-11-13",
-      "response_deadline": "2026-12-23T16:00:00-05:00",
-      "notice_type": "Combined Synopsis/Solicitation",
-      "solicitation_number": "80KSC021R0034_On-Ramp_Issue02",
-      "naics_code": "481212",
-      "link": "https://sam.gov/workspace/contract/opp/411819b0246f48b891a8a5167cc1ec5b/view",
-      "relevance_score": 34
-    },
-    {
-      "notice_id": "6fdbdc3659434d6a8cc6aeb241c14246",
-      "title": "Cap Assemblies",
+      "notice_id": "e698c3c122ab469891d94aacab786eb2",
+      "title": "High temperature fatigue testing of metallic specimens.",
       "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
-      "posted_date": "2026-11-30",
-      "response_deadline": "2026-12-02T15:00:00-06:00",
-      "notice_type": "Solicitation",
-      "solicitation_number": "80NSSC27949255Q",
-      "naics_code": "339999",
-      "link": "https://sam.gov/workspace/contract/opp/6fdbdc3659434d6a8cc6aeb241c14246/view",
+      "posted_date": "2026-12-01",
+      "response_deadline": "2026-12-03T16:00:00-06:00",
+      "notice_type": "Special Notice",
+      "solicitation_number": "80NSSC27949610Q",
+      "naics_code": "541380",
+      "link": "https://sam.gov/workspace/contract/opp/e698c3c122ab469891d94aacab786eb2/view",
       "relevance_score": 31
     },
     {
-      "notice_id": "318e7d62afe946449c3ae7a0730dc069",
-      "title": "Modeling the dynamics of the Earth’s natural and artificial radiation belts with the CIMI model",
+      "notice_id": "0af4a616009d43098312aafcf94506f6",
+      "title": "Micro-KaSTLE purchase of additional Nightingale 1 communication system components. These components are machined aluminum and interface cables",
       "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
-      "posted_date": "2026-11-19",
-      "response_deadline": "2026-11-24T16:00:00-06:00",
+      "posted_date": "2026-12-01",
+      "response_deadline": "2027-12-04T13:00:00-06:00",
       "notice_type": "Special Notice",
-      "solicitation_number": "80NSSC27949224Q",
-      "naics_code": "611310",
-      "link": "https://sam.gov/workspace/contract/opp/318e7d62afe946449c3ae7a0730dc069/view",
+      "solicitation_number": "80NSSC27949376Q",
+      "naics_code": "334220",
+      "link": "https://sam.gov/workspace/contract/opp/0af4a616009d43098312aafcf94506f6/view",
       "relevance_score": 31
     }
   ]
