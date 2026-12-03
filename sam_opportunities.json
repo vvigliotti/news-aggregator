@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T14:11:41.291553+00:00",
+  "fetched_at": "2026-12-03T16:37:45.141320+00:00",
   "opportunities": [
     {
       "notice_id": "69c567dbc7b04e79b55440786e61fd07",
@@ -74,27 +74,27 @@
       "relevance_score": 34
     },
     {
-      "notice_id": "e698c3c122ab469891d94aacab786eb2",
-      "title": "High temperature fatigue testing of metallic specimens.",
+      "notice_id": "f60eec0de905475b9c91b8c1ac7ca629",
+      "title": "Stock replenishment of fittings used in various EGS systems.",
       "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
-      "posted_date": "2026-12-01",
-      "response_deadline": "2026-12-03T16:00:00-06:00",
-      "notice_type": "Special Notice",
-      "solicitation_number": "80NSSC27949610Q",
-      "naics_code": "541380",
-      "link": "https://sam.gov/workspace/contract/opp/e698c3c122ab469891d94aacab786eb2/view",
+      "posted_date": "2026-12-03",
+      "response_deadline": "2026-12-10T15:00:00-06:00",
+      "notice_type": "Solicitation",
+      "solicitation_number": "80NSSC27950128Q",
+      "naics_code": "423720",
+      "link": "https://sam.gov/workspace/contract/opp/f60eec0de905475b9c91b8c1ac7ca629/view",
       "relevance_score": 31
     },
     {
-      "notice_id": "0af4a616009d43098312aafcf94506f6",
-      "title": "Micro-KaSTLE purchase of additional Nightingale 1 communication system components. These components are machined aluminum and interface cables",
+      "notice_id": "97cae24d564846e59812512bbf9f5dce",
+      "title": "FLOWMETERS NEEDED TO FABRICATE 79K38783AMAAD005. EGS",
       "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
-      "posted_date": "2026-12-01",
-      "response_deadline": "2027-12-04T13:00:00-06:00",
-      "notice_type": "Special Notice",
-      "solicitation_number": "80NSSC27949376Q",
-      "naics_code": "334220",
-      "link": "https://sam.gov/workspace/contract/opp/0af4a616009d43098312aafcf94506f6/view",
+      "posted_date": "2026-12-03",
+      "response_deadline": "2026-12-10T15:00:00-06:00",
+      "notice_type": "Solicitation",
+      "solicitation_number": "80NSSC27950301Q",
+      "naics_code": "541513",
+      "link": "https://sam.gov/workspace/contract/opp/97cae24d564846e59812512bbf9f5dce/view",
       "relevance_score": 31
     }
   ]
