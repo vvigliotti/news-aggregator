@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T17:53:05.143640+00:00",
+  "fetched_at": "2026-12-05T23:25:36.837706+00:00",
   "opportunities": [
     {
       "notice_id": "69c567dbc7b04e79b55440786e61fd07",
@@ -74,6 +74,18 @@
       "relevance_score": 34
     },
     {
+      "notice_id": "afd974dd9be041a68f3c17994824e52b",
+      "title": "Western Water Initiative - Program Planning and External Engagement Support",
+      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
+      "posted_date": "2026-12-04",
+      "response_deadline": "2026-12-09T12:00:00-06:00",
+      "notice_type": "Special Notice",
+      "solicitation_number": "80NSSC27947707Q",
+      "naics_code": "541611",
+      "link": "https://sam.gov/workspace/contract/opp/afd974dd9be041a68f3c17994824e52b/view",
+      "relevance_score": 31
+    },
+    {
       "notice_id": "3dd47cf2f25142c0a4919e62cc4a817a",
       "title": "Innoflight Ground System Computers",
       "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
@@ -83,18 +95,6 @@
       "solicitation_number": "80NSSC27950322Q",
       "naics_code": "334220",
       "link": "https://sam.gov/workspace/contract/opp/3dd47cf2f25142c0a4919e62cc4a817a/view",
-      "relevance_score": 31
-    },
-    {
-      "notice_id": "f60eec0de905475b9c91b8c1ac7ca629",
-      "title": "Stock replenishment of fittings used in various EGS systems.",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
-      "posted_date": "2026-12-03",
-      "response_deadline": "2026-12-10T15:00:00-06:00",
-      "notice_type": "Solicitation",
-      "solicitation_number": "80NSSC27950128Q",
-      "naics_code": "423720",
-      "link": "https://sam.gov/workspace/contract/opp/f60eec0de905475b9c91b8c1ac7ca629/view",
       "relevance_score": 31
     }
   ]
