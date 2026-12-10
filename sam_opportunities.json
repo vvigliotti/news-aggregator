@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T13:37:18.887312+00:00",
+  "fetched_at": "2026-12-10T01:47:16.693780+00:00",
   "opportunities": [
     {
       "notice_id": "69c567dbc7b04e79b55440786e61fd07",
@@ -12,6 +12,18 @@
       "naics_code": "541513",
       "link": "https://sam.gov/workspace/contract/opp/69c567dbc7b04e79b55440786e61fd07/view",
       "relevance_score": 50
+    },
+    {
+      "notice_id": "5500b1b031ac48848647b29873f41279",
+      "title": "LEASE OF GOVERNMENT LAND AND FACILITIES FOR LAUNCH SUPPORT OPERATIONS CAPE CANAVERAL SPACE FORCE STATION",
+      "agency": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.SPACE SYSTEMS COMMAND.FA2521  45 CONS PK",
+      "posted_date": "2026-12-08",
+      "response_deadline": "2027-01-22T17:00:00-05:00",
+      "notice_type": "Sources Sought",
+      "solicitation_number": "CEI26178",
+      "naics_code": "531120",
+      "link": "https://sam.gov/workspace/contract/opp/5500b1b031ac48848647b29873f41279/view",
+      "relevance_score": 38
     },
     {
       "notice_id": "30fcfd0b2e8c4e9f8688a7cff0d3cd82",
@@ -50,6 +62,30 @@
       "relevance_score": 34
     },
     {
+      "notice_id": "4925382cd38e4a2f9432339d71ed92f4",
+      "title": "National Security Space Launch (NSSL) Phase 3 Lane 1 Fiscal Year (FY) 2027 On-Ramp DRAFT Request for Proposal (RFP)",
+      "agency": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.SPACE SYSTEMS COMMAND.PEO ASSURED ACCESS TO SPACE.FA8811 ASSRD ACSS TO SPC SSC/AAK-LA",
+      "posted_date": "2026-12-08",
+      "response_deadline": null,
+      "notice_type": "Special Notice",
+      "solicitation_number": "NSSLPH3LN1FY27ONRAMP_DRFP",
+      "naics_code": "481212",
+      "link": "https://sam.gov/workspace/contract/opp/4925382cd38e4a2f9432339d71ed92f4/view",
+      "relevance_score": 33
+    },
+    {
+      "notice_id": "5ca4fa5b68664ce8b0d7bb5f3ba1e7e5",
+      "title": "Earth Venture Orbital (EVO)-1 DRAFT Announcement of Opportunity",
+      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA HEADQUARTERS",
+      "posted_date": "2026-12-09",
+      "response_deadline": "2027-01-11T23:59:00-05:00",
+      "notice_type": "Special Notice",
+      "solicitation_number": "NNH27ZDA002J",
+      "naics_code": "54171",
+      "link": "https://sam.gov/workspace/contract/opp/5ca4fa5b68664ce8b0d7bb5f3ba1e7e5/view",
+      "relevance_score": 32
+    },
+    {
       "notice_id": "c72192591ba244d78e3a119a5f50cbe3",
       "title": "Mobile Launch Vehicle (MLV) Fabrication",
       "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA KENNEDY SPACE CENTER",
@@ -60,42 +96,6 @@
       "naics_code": "333120",
       "link": "https://sam.gov/workspace/contract/opp/c72192591ba244d78e3a119a5f50cbe3/view",
       "relevance_score": 32
-    },
-    {
-      "notice_id": "fc14b0d665ec4ad5ae7cd221cf70ab58",
-      "title": "REPLENISHMENT OF NASA INVENTORY (GREASE,INORG, KRYTOX 240AC, 2OZ.) IN SUPPORT OF EGS.",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
-      "posted_date": "2026-12-07",
-      "response_deadline": "2026-12-14T15:00:00-06:00",
-      "notice_type": "Solicitation",
-      "solicitation_number": "80NSSC27949594Q",
-      "naics_code": "334413",
-      "link": "https://sam.gov/workspace/contract/opp/fc14b0d665ec4ad5ae7cd221cf70ab58/view",
-      "relevance_score": 31
-    },
-    {
-      "notice_id": "d80073e46b704cac94835bb3ded13afb",
-      "title": "FLOWMETERS NEEDED TO FABRICATE 79K38783AMAAD005. EGS",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
-      "posted_date": "2026-12-07",
-      "response_deadline": "2026-12-10T15:00:00-06:00",
-      "notice_type": "Solicitation",
-      "solicitation_number": "80NSSC27950301Q",
-      "naics_code": "541513",
-      "link": "https://sam.gov/workspace/contract/opp/d80073e46b704cac94835bb3ded13afb/view",
-      "relevance_score": 31
-    },
-    {
-      "notice_id": "4dbcf4fbce744896965081cc198cb1a1",
-      "title": "Tape Required to support ICPSU Cable Taping Launch Damage (WO: 349973) as well as replenishment stock for tape used across multiple systems (see notes for full description of the tape)",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
-      "posted_date": "2026-12-07",
-      "response_deadline": "2026-12-14T15:00:00-06:00",
-      "notice_type": "Solicitation",
-      "solicitation_number": "80NSSC27949586Q",
-      "naics_code": "334413",
-      "link": "https://sam.gov/workspace/contract/opp/4dbcf4fbce744896965081cc198cb1a1/view",
-      "relevance_score": 31
     }
   ]
 }
