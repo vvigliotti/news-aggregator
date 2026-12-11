@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T01:47:16.693780+00:00",
+  "fetched_at": "2026-12-11T08:00:49.215234+00:00",
   "opportunities": [
     {
       "notice_id": "69c567dbc7b04e79b55440786e61fd07",
@@ -24,6 +24,18 @@
       "naics_code": "531120",
       "link": "https://sam.gov/workspace/contract/opp/5500b1b031ac48848647b29873f41279/view",
       "relevance_score": 38
+    },
+    {
+      "notice_id": "62f15cdea79c44e69f185967aeb0a83c",
+      "title": "National Security Space Launch (NSSL) Phase 3 Lane 2 Emergent Missions J&A",
+      "agency": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.SPACE SYSTEMS COMMAND.PEO ASSURED ACCESS TO SPACE.FA8811 ASSRD ACSS TO SPC SSC/AAK-LA",
+      "posted_date": "2026-12-10",
+      "response_deadline": null,
+      "notice_type": "Justification",
+      "solicitation_number": "JA2633",
+      "naics_code": "481212",
+      "link": "https://sam.gov/workspace/contract/opp/62f15cdea79c44e69f185967aeb0a83c/view",
+      "relevance_score": 36
     },
     {
       "notice_id": "30fcfd0b2e8c4e9f8688a7cff0d3cd82",
@@ -83,18 +95,6 @@
       "solicitation_number": "NNH27ZDA002J",
       "naics_code": "54171",
       "link": "https://sam.gov/workspace/contract/opp/5ca4fa5b68664ce8b0d7bb5f3ba1e7e5/view",
-      "relevance_score": 32
-    },
-    {
-      "notice_id": "c72192591ba244d78e3a119a5f50cbe3",
-      "title": "Mobile Launch Vehicle (MLV) Fabrication",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA KENNEDY SPACE CENTER",
-      "posted_date": "2026-12-07",
-      "response_deadline": "2027-01-04T14:00:00-05:00",
-      "notice_type": "Sources Sought",
-      "solicitation_number": "80KSC027Q0005_Sources_Sought_Notice",
-      "naics_code": "333120",
-      "link": "https://sam.gov/workspace/contract/opp/c72192591ba244d78e3a119a5f50cbe3/view",
       "relevance_score": 32
     }
   ]
