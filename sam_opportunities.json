@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T08:00:49.215234+00:00",
+  "fetched_at": "2026-12-12T15:56:43.367042+00:00",
   "opportunities": [
     {
       "notice_id": "69c567dbc7b04e79b55440786e61fd07",
@@ -62,6 +62,18 @@
       "relevance_score": 35
     },
     {
+      "notice_id": "4249aa698b3f46a585e79c29dc5e8e37",
+      "title": "NASA MSFC Castor 30B Motor for Space Launch System (SLS)",
+      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA MARSHALL SPACE FLIGHT CENTER",
+      "posted_date": "2026-12-12",
+      "response_deadline": "2026-12-27T09:00:00-06:00",
+      "notice_type": "Special Notice",
+      "solicitation_number": "80MSFC27P0003",
+      "naics_code": "336415",
+      "link": "https://sam.gov/workspace/contract/opp/4249aa698b3f46a585e79c29dc5e8e37/view",
+      "relevance_score": 34
+    },
+    {
       "notice_id": "9a627358af2346f1a68117f37ead0df6",
       "title": "Venture-Class Acquisition of Dedicated and Rideshare (VADR) Launch Services",
       "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA KENNEDY SPACE CENTER",
@@ -84,18 +96,6 @@
       "naics_code": "481212",
       "link": "https://sam.gov/workspace/contract/opp/4925382cd38e4a2f9432339d71ed92f4/view",
       "relevance_score": 33
-    },
-    {
-      "notice_id": "5ca4fa5b68664ce8b0d7bb5f3ba1e7e5",
-      "title": "Earth Venture Orbital (EVO)-1 DRAFT Announcement of Opportunity",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA HEADQUARTERS",
-      "posted_date": "2026-12-09",
-      "response_deadline": "2027-01-11T23:59:00-05:00",
-      "notice_type": "Special Notice",
-      "solicitation_number": "NNH27ZDA002J",
-      "naics_code": "54171",
-      "link": "https://sam.gov/workspace/contract/opp/5ca4fa5b68664ce8b0d7bb5f3ba1e7e5/view",
-      "relevance_score": 32
     }
   ]
 }
