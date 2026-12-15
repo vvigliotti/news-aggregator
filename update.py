@@ -68,50 +68,6 @@ source_links = {
     "NASA Watch": "https://nasawatch.com/",
 }
 
-# ---------- TEMPLATED IMAGE SELECTION (NO SCRAPING) ----------
-IMAGE_DIR = "images/"
-IMAGE_MAP = {
-    "default": IMAGE_DIR + "HeadlineLogo.png",
-    "breaking": IMAGE_DIR + "breaking.png",
-    "government": IMAGE_DIR + "government.png",
-    "launch": IMAGE_DIR + "launch.png",
-    "satellite": IMAGE_DIR + "satellite.png",
-    "science": IMAGE_DIR + "science.png",
-}
-
-# keyword sets (case-insensitive). order = priority
-PATTERNS = {
-    "breaking": re.compile(r"\b(breaking|urgent|alert)\b", re.I),
-    "government": re.compile(
-        r"\b(ussf|space\s*force|air\s*force|secretary\s+of|dod|department\s+of\s+defense|government|military|guardian[s]?)\b",
-        re.I,
-    ),
-    "launch": re.compile(r"\b(launch|launched|rocket|spacex|blue\s*origin|booster|falcon|starship)\b", re.I),
-    "satellite": re.compile(r"\b(satellite|payload|constellation|satcom|earth\s*observation)\b", re.I),
-    "science": re.compile(r"\b(science|scientist|discovered|discovery|nasa|research|telescope|observatory)\b", re.I),
-}
-
-# source “hints” if the title is ambiguous
-SOURCE_HINTS = {
-    "government": re.compile(r"(USSF|Space Force|Air & Space Forces|Defense News|Breaking Defense|DARPA)", re.I),
-    "science": re.compile(r"(NASA|Phys\.org|Tech Briefs|Ars Technica)", re.I),
-}
-
-def pick_image_for(title: str, source: str) -> str:
-    t = title or ""
-    s = source or ""
-    # 1) keyword priority
-    for key in ["breaking", "government", "launch", "satellite", "science"]:
-        if PATTERNS[key].search(t):
-            return IMAGE_MAP[key]
-    # 2) source hints
-    for key in ["government", "science"]:
-        if SOURCE_HINTS[key].search(source):
-            return IMAGE_MAP[key]
-    # 3) default
-    return IMAGE_MAP["default"]
-# -------------------------------------------------------------
-
 # NEW: Upcoming Launches fetcher (Launch Library 2 – The Space Devs)
 def fetch_upcoming_launches(limit=8, days_ahead=7):
     base = "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
@@ -657,8 +613,6 @@ for source, url in feeds.items():
             "title": entry.title,
             "link": entry.link,
             "timestamp": timestamp,
-            # 👇 image chosen purely from keywords/source (no scraping)
-            "image": pick_image_for(entry.title, source),
             "age": get_age_string(timestamp)
         })
 
