@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T22:00:37.440651+00:00",
+  "fetched_at": "2026-12-15T07:33:34.111520+00:00",
   "opportunities": [
     {
       "notice_id": "69c567dbc7b04e79b55440786e61fd07",
@@ -62,6 +62,18 @@
       "relevance_score": 35
     },
     {
+      "notice_id": "5eb58d0fcdcb4dc7899228c4bea40df3",
+      "title": "Venture-Class Acquisition of Dedicated and Rideshare (VADR) Launch Services",
+      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA KENNEDY SPACE CENTER",
+      "posted_date": "2026-12-14",
+      "response_deadline": "2026-12-23T16:00:00-05:00",
+      "notice_type": "Combined Synopsis/Solicitation",
+      "solicitation_number": "80KSC021R0034_On-Ramp_Issue02",
+      "naics_code": "481212",
+      "link": "https://sam.gov/workspace/contract/opp/5eb58d0fcdcb4dc7899228c4bea40df3/view",
+      "relevance_score": 34
+    },
+    {
       "notice_id": "4249aa698b3f46a585e79c29dc5e8e37",
       "title": "NASA MSFC Castor 30B Motor for Space Launch System (SLS)",
       "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA MARSHALL SPACE FLIGHT CENTER",
@@ -71,18 +83,6 @@
       "solicitation_number": "80MSFC27P0003",
       "naics_code": "336415",
       "link": "https://sam.gov/workspace/contract/opp/4249aa698b3f46a585e79c29dc5e8e37/view",
-      "relevance_score": 34
-    },
-    {
-      "notice_id": "9a627358af2346f1a68117f37ead0df6",
-      "title": "Venture-Class Acquisition of Dedicated and Rideshare (VADR) Launch Services",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA KENNEDY SPACE CENTER",
-      "posted_date": "2026-12-07",
-      "response_deadline": "2026-12-23T16:00:00-05:00",
-      "notice_type": "Combined Synopsis/Solicitation",
-      "solicitation_number": "80KSC021R0034_On-Ramp_Issue02",
-      "naics_code": "481212",
-      "link": "https://sam.gov/workspace/contract/opp/9a627358af2346f1a68117f37ead0df6/view",
       "relevance_score": 34
     },
     {
