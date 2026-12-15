@@ -221,6 +221,13 @@
   <h1>🚀 SPACE HEADLINES</h1>
   <p style="text-align:center" id="datetime"></p>
 
+  
+<p id="refresh-status" style="text-align:center; font-size:0.8rem; color:gray; margin-top:-10px;">
+  <span id="refresh-dot" style="color:gray;">●</span>
+  Last refreshed: <time id="last-refreshed" datetime="">Pending update</time>
+</p>
+
+
   <nav class="site-nav" aria-label="Primary navigation">
     <a href="/about.html">About</a>
     <span class="separator">|</span>
@@ -699,10 +706,44 @@ AI-generated summary of today's collected headlines. Read the original articles 
   </footer>
 
 
-  <script>
-    const now = new Date();
-    document.getElementById("datetime").textContent = now.toLocaleString();
-    document.getElementById("copyright-year").textContent = now.getFullYear();
-  </script>
+
+<script>
+  const now = new Date();
+  document.getElementById("datetime").textContent = now.toLocaleString();
+  document.getElementById("copyright-year").textContent = now.getFullYear();
+
+  function updateRefreshStatus() {
+    const timestamp = document.getElementById("last-refreshed");
+    const dot = document.getElementById("refresh-dot");
+    const refreshed = new Date(timestamp.getAttribute("datetime"));
+
+    if (isNaN(refreshed.getTime())) return;
+
+    timestamp.textContent = refreshed.toLocaleString("en-US", {
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+      hour: "numeric",
+      minute: "2-digit",
+      timeZoneName: "short"
+    });
+
+    const age = (Date.now() - refreshed.getTime()) / 60000;
+
+    if (age < 15) {
+      dot.style.color = "#22c55e";
+      dot.title = "Updates operational";
+    } else if (age < 30) {
+      dot.style.color = "#f59e0b";
+      dot.title = "Updates delayed";
+    } else {
+      dot.style.color = "#ef4444";
+      dot.title = "Updates overdue";
+    }
+  }
+
+  updateRefreshStatus();
+  setInterval(updateRefreshStatus, 60000);
+</script>
 </body>
 </html>
