@@ -728,3 +728,25 @@ a:focus-visible {
   }
 
 }
+
+/* Mobile launch calendar date fix */
+@media (max-width: 600px) {
+  .launch-date {
+    min-width: 44px;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .launch-date strong {
+    font-size: 1.25rem;
+    line-height: 1.2;
+    white-space: nowrap;
+    word-break: normal;
+    overflow-wrap: normal;
+  }
+
+  .launch-date span {
+    font-size: 0.65rem;
+    white-space: nowrap;
+  }
+}
