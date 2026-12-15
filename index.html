@@ -221,8 +221,41 @@
 </head>
 <body>
   <button onclick="document.body.classList.toggle('dark-mode')" style="float:right">Toggle Dark Mode</button>
-  <h1>🚀 SPACE HEADLINES</h1>
-  <p style="text-align:center" id="datetime"></p>
+<header class="brand-header">
+
+  <svg class="brand-orbit"
+       viewBox="0 0 64 64"
+       aria-hidden="true">
+
+    <circle cx="32" cy="32" r="16"
+            fill="#72b5ff" opacity="0.12"/>
+
+    <circle cx="32" cy="32" r="13"
+            fill="none"
+            stroke="#72b5ff"
+            stroke-width="1.8"/>
+
+    <ellipse cx="32" cy="32"
+             rx="29" ry="8"
+             transform="rotate(-32 32 32)"
+             fill="none"
+             stroke="#a8cfff"
+             stroke-width="1.8"/>
+
+    <circle cx="56" cy="17" r="3"
+            fill="#e9effb"/>
+
+  </svg>
+
+  <h1 class="brand-title">SPACE<span>HEADLINES</span></h1>
+
+  <p class="brand-tagline">
+    Your window into the space domain
+  </p>
+
+  <p id="datetime"></p>
+
+</header>
 
   
 <p id="refresh-status" style="text-align:center; font-size:0.8rem; color:gray; margin-top:-10px;">
