@@ -68,50 +68,6 @@ source_links = {
     "NASA Watch": "https://nasawatch.com/",
 }
 
-# ---------- TEMPLATED IMAGE SELECTION (NO SCRAPING) ----------
-IMAGE_DIR = "images/"
-IMAGE_MAP = {
-    "default": IMAGE_DIR + "HeadlineLogo.png",
-    "breaking": IMAGE_DIR + "breaking.png",
-    "government": IMAGE_DIR + "government.png",
-    "launch": IMAGE_DIR + "launch.png",
-    "satellite": IMAGE_DIR + "satellite.png",
-    "science": IMAGE_DIR + "science.png",
-}
-
-# keyword sets (case-insensitive). order = priority
-PATTERNS = {
-    "breaking": re.compile(r"\b(breaking|urgent|alert)\b", re.I),
-    "government": re.compile(
-        r"\b(ussf|space\s*force|air\s*force|secretary\s+of|dod|department\s+of\s+defense|government|military|guardian[s]?)\b",
-        re.I,
-    ),
-    "launch": re.compile(r"\b(launch|launched|rocket|spacex|blue\s*origin|booster|falcon|starship)\b", re.I),
-    "satellite": re.compile(r"\b(satellite|payload|constellation|satcom|earth\s*observation)\b", re.I),
-    "science": re.compile(r"\b(science|scientist|discovered|discovery|nasa|research|telescope|observatory)\b", re.I),
-}
-
-# source “hints” if the title is ambiguous
-SOURCE_HINTS = {
-    "government": re.compile(r"(USSF|Space Force|Air & Space Forces|Defense News|Breaking Defense|DARPA)", re.I),
-    "science": re.compile(r"(NASA|Phys\.org|Tech Briefs|Ars Technica)", re.I),
-}
-
-def pick_image_for(title: str, source: str) -> str:
-    t = title or ""
-    s = source or ""
-    # 1) keyword priority
-    for key in ["breaking", "government", "launch", "satellite", "science"]:
-        if PATTERNS[key].search(t):
-            return IMAGE_MAP[key]
-    # 2) source hints
-    for key in ["government", "science"]:
-        if SOURCE_HINTS[key].search(source):
-            return IMAGE_MAP[key]
-    # 3) default
-    return IMAGE_MAP["default"]
-# -------------------------------------------------------------
-
 # NEW: Upcoming Launches fetcher (Launch Library 2 – The Space Devs)
 def fetch_upcoming_launches(limit=8, days_ahead=7):
     base = "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
@@ -657,8 +613,6 @@ for source, url in feeds.items():
             "title": entry.title,
             "link": entry.link,
             "timestamp": timestamp,
-            # 👇 image chosen purely from keywords/source (no scraping)
-            "image": pick_image_for(entry.title, source),
             "age": get_age_string(timestamp)
         })
 
@@ -895,31 +849,18 @@ sources = {}
 for item in remaining:
     sources.setdefault(item["source"], []).append(item)
 
-# 🔁 Top image (already selected by picker)
-fallback_image = IMAGE_MAP["default"]
-image_url = top_story["image"] if (top_story and top_story["image"]) else fallback_image
-
-# ⏱️ Recent class = < 2 hours
-is_recent = (datetime.now(timezone.utc) - top_story["timestamp"]).total_seconds() < 7200 if top_story else False
-top_class = "recent" if is_recent else ""
-
-# 📌 Top Story Block
+# Featured story (text only)
 top_html = ""
 if top_story:
-    top_html = f'''
-<div class="top-story {top_class}" style="text-align: center;">
-  <a href="{top_story["link"]}" target="_blank" style="display: inline-block;">
-    <img src="{image_url}" alt="Top image"
-         style="display: block; max-width: 720px; width: 100%; height: auto; max-height: 300px; object-fit: cover; border-radius: 6px;">
-  </a>
-  <div style="margin-top: 0.5rem;">
-    <a href="{top_story["link"]}" target="_blank" style="text-decoration: none;">
-      {top_story["title"]}
-    </a>
-  </div>
-  <div class="source">{top_story["source"]} – {top_story["age"]}</div>
-</div>
-'''
+    top_class = "recent" if (datetime.now(timezone.utc) - top_story["timestamp"]).total_seconds() < 7200 else ""
+    link = html_lib.escape(top_story["link"], quote=True)
+    title = html_lib.escape(top_story["title"])
+    source = html_lib.escape(top_story["source"])
+    age = html_lib.escape(top_story["age"])
+    top_html = f'''<div class="top-story {top_class}">
+      <div class="featured-title"><a href="{link}" target="_blank" rel="noopener noreferrer">{title}</a></div>
+      <div class="source featured-meta"><span>{source} — {age}</span><a class="featured-read" href="{link}" target="_blank" rel="noopener noreferrer">Read article &#8599;</a></div>
+    </div>'''
 
 # NEW: fetch upcoming launches (safe fail)
 try:
@@ -953,143 +894,54 @@ for source in feeds.keys():
         section_html += '</div></div>'
         sections.append(section_html)
 
-# NEW: Append right-most column for Upcoming Launches
-if upcoming_launches:
-    rows = []
+# Close the news grid before rendering dedicated dashboards.
+sections.append('</div>')
+sections.append('<div class="intelligence-grid">')
 
-    for l in upcoming_launches:
-        rows.append(f'''
-        <div class="headline">
-          <strong>{l["when"]}</strong> — {l["name"]}
-          <div class="source" style="margin-top:2px;">
-            {l["provider"]} • {l["pad"]}{(" — " + l["loc"]) if l["loc"] else ""}
-          </div>
-        </div>
-        ''')
+def esc(value):
+    return html_lib.escape(str(value or ""), quote=True)
 
-    credit = '''
-    <div class="source" style="margin-top:6px;">
-      Data:
-      <a href="https://thespacedevs.com/"
-         target="_blank"
-         rel="noopener noreferrer">
-        Launch Library 2 (The Space Devs)
-      </a>
-    </div>
-    '''
+rows = []
+for launch in upcoming_launches:
+    try:
+        dt = datetime.strptime(launch["when"], "%b %d, %Y %H:%M UTC")
+        month, day, clock = dt.strftime("%b"), dt.strftime("%d"), dt.strftime("%H:%M UTC")
+    except (ValueError, KeyError):
+        month, day, clock = "", "—", launch.get("when", "TBD")
+    location = " — ".join(filter(None, [launch.get("pad"), launch.get("loc")]))
+    rows.append(f'''<div class="intel-row launch-row">
+      <div class="launch-date"><span>{esc(month)}</span><strong>{esc(day)}</strong></div>
+      <div class="intel-details"><div class="intel-title">{esc(launch.get("name"))}</div>
+      <div class="intel-meta">{esc(launch.get("provider"))} · {esc(clock)}</div>
+      <div class="intel-meta">{esc(location)}</div></div></div>''')
+launch_content = "".join(rows) or '<p class="intel-meta">No launch schedule available at this refresh.</p>'
+sections.append(f'''<div class="intel-panel launch-panel">
+  <div class="intel-header"><span class="intel-kicker">NEXT 7 DAYS</span><h2>Upcoming Launches</h2></div>
+  {launch_content}
+  <div class="intel-credit">Data: <a href="https://thespacedevs.com/" target="_blank" rel="noopener noreferrer">Launch Library 2 (The Space Devs)</a></div>
+</div>''')
 
-    launches_column_html = f'''
-    <div class="column">
-      <div class="section">
-        <h2>
-          <a href="https://thespacedevs.com/"
-             target="_blank"
-             rel="noopener noreferrer">
-            Upcoming Launches (next 7 days)
-          </a>
-        </h2>
-
-        {''.join(rows)}
-        {credit}
-      </div>
-    </div>
-    '''
-
-    sections.append(launches_column_html)
-
-# NEW: Append Space Acquisition Watch column
-if sam_opportunities:
-    sam_rows = []
-
-    for opportunity in sam_opportunities:
-        safe_title = html_lib.escape(
-            opportunity.get("title") or "Untitled opportunity"
-        )
-
-        short_agency = format_sam_agency(
-            opportunity.get("agency")
-        )
-
-        safe_agency = html_lib.escape(short_agency)
-
-        safe_notice_type = html_lib.escape(
-            opportunity.get("notice_type") or "Opportunity"
-        )
-
-        safe_link = html_lib.escape(
-            opportunity.get("link")
-            or "https://sam.gov/search/?index=opp",
-            quote=True,
-        )
-
-        safe_deadline = html_lib.escape(
-            format_sam_date(
-                opportunity.get("response_deadline")
-            )
-        )
-
-        solicitation_number = opportunity.get(
-            "solicitation_number"
-        )
-
-        metadata_parts = [
-            safe_agency,
-            safe_notice_type,
-            f"Due: {safe_deadline}",
-        ]
-
-        if solicitation_number:
-            metadata_parts.append(
-                "Solicitation: "
-                + html_lib.escape(
-                    str(solicitation_number)
-                )
-            )
-
-        metadata_html = " • ".join(metadata_parts)
-
-        sam_rows.append(f'''
-        <div class="headline">
-          <a href="{safe_link}"
-             target="_blank"
-             rel="noopener noreferrer">
-            {safe_title}
-          </a>
-          <span>({metadata_html})</span>
-        </div>
-        ''')
-
-    sam_credit = '''
-    <div class="source" style="margin-top:8px;">
-      Source:
-      <a href="https://sam.gov/search/?index=opp"
-         target="_blank"
-         rel="noopener noreferrer">
-        SAM.gov
-      </a>.
-      Verify all requirements and deadlines in the official notice.
-    </div>
-    '''
-
-    sam_column_html = f'''
-    <div class="column">
-      <div class="section">
-        <h2>
-          <a href="https://sam.gov/search/?index=opp"
-             target="_blank"
-             rel="noopener noreferrer">
-            Space Acquisition Watch
-          </a>
-        </h2>
-
-        {''.join(sam_rows)}
-        {sam_credit}
-      </div>
-    </div>
-    '''
-
-    sections.append(sam_column_html)
-
+sam_rows = []
+for opportunity in sam_opportunities:
+    title = esc(opportunity.get("title") or "Untitled opportunity")
+    agency = esc(format_sam_agency(opportunity.get("agency")))
+    notice = esc(opportunity.get("notice_type") or "Opportunity")
+    link = esc(opportunity.get("link") or "https://sam.gov/search/?index=opp")
+    deadline = esc(format_sam_date(opportunity.get("response_deadline")))
+    solicitation = opportunity.get("solicitation_number")
+    solicitation_html = f'<div class="intel-meta">Solicitation: {esc(solicitation)}</div>' if solicitation else ""
+    sam_rows.append(f'''<div class="intel-row acquisition-row">
+      <span class="notice-type">{notice}</span>
+      <a class="intel-title" href="{link}" target="_blank" rel="noopener noreferrer">{title}</a>
+      <div class="intel-meta">{agency}</div>
+      <div class="intel-meta">Due: {deadline}</div>{solicitation_html}
+    </div>''')
+sam_content = "".join(sam_rows) or '<p class="intel-meta">No opportunities available at this refresh.</p>'
+sections.append(f'''<div class="intel-panel acquisition-panel">
+  <div class="intel-header"><span class="intel-kicker">GOVERNMENT OPPORTUNITIES</span><h2>Space Acquisition Watch</h2></div>
+  {sam_content}
+  <div class="intel-credit">Source: <a href="https://sam.gov/search/?index=opp" target="_blank" rel="noopener noreferrer">SAM.gov</a>. Verify all requirements and deadlines in the official notice.</div>
+</div>''')
 sections.append('</div>')
 
 # 🔧 Inject into index.html

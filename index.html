@@ -192,6 +192,9 @@
 
 </style>
 
+<!-- SpaceHeadlines Modern Dark Theme -->
+<link rel="stylesheet" href="modern.css">
+
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0ZJXSLFMH"></script>
 <script>
@@ -218,13 +221,46 @@
 </head>
 <body>
   <button onclick="document.body.classList.toggle('dark-mode')" style="float:right">Toggle Dark Mode</button>
-  <h1>🚀 SPACE HEADLINES</h1>
-  <p style="text-align:center" id="datetime"></p>
+<header class="brand-header">
+
+  <svg class="brand-orbit"
+       viewBox="0 0 64 64"
+       aria-hidden="true">
+
+    <circle cx="32" cy="32" r="16"
+            fill="#72b5ff" opacity="0.12"/>
+
+    <circle cx="32" cy="32" r="13"
+            fill="none"
+            stroke="#72b5ff"
+            stroke-width="1.8"/>
+
+    <ellipse cx="32" cy="32"
+             rx="29" ry="8"
+             transform="rotate(-32 32 32)"
+             fill="none"
+             stroke="#a8cfff"
+             stroke-width="1.8"/>
+
+    <circle cx="56" cy="17" r="3"
+            fill="#e9effb"/>
+
+  </svg>
+
+  <h1 class="brand-title">SPACE<span>HEADLINES</span></h1>
+
+  <p class="brand-tagline">
+    Your window into the space domain
+  </p>
+
+  <p id="datetime"></p>
+
+</header>
 
   
 <p id="refresh-status" style="text-align:center; font-size:0.8rem; color:gray; margin-top:-10px;">
   <span id="refresh-dot" style="color:gray;">●</span>
-  Last refreshed: <time id="last-refreshed" datetime="2026-12-15T22:32:21+00:00">Dec 15, 2026 22:32 UTC</time>
+  Last refreshed: <time id="last-refreshed" datetime="2026-12-15T22:36:57+00:00">Dec 15, 2026 22:36 UTC</time>
 </p>
 
 
@@ -290,20 +326,10 @@ AI-generated summary of today's collected headlines. Read the original articles 
 
 </section>
 
-
-<div class="top-story recent" style="text-align: center;">
-  <a href="https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/" target="_blank" style="display: inline-block;">
-    <img src="images/government.png" alt="Top image"
-         style="display: block; max-width: 720px; width: 100%; height: auto; max-height: 300px; object-fit: cover; border-radius: 6px;">
-  </a>
-  <div style="margin-top: 0.5rem;">
-    <a href="https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/" target="_blank" style="text-decoration: none;">
-      House scuttles rule to advance $1.1T defense policy bill
-    </a>
-  </div>
-  <div class="source">Breaking Defense – about 11m ago</div>
-</div>
-<div class="columns">
+<div class="top-story recent">
+      <div class="featured-title"><a href="https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/" target="_blank" rel="noopener noreferrer">House scuttles rule to advance $1.1T defense policy bill</a></div>
+      <div class="source featured-meta"><span>Breaking Defense — about 15m ago</span><a class="featured-read" href="https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/" target="_blank" rel="noopener noreferrer">Read article &#8599;</a></div>
+    </div><div class="columns">
 <div class="column"><div class="section"><h2><a href="https://breakingdefense.com" target="_blank">Breaking Defense</a></h2>
             <div class="headline recent">
               <a href="https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future/" target="_blank">Estonian defense plan delays ballistic missile push, outlines CV90 future</a>
@@ -322,7 +348,7 @@ AI-generated summary of today's collected headlines. Read the original articles 
             
             <div class="headline ">
               <a href="https://breakingdefense.com/2026/12/laneves-army-chief-nomination-hits-senate-roadblock-amid-bipartisan-concerns/" target="_blank">LaNeve’s Army Chief nomination hits Senate roadblock amid bipartisan concerns</a>
-              <span>(about 4h ago)</span>
+              <span>(about 5h ago)</span>
             </div>
             
             <div class="headline ">
@@ -348,12 +374,12 @@ AI-generated summary of today's collected headlines. Read the original articles 
 <div class="column"><div class="section"><h2><a href="https://www.airandspaceforces.com" target="_blank">Air & Space Forces</a></h2>
             <div class="headline recent">
               <a href="https://www.airandspaceforces.com/air-force-wants-de-bogging-kit-for-air-crew-recovery-of-c-130s/" target="_blank">Air Force Wants Special Kit to Rescue C-130s Stuck in Mud</a>
-              <span>(about 14m ago)</span>
+              <span>(about 19m ago)</span>
             </div>
             
             <div class="headline ">
               <a href="https://www.airandspaceforces.com/air-force-seeks-ai-agents-to-unify-air-and-missile-defense-data/" target="_blank">Air Force Seeks AI Agents to Unify Air and Missile Defense Data for AOCs</a>
-              <span>(about 3h ago)</span>
+              <span>(about 4h ago)</span>
             </div>
             
             <div class="headline ">
@@ -389,7 +415,7 @@ AI-generated summary of today's collected headlines. Read the original articles 
 <div class="column"><div class="section"><h2><a href="https://payloadspace.com" target="_blank">Payload</a></h2>
             <div class="headline recent">
               <a href="https://payloadspace.com/building-at-the-extremes-manufacturing-for-a-new-era-of-spaceflight/" target="_blank">Building at the Extremes: Manufacturing for a New Era of Spaceflight</a>
-              <span>(about 12m ago)</span>
+              <span>(about 17m ago)</span>
             </div>
             
             <div class="headline ">
@@ -502,7 +528,7 @@ AI-generated summary of today's collected headlines. Read the original articles 
 <div class="column"><div class="section"><h2><a href="https://phys.org/space-news/" target="_blank">Phys.org - Space</a></h2>
             <div class="headline recent">
               <a href="https://phys.org/news/2026-12-hubble-reveals-darker-side-star.html" target="_blank">Hubble reveals the darker side of star formation</a>
-              <span>(about 52m ago)</span>
+              <span>(about 56m ago)</span>
             </div>
             
             <div class="headline ">
@@ -527,7 +553,7 @@ AI-generated summary of today's collected headlines. Read the original articles 
             
             <div class="headline ">
               <a href="https://phys.org/news/2026-12-stone-amino-acids-titan.html" target="_blank">Stepping stone to amino acids discovered on Titan</a>
-              <span>(about 12h ago)</span>
+              <span>(about 13h ago)</span>
             </div>
             
             <div class="headline ">
@@ -543,7 +569,7 @@ AI-generated summary of today's collected headlines. Read the original articles 
 <div class="column"><div class="section"><h2><a href="https://www.space.com/news" target="_blank">Space.com</a></h2>
             <div class="headline recent">
               <a href="https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life" target="_blank">A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life</a>
-              <span>(about 32m ago)</span>
+              <span>(about 36m ago)</span>
             </div>
             
             <div class="headline ">
@@ -592,185 +618,90 @@ AI-generated summary of today's collected headlines. Read the original articles 
               <span>(about 23h ago)</span>
             </div>
             </div></div>
-
-    <div class="column">
-      <div class="section">
-        <h2>
-          <a href="https://thespacedevs.com/"
-             target="_blank"
-             rel="noopener noreferrer">
-            Upcoming Launches (next 7 days)
-          </a>
-        </h2>
-
-        
-        <div class="headline">
-          <strong>Dec 16, 2026 03:11 UTC</strong> — Kinetica 1 | Unknown Payload
-          <div class="source" style="margin-top:2px;">
-            CAS Space • Yellow Sea (launch location 6) — Haiyang Oriental Spaceport
-          </div>
-        </div>
-        
-        <div class="headline">
-          <strong>Dec 16, 2026 17:30 UTC</strong> — HASTE | Blizzard
-          <div class="source" style="margin-top:2px;">
-            Rocket Lab • Rocket Lab Launch Complex 2 (Launch Area 0 C) — Wallops Flight Facility, Virginia, USA
-          </div>
-        </div>
-        
-        <div class="headline">
-          <strong>Dec 17, 2026 02:21 UTC</strong> — Falcon 9 Block 5 | USSF-491
-          <div class="source" style="margin-top:2px;">
-            SpaceX • Space Launch Complex 4E — Vandenberg SFB, CA, USA
-          </div>
-        </div>
-        
-        <div class="headline">
-          <strong>Dec 18, 2026 00:36 UTC</strong> — Ariane 62 | Metop-SG B1
-          <div class="source" style="margin-top:2px;">
-            Arianespace • Ariane Launch Area 4 — Guiana Space Centre, French Guiana
-          </div>
-        </div>
-        
-        <div class="headline">
-          <strong>Dec 18, 2026 17:04 UTC</strong> — Long March 6A | Unknown Payload
-          <div class="source" style="margin-top:2px;">
-            China Aerospace Science and Technology Corporation • Launch Complex 9A — Taiyuan Satellite Launch Center, People's Republic of China
-          </div>
-        </div>
-        
-        <div class="headline">
-          <strong>Dec 19, 2026 08:53 UTC</strong> — Falcon 9 Block 5 | Amazon Leo (LF-04)
-          <div class="source" style="margin-top:2px;">
-            SpaceX • Space Launch Complex 40 — Cape Canaveral SFS, FL, USA
-          </div>
-        </div>
-        
-        <div class="headline">
-          <strong>Dec 19, 2026 16:35 UTC</strong> — Falcon 9 Block 5 | Starlink Group 15-21
-          <div class="source" style="margin-top:2px;">
-            SpaceX • Space Launch Complex 4E — Vandenberg SFB, CA, USA
-          </div>
-        </div>
-        
-        <div class="headline">
-          <strong>Dec 20, 2026 21:00 UTC</strong> — Starship | Starlink Group 31-3 (Starship Flight 16)
-          <div class="source" style="margin-top:2px;">
-            SpaceX • Orbital Launch Pad 2 — SpaceX Starbase, TX, USA
-          </div>
-        </div>
-        
-        
-    <div class="source" style="margin-top:6px;">
-      Data:
-      <a href="https://thespacedevs.com/"
-         target="_blank"
-         rel="noopener noreferrer">
-        Launch Library 2 (The Space Devs)
-      </a>
+</div>
+<div class="intelligence-grid">
+<div class="intel-panel launch-panel">
+  <div class="intel-header"><span class="intel-kicker">NEXT 7 DAYS</span><h2>Upcoming Launches</h2></div>
+  <div class="intel-row launch-row">
+      <div class="launch-date"><span>Dec</span><strong>16</strong></div>
+      <div class="intel-details"><div class="intel-title">Kinetica 1 | Unknown Payload</div>
+      <div class="intel-meta">CAS Space · 03:11 UTC</div>
+      <div class="intel-meta">Yellow Sea (launch location 6) — Haiyang Oriental Spaceport</div></div></div><div class="intel-row launch-row">
+      <div class="launch-date"><span>Dec</span><strong>16</strong></div>
+      <div class="intel-details"><div class="intel-title">HASTE | Blizzard</div>
+      <div class="intel-meta">Rocket Lab · 17:30 UTC</div>
+      <div class="intel-meta">Rocket Lab Launch Complex 2 (Launch Area 0 C) — Wallops Flight Facility, Virginia, USA</div></div></div><div class="intel-row launch-row">
+      <div class="launch-date"><span>Dec</span><strong>17</strong></div>
+      <div class="intel-details"><div class="intel-title">Falcon 9 Block 5 | USSF-491</div>
+      <div class="intel-meta">SpaceX · 02:21 UTC</div>
+      <div class="intel-meta">Space Launch Complex 4E — Vandenberg SFB, CA, USA</div></div></div><div class="intel-row launch-row">
+      <div class="launch-date"><span>Dec</span><strong>18</strong></div>
+      <div class="intel-details"><div class="intel-title">Ariane 62 | Metop-SG B1</div>
+      <div class="intel-meta">Arianespace · 00:36 UTC</div>
+      <div class="intel-meta">Ariane Launch Area 4 — Guiana Space Centre, French Guiana</div></div></div><div class="intel-row launch-row">
+      <div class="launch-date"><span>Dec</span><strong>18</strong></div>
+      <div class="intel-details"><div class="intel-title">Long March 6A | Unknown Payload</div>
+      <div class="intel-meta">China Aerospace Science and Technology Corporation · 17:04 UTC</div>
+      <div class="intel-meta">Launch Complex 9A — Taiyuan Satellite Launch Center, People&#x27;s Republic of China</div></div></div><div class="intel-row launch-row">
+      <div class="launch-date"><span>Dec</span><strong>19</strong></div>
+      <div class="intel-details"><div class="intel-title">Falcon 9 Block 5 | Amazon Leo (LF-04)</div>
+      <div class="intel-meta">SpaceX · 08:53 UTC</div>
+      <div class="intel-meta">Space Launch Complex 40 — Cape Canaveral SFS, FL, USA</div></div></div><div class="intel-row launch-row">
+      <div class="launch-date"><span>Dec</span><strong>19</strong></div>
+      <div class="intel-details"><div class="intel-title">Falcon 9 Block 5 | Starlink Group 15-21</div>
+      <div class="intel-meta">SpaceX · 16:35 UTC</div>
+      <div class="intel-meta">Space Launch Complex 4E — Vandenberg SFB, CA, USA</div></div></div><div class="intel-row launch-row">
+      <div class="launch-date"><span>Dec</span><strong>20</strong></div>
+      <div class="intel-details"><div class="intel-title">Starship | Starlink Group 31-3 (Starship Flight 16)</div>
+      <div class="intel-meta">SpaceX · 21:00 UTC</div>
+      <div class="intel-meta">Orbital Launch Pad 2 — SpaceX Starbase, TX, USA</div></div></div>
+  <div class="intel-credit">Data: <a href="https://thespacedevs.com/" target="_blank" rel="noopener noreferrer">Launch Library 2 (The Space Devs)</a></div>
+</div>
+<div class="intel-panel acquisition-panel">
+  <div class="intel-header"><span class="intel-kicker">GOVERNMENT OPPORTUNITIES</span><h2>Space Acquisition Watch</h2></div>
+  <div class="intel-row acquisition-row">
+      <span class="notice-type">Justification</span>
+      <a class="intel-title" href="https://sam.gov/workspace/contract/opp/69c567dbc7b04e79b55440786e61fd07/view" target="_blank" rel="noopener noreferrer">Continued sustainment and enhancement of the Nuclear Command, Control, and Communications (NC3) Missile Warning and Legacy Space Command (LSC2) missions. Contractor personnel shall have a secure, reliable System Integration Lab (SIL/SCIF)</a>
+      <div class="intel-meta">Fa8723  SSC Bck-Co</div>
+      <div class="intel-meta">Due: Not listed</div><div class="intel-meta">Solicitation: JustificationApproval2613</div>
+    </div><div class="intel-row acquisition-row">
+      <span class="notice-type">Sources Sought</span>
+      <a class="intel-title" href="https://sam.gov/workspace/contract/opp/5500b1b031ac48848647b29873f41279/view" target="_blank" rel="noopener noreferrer">LEASE OF GOVERNMENT LAND AND FACILITIES FOR LAUNCH SUPPORT OPERATIONS CAPE CANAVERAL SPACE FORCE STATION</a>
+      <div class="intel-meta">Fa2521  45 Cons Pk</div>
+      <div class="intel-meta">Due: Jan 22, 2027</div><div class="intel-meta">Solicitation: CEI26178</div>
+    </div><div class="intel-row acquisition-row">
+      <span class="notice-type">Justification</span>
+      <a class="intel-title" href="https://sam.gov/workspace/contract/opp/62f15cdea79c44e69f185967aeb0a83c/view" target="_blank" rel="noopener noreferrer">National Security Space Launch (NSSL) Phase 3 Lane 2 Emergent Missions J&amp;A</a>
+      <div class="intel-meta">Fa8811 Assrd Acss To Spc SSC/Aak-La</div>
+      <div class="intel-meta">Due: Not listed</div><div class="intel-meta">Solicitation: JA2633</div>
+    </div><div class="intel-row acquisition-row">
+      <span class="notice-type">Sources Sought</span>
+      <a class="intel-title" href="https://sam.gov/workspace/contract/opp/30fcfd0b2e8c4e9f8688a7cff0d3cd82/view" target="_blank" rel="noopener noreferrer">Sources Sought Notice: Defense, Aerospace &amp; Range Construction — Simplified Acquisition of Base Engineering Requirements (DARC SABER), Vandenberg Space Force Base, CA</a>
+      <div class="intel-meta">Fa4610 30 Cons Pk</div>
+      <div class="intel-meta">Due: Dec 16, 2026</div><div class="intel-meta">Solicitation: DARC-SABER</div>
+    </div><div class="intel-row acquisition-row">
+      <span class="notice-type">Special Notice</span>
+      <a class="intel-title" href="https://sam.gov/workspace/contract/opp/2c490d2182554dc189d0366922cf3119/view" target="_blank" rel="noopener noreferrer">NASA Announces Ka-Band Satellite Relay Awards for Space Communications</a>
+      <div class="intel-meta">National Aeronautics And Space Administration</div>
+      <div class="intel-meta">Due: Not listed</div><div class="intel-meta">Solicitation: 80MSFC26R0006</div>
+    </div><div class="intel-row acquisition-row">
+      <span class="notice-type">Combined Synopsis/Solicitation</span>
+      <a class="intel-title" href="https://sam.gov/workspace/contract/opp/5eb58d0fcdcb4dc7899228c4bea40df3/view" target="_blank" rel="noopener noreferrer">Venture-Class Acquisition of Dedicated and Rideshare (VADR) Launch Services</a>
+      <div class="intel-meta">NASA Kennedy Space Center</div>
+      <div class="intel-meta">Due: Dec 23, 2026</div><div class="intel-meta">Solicitation: 80KSC021R0034_On-Ramp_Issue02</div>
+    </div><div class="intel-row acquisition-row">
+      <span class="notice-type">Special Notice</span>
+      <a class="intel-title" href="https://sam.gov/workspace/contract/opp/4249aa698b3f46a585e79c29dc5e8e37/view" target="_blank" rel="noopener noreferrer">NASA MSFC Castor 30B Motor for Space Launch System (SLS)</a>
+      <div class="intel-meta">NASA Marshall Space Flight Center</div>
+      <div class="intel-meta">Due: Dec 27, 2026</div><div class="intel-meta">Solicitation: 80MSFC27P0003</div>
+    </div><div class="intel-row acquisition-row">
+      <span class="notice-type">Special Notice</span>
+      <a class="intel-title" href="https://sam.gov/workspace/contract/opp/4925382cd38e4a2f9432339d71ed92f4/view" target="_blank" rel="noopener noreferrer">National Security Space Launch (NSSL) Phase 3 Lane 1 Fiscal Year (FY) 2027 On-Ramp DRAFT Request for Proposal (RFP)</a>
+      <div class="intel-meta">Fa8811 Assrd Acss To Spc SSC/Aak-La</div>
+      <div class="intel-meta">Due: Not listed</div><div class="intel-meta">Solicitation: NSSLPH3LN1FY27ONRAMP_DRFP</div>
     </div>
-    
-      </div>
-    </div>
-    
-
-    <div class="column">
-      <div class="section">
-        <h2>
-          <a href="https://sam.gov/search/?index=opp"
-             target="_blank"
-             rel="noopener noreferrer">
-            Space Acquisition Watch
-          </a>
-        </h2>
-
-        
-        <div class="headline">
-          <a href="https://sam.gov/workspace/contract/opp/69c567dbc7b04e79b55440786e61fd07/view"
-             target="_blank"
-             rel="noopener noreferrer">
-            Continued sustainment and enhancement of the Nuclear Command, Control, and Communications (NC3) Missile Warning and Legacy Space Command (LSC2) missions. Contractor personnel shall have a secure, reliable System Integration Lab (SIL/SCIF)
-          </a>
-          <span>(Fa8723  SSC Bck-Co • Justification • Due: Not listed • Solicitation: JustificationApproval2613)</span>
-        </div>
-        
-        <div class="headline">
-          <a href="https://sam.gov/workspace/contract/opp/5500b1b031ac48848647b29873f41279/view"
-             target="_blank"
-             rel="noopener noreferrer">
-            LEASE OF GOVERNMENT LAND AND FACILITIES FOR LAUNCH SUPPORT OPERATIONS CAPE CANAVERAL SPACE FORCE STATION
-          </a>
-          <span>(Fa2521  45 Cons Pk • Sources Sought • Due: Jan 22, 2027 • Solicitation: CEI26178)</span>
-        </div>
-        
-        <div class="headline">
-          <a href="https://sam.gov/workspace/contract/opp/62f15cdea79c44e69f185967aeb0a83c/view"
-             target="_blank"
-             rel="noopener noreferrer">
-            National Security Space Launch (NSSL) Phase 3 Lane 2 Emergent Missions J&amp;A
-          </a>
-          <span>(Fa8811 Assrd Acss To Spc SSC/Aak-La • Justification • Due: Not listed • Solicitation: JA2633)</span>
-        </div>
-        
-        <div class="headline">
-          <a href="https://sam.gov/workspace/contract/opp/30fcfd0b2e8c4e9f8688a7cff0d3cd82/view"
-             target="_blank"
-             rel="noopener noreferrer">
-            Sources Sought Notice: Defense, Aerospace &amp; Range Construction — Simplified Acquisition of Base Engineering Requirements (DARC SABER), Vandenberg Space Force Base, CA
-          </a>
-          <span>(Fa4610 30 Cons Pk • Sources Sought • Due: Dec 16, 2026 • Solicitation: DARC-SABER)</span>
-        </div>
-        
-        <div class="headline">
-          <a href="https://sam.gov/workspace/contract/opp/2c490d2182554dc189d0366922cf3119/view"
-             target="_blank"
-             rel="noopener noreferrer">
-            NASA Announces Ka-Band Satellite Relay Awards for Space Communications
-          </a>
-          <span>(National Aeronautics And Space Administration • Special Notice • Due: Not listed • Solicitation: 80MSFC26R0006)</span>
-        </div>
-        
-        <div class="headline">
-          <a href="https://sam.gov/workspace/contract/opp/5eb58d0fcdcb4dc7899228c4bea40df3/view"
-             target="_blank"
-             rel="noopener noreferrer">
-            Venture-Class Acquisition of Dedicated and Rideshare (VADR) Launch Services
-          </a>
-          <span>(NASA Kennedy Space Center • Combined Synopsis/Solicitation • Due: Dec 23, 2026 • Solicitation: 80KSC021R0034_On-Ramp_Issue02)</span>
-        </div>
-        
-        <div class="headline">
-          <a href="https://sam.gov/workspace/contract/opp/4249aa698b3f46a585e79c29dc5e8e37/view"
-             target="_blank"
-             rel="noopener noreferrer">
-            NASA MSFC Castor 30B Motor for Space Launch System (SLS)
-          </a>
-          <span>(NASA Marshall Space Flight Center • Special Notice • Due: Dec 27, 2026 • Solicitation: 80MSFC27P0003)</span>
-        </div>
-        
-        <div class="headline">
-          <a href="https://sam.gov/workspace/contract/opp/4925382cd38e4a2f9432339d71ed92f4/view"
-             target="_blank"
-             rel="noopener noreferrer">
-            National Security Space Launch (NSSL) Phase 3 Lane 1 Fiscal Year (FY) 2027 On-Ramp DRAFT Request for Proposal (RFP)
-          </a>
-          <span>(Fa8811 Assrd Acss To Spc SSC/Aak-La • Special Notice • Due: Not listed • Solicitation: NSSLPH3LN1FY27ONRAMP_DRFP)</span>
-        </div>
-        
-        
-    <div class="source" style="margin-top:8px;">
-      Source:
-      <a href="https://sam.gov/search/?index=opp"
-         target="_blank"
-         rel="noopener noreferrer">
-        SAM.gov
-      </a>.
-      Verify all requirements and deadlines in the official notice.
-    </div>
-    
-      </div>
-    </div>
-    
+  <div class="intel-credit">Source: <a href="https://sam.gov/search/?index=opp" target="_blank" rel="noopener noreferrer">SAM.gov</a>. Verify all requirements and deadlines in the official notice.</div>
+</div>
 </div>
 <!-- END HEADLINES -->
 

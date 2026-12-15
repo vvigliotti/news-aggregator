@@ -11,117 +11,51 @@
   <link rel="canonical" href="https://spaceheadlines.com/privacy.html">
   <meta name="robots" content="index,follow">
   <style>
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
-      margin: 0;
-      padding: 1rem;
-      background-color: white;
-      color: black;
-      line-height: 1.7;
-    }
-
-    .page-shell {
-      max-width: 900px;
-      margin: 0 auto;
-    }
-
-    .page-header {
-      text-align: center;
-      margin-bottom: 2rem;
-    }
-
-    .site-title {
-      margin-bottom: 0.35rem;
-    }
-
-    .site-title a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .site-nav {
-      margin-top: 0.65rem;
-      font-size: 0.95rem;
-    }
-
-    .site-nav a,
-    .site-footer a {
-      color: inherit;
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .site-nav a:hover,
-    .site-footer a:hover,
-    main a:hover {
-      text-decoration: underline;
-    }
-
-    .separator {
-      margin: 0 0.55rem;
-      color: gray;
-    }
-
-    main {
-      max-width: 780px;
-      margin: 0 auto;
-    }
-
-    h1, h2 {
-      line-height: 1.25;
-    }
-
-    h1 {
-      text-align: center;
-    }
-
-    h2 {
-      margin-top: 2rem;
-      border-bottom: 2px solid #000;
-      padding-bottom: 0.25rem;
-    }
-
-    main a {
-      color: #1f4e79;
-    }
-
-    .info-box {
-      margin: 1.5rem 0;
-      padding: 1.1rem 1.25rem;
-      background: #f8f9fb;
-      border: 1px solid #d9e2ec;
-      border-left: 6px solid #1f4e79;
-      border-radius: 8px;
-    }
-
-    .updated {
-      text-align: center;
-      color: gray;
-      font-size: 0.9rem;
-    }
-
-    .site-footer {
-      max-width: 900px;
-      margin: 3rem auto 0;
-      padding: 1.25rem 0 0.5rem;
-      border-top: 1px solid #d9d9d9;
-      text-align: center;
-      color: gray;
-      font-size: 0.9rem;
-    }
-
-    .copyright {
-      margin-top: 0.75rem;
-      font-size: 0.8rem;
-    }
-
+    :root {color-scheme:dark;--bg:#080f1e;--panel:#111d30;--border:#263750;--text:#e9effb;--muted:#a8bbd3;--accent:#72b5ff;}
+    * {box-sizing:border-box;}
+    body {margin:0;padding:clamp(16px,4vw,36px);background:radial-gradient(ellipse at 50% 0,#193858 0,transparent 650px),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.75;min-height:100vh;}
+    .page-shell {max-width:1050px;margin:auto;}
+    .page-header {text-align:center;margin-bottom:28px;}
+    .brand-link {display:inline-block;text-decoration:none;color:var(--text);}
+    .brand-orbit {display:block;width:64px;height:64px;margin:0 auto 8px;filter:drop-shadow(0 0 12px #72b5ff40);transition:transform .35s ease;}
+    .brand-title {display:block;font-size:clamp(1.65rem,5vw,3.5rem);font-weight:850;letter-spacing:-.055em;line-height:1.1;}
+    .brand-title span {color:var(--accent);}
+    .brand-tagline {font-size:clamp(.58rem,1.5vw,.8rem);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:12px 0 16px;}
+    .site-nav,.site-footer>div:first-child {display:flex;justify-content:center;flex-wrap:wrap;gap:8px 18px;}
+    .site-nav a,.site-footer a {display:inline-block;color:var(--muted);text-decoration:none;font-size:.9rem;transition:color .18s,transform .18s;}
+    .site-nav a[aria-current="page"] {color:var(--accent);font-weight:700;}
+    .separator {display:none;}
+    main {max-width:900px;margin:auto;padding:clamp(20px,4vw,42px);background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--accent);border-radius:16px;box-shadow:0 12px 32px #0003;overflow-wrap:anywhere;}
+    main h1 {font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2;letter-spacing:-.035em;margin:0 0 24px;}
+    main h2 {font-size:1.25rem;line-height:1.35;margin:32px 0 12px;padding-bottom:10px;border-bottom:1px solid var(--border);color:var(--accent);}
+    main p {margin:0 0 18px;}
+    main p:last-child {margin-bottom:0;}
+    main li {margin-bottom:12px;}
+    main ul {padding-left:24px;}
+    main a {color:var(--accent);text-underline-offset:3px;}
+    .info-box {margin:24px 0;padding:20px;background:#172b45;border:1px solid #345578;border-left:3px solid var(--accent);border-radius:10px;}
+    .updated {color:var(--muted);font-size:.85rem;}
+    .site-footer {margin:36px auto 0;padding:20px 0;border-top:1px solid var(--border);text-align:center;color:var(--muted);font-size:.85rem;}
+    .copyright {margin-top:12px;font-size:.8rem;}
+    a:focus-visible {outline:2px solid var(--accent);outline-offset:4px;border-radius:3px;}
+    @media(hover:hover) and (pointer:fine) {.brand-link:hover .brand-orbit {transform:rotate(-12deg) scale(1.08);} .site-nav a:hover,.site-footer a:hover {color:var(--accent);transform:translateY(-2px);} main a:hover {color:#b7d9ff;}}
+    @media(max-width:650px) {.brand-orbit{width:48px;height:48px;}.brand-tagline{letter-spacing:.13em;}.site-nav,.site-footer>div:first-child{gap:8px 12px;}}
+    @media(prefers-reduced-motion:reduce) {*,*::before,*::after{transition:none!important;animation:none!important;}}
   </style>
 </head>
 <body>
   <div class="page-shell">
     <header class="page-header">
-      <h1 class="site-title"><a href="/">🚀 SPACE HEADLINES</a></h1>
+      <a class="brand-link" href="/" aria-label="Space Headlines home">
+        <svg class="brand-orbit" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="16" fill="#72b5ff" opacity="0.12"/>
+          <circle cx="32" cy="32" r="13" fill="none" stroke="#72b5ff" stroke-width="1.8"/>
+          <ellipse cx="32" cy="32" rx="29" ry="8" transform="rotate(-32 32 32)" fill="none" stroke="#a8cfff" stroke-width="1.8"/>
+          <circle cx="56" cy="17" r="3" fill="#e9effb"/>
+        </svg>
+        <span class="brand-title">SPACE<span>HEADLINES</span></span>
+      </a>
+      <p class="brand-tagline">Your window into the space domain</p>
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="/">Home</a>
         <span class="separator">|</span>
@@ -129,7 +63,7 @@
         <span class="separator">|</span>
         <a href="/contact.html">Contact</a>
         <span class="separator">|</span>
-        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/privacy.html" aria-current="page">Privacy Policy</a>
       </nav>
     </header>
 
