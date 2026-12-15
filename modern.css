@@ -336,3 +336,68 @@ a:focus-visible {
   }
 
 }
+
+/* ========================================
+   MODERN SPACEHEADLINES BRANDING
+   ======================================== */
+
+.brand-header {
+  text-align: center;
+  padding: 8px 0 0;
+}
+
+.brand-orbit {
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 8px;
+  filter: drop-shadow(0 0 12px #72b5ff40);
+  transition: transform 0.35s ease;
+}
+
+.brand-title {
+  font-size: clamp(1.65rem, 5vw, 3.5rem);
+  font-weight: 850;
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+  margin: 0;
+  color: var(--text);
+}
+
+.brand-title span {
+  color: var(--accent);
+}
+
+.brand-tagline {
+  font-size: clamp(0.58rem, 1.5vw, 0.8rem);
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 12px 0 16px;
+}
+
+.brand-header #datetime {
+  display: none;
+}
+
+.site-nav {
+  margin: 16px 0 26px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .brand-orbit:hover {
+    transform: rotate(-12deg) scale(1.08);
+  }
+}
+
+@media (max-width: 650px) {
+  .brand-orbit {
+    width: 48px;
+    height: 48px;
+  }
+
+  .brand-tagline {
+    letter-spacing: 0.13em;
+  }
+}
