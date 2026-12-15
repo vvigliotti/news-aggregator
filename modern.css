@@ -401,3 +401,71 @@ a:focus-visible {
     letter-spacing: 0.13em;
   }
 }
+
+
+/* ========================================
+   FEATURED HEADLINE
+   ======================================== */
+
+.top-story,
+.top-story.recent {
+  position: relative;
+  max-width: 1050px;
+  margin: 0 auto 28px;
+  padding: clamp(22px, 4vw, 36px);
+  background: linear-gradient(
+    135deg,
+    #172b45,
+    #111d30
+  );
+  border: 1px solid #345578;
+  border-radius: 16px;
+  text-align: left !important;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.top-story > a:has(img) {
+  display: none !important;
+}
+
+.top-story::before {
+  content: '\25CF  TOP HEADLINE';
+  display: block;
+  color: #ff8993;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.15em;
+  margin-bottom: 16px;
+}
+
+.top-story > div:not(.source) a {
+  display: block;
+  font-size: clamp(1.5rem, 3vw, 2.3rem);
+  font-weight: 750;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  color: var(--text) !important;
+}
+
+.top-story .source {
+  font-size: 0.85rem;
+  font-weight: 500;
+  font-style: normal;
+  color: var(--muted);
+  margin-top: 18px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .top-story:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    box-shadow: 0 10px 35px #72b5ff15;
+  }
+
+  .top-story > div:not(.source) a:hover {
+    color: var(--accent) !important;
+  }
+}
