@@ -469,3 +469,262 @@ a:focus-visible {
     color: var(--accent) !important;
   }
 }
+
+
+/* ========================================
+   FEATURED STORY METADATA
+   ======================================== */
+
+.featured-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.top-story .featured-read {
+  color: var(--accent) !important;
+  font-size: 0.85rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+/* ========================================
+   SPACE INTELLIGENCE DASHBOARDS
+   ======================================== */
+
+.intelligence-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 22px;
+  margin: 32px 0;
+}
+
+.intel-panel {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--intel-border);
+  border-radius: 16px;
+  background: var(--intel-background);
+  box-shadow: 0 8px 28px #0003;
+  overflow-wrap: anywhere;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Launch Schedule Color Palette */
+
+.launch-panel {
+  --intel-accent: #72b5ff;
+  --intel-border: #345578;
+  --intel-muted: #a8bbd3;
+  --intel-background: linear-gradient(
+    145deg, #142840, #111d30
+  );
+  --intel-highlight: #72b5ff12;
+}
+
+/* Acquisition Watch Color Palette */
+
+.acquisition-panel {
+  --intel-accent: #6ee7b7;
+  --intel-border: #30554c;
+  --intel-muted: #a8c5bb;
+  --intel-background: linear-gradient(
+    145deg, #15332e, #101f20
+  );
+  --intel-highlight: #6ee7b712;
+}
+
+/* Dashboard Headers */
+
+.intel-header {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--intel-border);
+}
+
+.intel-header h2 {
+  color: var(--text);
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  letter-spacing: -0.025em;
+  border: 0;
+  margin: 5px 0 0;
+  padding: 0;
+}
+
+.intel-kicker {
+  color: var(--intel-accent);
+  font-size: 0.7rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+}
+
+.launch-panel .intel-header::before {
+  content: '\1F680';
+  display: block;
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.acquisition-panel .intel-header::before {
+  content: '\1F4BC';
+  display: block;
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+/* Dashboard Entries */
+
+.intel-row {
+  padding: 18px 8px;
+  border-bottom: 1px solid var(--intel-border);
+  border-radius: 6px;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.intel-title {
+  display: block;
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 650;
+  line-height: 1.45;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+.intel-meta {
+  color: var(--intel-muted);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.intel-details {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Calendar-Style Launch Date Tiles */
+
+.launch-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.launch-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 58px;
+  min-height: 66px;
+  padding: 8px;
+  background: #1c3654;
+  border: 1px solid #345578;
+  border-radius: 10px;
+}
+
+.launch-date span {
+  color: #72b5ff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.launch-date strong {
+  color: #e9effb;
+  font-size: 1.65rem;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+/* Acquisition Opportunity Type Labels */
+
+.notice-type {
+  display: inline-block;
+  padding: 4px 9px;
+  margin-bottom: 9px;
+  border: 1px solid #30554c;
+  border-radius: 5px;
+  background: #1c3b33;
+  color: #6ee7b7;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+/* Data Source Attribution */
+
+.intel-credit {
+  padding-top: 18px;
+  color: var(--intel-muted);
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+.intel-credit a {
+  color: var(--intel-accent);
+}
+
+/* Interactive Dashboard Animations */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .intel-panel:hover {
+    transform: translateY(-3px);
+    border-color: var(--intel-accent);
+    box-shadow: 0 12px 32px #0005;
+  }
+
+  .intel-row:hover {
+    transform: translateX(3px);
+    background: var(--intel-highlight);
+  }
+
+  .intel-row a:hover {
+    color: var(--intel-accent);
+  }
+
+  .featured-read:hover {
+    transform: translateX(3px);
+  }
+
+}
+
+/* Responsive Dashboard Layout */
+
+@media (max-width: 800px) {
+
+  .intelligence-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .intel-panel {
+    padding: 18px;
+  }
+
+  .launch-date {
+    width: 48px;
+    min-height: 58px;
+  }
+
+  .launch-row {
+    gap: 12px;
+  }
+
+}
