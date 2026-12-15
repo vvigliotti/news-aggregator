@@ -1244,17 +1244,48 @@ def ensure_seo_non_destructive(doc: str) -> str:
 html = ensure_seo_non_destructive(html)
 # ---------------- END SAFE HEAD + GA + SEO --------------------
 
+
 start = html.find("<!-- START HEADLINES -->")
 end = html.find("<!-- END HEADLINES -->")
 
-if start != -1 and end != -1:
-    new_content = '<!-- START HEADLINES -->\n' + daily_summary_html + '\n' + top_html + "\n".join(sections) + '\n<!-- END HEADLINES -->'    
-    updated_html = html[:start] + new_content + html[end + len("<!-- END HEADLINES -->"):]
+if start != -1 and end > start:
+    new_content = (
+        '<!-- START HEADLINES -->\n'
+        + daily_summary_html
+        + '\n'
+        + top_html
+        + "\n".join(sections)
+        + '\n<!-- END HEADLINES -->'
+    )
+
+    updated_html = (
+        html[:start]
+        + new_content
+        + html[end + len("<!-- END HEADLINES -->"):]
+    )
+
+    # Record the latest completed headline refresh.
+    refreshed_at = datetime.now(timezone.utc)
+    refresh_iso = refreshed_at.isoformat(timespec="seconds")
+    refresh_display = refreshed_at.strftime("%b %d, %Y %H:%M UTC")
+
+    updated_html = re.sub(
+        r'<time id="last-refreshed"[^>]*>.*?</time>',
+        f'<time id="last-refreshed" datetime="{refresh_iso}">'
+        f'{refresh_display}</time>',
+        updated_html,
+        count=1,
+        flags=re.DOTALL
+    )
+
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(updated_html)
+
     print("✅ Headlines updated successfully.")
+    print(f"✅ Last refreshed: {refresh_iso}")
+
 else:
-    # At least persist head updates so SEO/GA are kept even if markers are missing
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(html)
+
     print("❗ Injection markers not found. Wrote head (SEO/GA) updates only.")
