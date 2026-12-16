@@ -1,5 +1,62 @@
 {
-  "fetched_at": null,
-  "attempted_at": null,
-  "launches": []
+  "fetched_at": "2026-12-16T21:12:42.540861+00:00",
+  "attempted_at": "2026-12-16T21:12:42.540861+00:00",
+  "launches": [
+    {
+      "name": "Falcon 9 Block 5 | USSF-491",
+      "when": "Dec 17, 2026 02:21 UTC",
+      "provider": "SpaceX",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "name": "Ariane 62 | Metop-SG B1",
+      "when": "Dec 18, 2026 00:36 UTC",
+      "provider": "Arianespace",
+      "pad": "Ariane Launch Area 4",
+      "loc": "Guiana Space Centre, French Guiana"
+    },
+    {
+      "name": "Long March 6A | Unknown Payload",
+      "when": "Dec 18, 2026 17:04 UTC",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "pad": "Launch Complex 9A",
+      "loc": "Taiyuan Satellite Launch Center, People's Republic of China"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+      "when": "Dec 19, 2026 08:53 UTC",
+      "provider": "SpaceX",
+      "pad": "Space Launch Complex 40",
+      "loc": "Cape Canaveral SFS, FL, USA"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "when": "Dec 19, 2026 16:35 UTC",
+      "provider": "SpaceX",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "when": "Dec 20, 2026 21:00 UTC",
+      "provider": "SpaceX",
+      "pad": "Orbital Launch Pad 2",
+      "loc": "SpaceX Starbase, TX, USA"
+    },
+    {
+      "name": "Long March 8A | SatNet LEO Group TBD?",
+      "when": "Dec 20, 2026 23:00 UTC",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "pad": "Commercial LC-1",
+      "loc": "Wenchang Space Launch Site, People's Republic of China"
+    },
+    {
+      "name": "Electron | LOXSAT 1",
+      "when": "Dec 21, 2026 01:45 UTC",
+      "provider": "Rocket Lab",
+      "pad": "Unknown Pad",
+      "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+    }
+  ]
 }
