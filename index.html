@@ -819,7 +819,10 @@ AI-generated summary of today's collected headlines. Read the original articles 
   }
   try { active = sessionStorage.getItem('spaceheadlines-dashboard') || ''; } catch (_) {}
   select(active);
-  wrapper.addEventListener('keydown', event => {
+  document.addEventListener('click', event => {
+    if (active && !wrapper.contains(event.target)) select('');
+  });
+  document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && active) {
       const button = buttons[keys.indexOf(active)];
       select('');
