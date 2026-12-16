@@ -764,13 +764,6 @@ a:focus-visible {
 .dashboard-switcher .intelligence-grid { display: block; margin: 12px 0 0; }
 .dashboard-switcher [hidden] { display: none !important; }
 .dashboard-switcher .intel-panel { max-height: min(65vh, 650px); overflow-y: auto; overscroll-behavior: auto; animation: dashboard-reveal .2s ease-out; }
-@media (max-width: 768px) {
-    .dashboard-switcher .intel-panel {
-        -webkit-overflow-scrolling: auto;
-        overscroll-behavior-y: auto;
-        touch-action: pan-y;
-    }
-}
 .dashboard-switcher .intel-panel:hover { transform: none; }
 @keyframes dashboard-reveal { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
 .launch-date { white-space: nowrap; overflow-wrap: normal; word-break: normal; }
