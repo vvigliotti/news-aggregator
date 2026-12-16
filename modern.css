@@ -763,7 +763,7 @@ a:focus-visible {
 .dashboard-toggle[aria-expanded="true"] .dashboard-arrow { transform: rotate(180deg); }
 .dashboard-switcher .intelligence-grid { display: block; margin: 12px 0 0; }
 .dashboard-switcher [hidden] { display: none !important; }
-.dashboard-switcher .intel-panel { max-height: min(65vh, 650px); overflow-y: auto; overscroll-behavior: auto; animation: dashboard-reveal .2s ease-out; }
+.dashboard-switcher .intel-panel { max-height: min(65vh, 650px); overflow-y: auto; overscroll-behavior: contain; animation: dashboard-reveal .2s ease-out; }
 .dashboard-switcher .intel-panel:hover { transform: none; }
 @keyframes dashboard-reveal { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
 .launch-date { white-space: nowrap; overflow-wrap: normal; word-break: normal; }
