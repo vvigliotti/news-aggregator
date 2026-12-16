@@ -113,6 +113,76 @@ def fetch_upcoming_launches(limit=8, days_ahead=7):
     return launches[:limit]
 
 
+LAUNCH_CACHE_FILE = "launch_schedule.json"
+
+
+def get_cached_launches(limit=8, days_ahead=7):
+    now = datetime.now(timezone.utc)
+    cache = {}
+
+    try:
+        with open(LAUNCH_CACHE_FILE, "r", encoding="utf-8") as f:
+            cache = json.load(f)
+        if not isinstance(cache, dict):
+            cache = {}
+    except (OSError, ValueError):
+        cache = {}
+
+    launches = cache.get("launches", [])
+
+    def is_recent(value, minutes):
+        try:
+            age = now - datetime.fromisoformat(value)
+            return timedelta(0) <= age < timedelta(minutes=minutes)
+        except (TypeError, ValueError):
+            return False
+
+    if is_recent(cache.get("fetched_at"), 60):
+        print("ℹ️ Reusing cached launch schedule.")
+
+    elif is_recent(cache.get("attempted_at"), 15):
+        print("ℹ️ Launch API retry pending. Using cache.")
+
+    else:
+        cache["attempted_at"] = now.isoformat()
+
+        try:
+            launches = fetch_upcoming_launches(
+                limit=limit,
+                days_ahead=days_ahead
+            )
+            cache["launches"] = launches
+            cache["fetched_at"] = now.isoformat()
+            print("✅ Launch schedule refreshed.")
+
+        except Exception as error:
+            print(f"⚠️ Launch API failed: {error}")
+            print("ℹ️ Retaining previous launch schedule.")
+
+        try:
+            temporary_file = LAUNCH_CACHE_FILE + ".tmp"
+            with open(temporary_file, "w", encoding="utf-8") as f:
+                json.dump(cache, f, indent=2, ensure_ascii=False)
+            os.replace(temporary_file, LAUNCH_CACHE_FILE)
+        except OSError as error:
+            print(f"⚠️ Launch cache write failed: {error}")
+
+    upcoming = []
+
+    for launch in launches:
+        try:
+            dt = datetime.strptime(
+                launch["when"], "%b %d, %Y %H:%M UTC"
+            ).replace(tzinfo=timezone.utc)
+
+            if now <= dt <= now + timedelta(days=days_ahead):
+                upcoming.append(launch)
+
+        except (ValueError, KeyError, TypeError):
+            continue
+
+    return upcoming[:limit]
+
 # ============================================================
 # SAM.GOV — SPACE ACQUISITION WATCH
 # Pulls targeted agency/title searches, then applies a broad
@@ -864,7 +934,7 @@ if top_story:
 
 # NEW: fetch upcoming launches (safe fail)
 try:
-    upcoming_launches = fetch_upcoming_launches(
+    upcoming_launches = get_cached_launches(
         limit=8,
         days_ahead=7
     )
