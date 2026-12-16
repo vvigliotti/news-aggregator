@@ -260,7 +260,7 @@
   
 <p id="refresh-status" style="text-align:center; font-size:0.8rem; color:gray; margin-top:-10px;">
   <span id="refresh-dot" style="color:gray;">●</span>
-  Last refreshed: <time id="last-refreshed" datetime="2026-12-16T18:56:12+00:00">Dec 16, 2026 18:56 UTC</time>
+  Last refreshed: <time id="last-refreshed" datetime="2026-12-16T18:51:22+00:00">Dec 16, 2026 18:51 UTC</time>
 </p>
 
 
@@ -328,7 +328,7 @@ AI-generated summary of today's collected headlines. Read the original articles 
 
 <div class="top-story recent">
       <div class="featured-title"><a href="https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028" target="_blank" rel="noopener noreferrer">A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028</a></div>
-      <div class="source featured-meta"><span>Space.com — about 30m ago</span><a class="featured-read" href="https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028" target="_blank" rel="noopener noreferrer">Read article &#8599;</a></div>
+      <div class="source featured-meta"><span>Space.com — about 25m ago</span><a class="featured-read" href="https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028" target="_blank" rel="noopener noreferrer">Read article &#8599;</a></div>
     </div><div class="columns">
 <div class="column"><div class="section"><h2><a href="https://spacenews.com" target="_blank">SpaceNews</a></h2>
             <div class="headline ">
@@ -580,7 +580,7 @@ AI-generated summary of today's collected headlines. Read the original articles 
 <div class="column"><div class="section"><h2><a href="https://www.space.com/news" target="_blank">Space.com</a></h2>
             <div class="headline recent">
               <a href="https://www.space.com/space-exploration/satellites/war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-command-says" target="_blank">'War in space is not inevitable' despite weapons in orbit, head of US Space Command says</a>
-              <span>(about 56m ago)</span>
+              <span>(about 51m ago)</span>
             </div>
             
             <div class="headline recent">
@@ -778,6 +778,60 @@ AI-generated summary of today's collected headlines. Read the original articles 
 
   updateRefreshStatus();
   setInterval(updateRefreshStatus, 60000);
+</script>
+<script>
+(() => {
+  const grid = document.querySelector('.intelligence-grid');
+  const nav = document.querySelector('.site-nav');
+  if (!grid || !nav) return;
+  const panels = [grid.querySelector('.launch-panel'), grid.querySelector('.acquisition-panel')];
+  if (panels.some(p => !p)) return;
+  const wrapper = document.createElement('div');
+  wrapper.className = 'dashboard-switcher';
+  const controls = document.createElement('div');
+  controls.className = 'dashboard-controls';
+  wrapper.append(controls);
+  nav.after(wrapper);
+  wrapper.append(grid);
+  const labels = ['🚀 Launch Schedule', '💼 Acquisition Opportunities'];
+  const keys = ['launch', 'acquisition'];
+  const buttons = panels.map((panel, i) => {
+    panel.id = 'dashboard-' + keys[i];
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'dashboard-toggle ' + keys[i] + '-toggle';
+    button.setAttribute('aria-controls', panel.id);
+    const label = document.createElement('span');
+    label.textContent = labels[i];
+    const arrow = document.createElement('span');
+    arrow.className = 'dashboard-arrow';
+    arrow.setAttribute('aria-hidden', 'true');
+    arrow.textContent = '⌄';
+    button.append(label, arrow);
+    controls.append(button);
+    button.addEventListener('click', () => select(active === keys[i] ? '' : keys[i]));
+    return button;
+  });
+  let active = '';
+  function select(key) {
+    active = keys.includes(key) ? key : '';
+    panels.forEach((panel, i) => {
+      panel.hidden = active !== keys[i];
+      buttons[i].setAttribute('aria-expanded', String(!panel.hidden));
+    });
+    grid.hidden = !active;
+    try { sessionStorage.setItem('spaceheadlines-dashboard', active); } catch (_) {}
+  }
+  try { active = sessionStorage.getItem('spaceheadlines-dashboard') || ''; } catch (_) {}
+  select(active);
+  wrapper.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && active) {
+      const button = buttons[keys.indexOf(active)];
+      select('');
+      button.focus();
+    }
+  });
+})();
 </script>
 </body>
 </html>
