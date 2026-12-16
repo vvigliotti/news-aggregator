@@ -750,3 +750,27 @@ a:focus-visible {
     white-space: nowrap;
   }
 }
+
+/* Expandable intelligence dashboards */
+.dashboard-switcher { max-width: 1050px; margin: 0 auto 24px; }
+.dashboard-controls { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.dashboard-toggle { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 0; min-height: 58px; padding: 14px 18px; border: 1px solid; border-radius: 12px; font: inherit; font-weight: 650; text-align: left; cursor: pointer; transition: filter .2s, border-color .2s; }
+.launch-toggle { background: #142840; color: #b9d9ff; border-color: #345578; }
+.acquisition-toggle { background: #15332e; color: #a7f3d0; border-color: #30554c; }
+.dashboard-toggle:hover, .dashboard-toggle[aria-expanded="true"] { filter: brightness(1.2); border-color: currentColor; }
+.dashboard-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.dashboard-arrow { flex: none; font-size: 1.3rem; line-height: 1; transition: transform .2s; }
+.dashboard-toggle[aria-expanded="true"] .dashboard-arrow { transform: rotate(180deg); }
+.dashboard-switcher .intelligence-grid { display: block; margin: 12px 0 0; }
+.dashboard-switcher [hidden] { display: none !important; }
+.dashboard-switcher .intel-panel { max-height: min(65vh, 650px); overflow-y: auto; overscroll-behavior: contain; animation: dashboard-reveal .2s ease-out; }
+.dashboard-switcher .intel-panel:hover { transform: none; }
+@keyframes dashboard-reveal { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
+.launch-date { white-space: nowrap; overflow-wrap: normal; word-break: normal; }
+.launch-date strong, .launch-date span { white-space: nowrap; overflow-wrap: normal; word-break: normal; }
+@media (max-width: 650px) {
+  .dashboard-controls { gap: 8px; }
+  .dashboard-toggle { padding: 10px; font-size: .83rem; }
+  .launch-date { width: 52px; min-width: 52px; padding: 5px; }
+  .launch-date strong { font-size: 1.25rem; }
+}
