@@ -23,3 +23,6 @@ jobs:
 
       - name: Test USAspending API
         run: python market/tests/test_usaspending.py
+
+      - name: Test Historical Spending Trends
+        run: python market/tests/test_spending_trends.py
