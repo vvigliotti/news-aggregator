@@ -677,11 +677,6 @@ def main():
     print(f"Dry run: {DRY_RUN}")
     print("=" * 60)
 
-    if not DRY_RUN:
-        raise RuntimeError(
-            "Database writes are not enabled yet"
-        )
-
     raw_rows = download_transactions()
 
     transactions = {}
@@ -765,8 +760,30 @@ def main():
     if not records:
         raise RuntimeError("No transactions returned")
 
-    print("\nDRY RUN COMPLETE")
-    print("No database records were modified.")
+
+    if DRY_RUN:
+        print("\nDRY RUN COMPLETE")
+        print("No database records were modified.")
+        return
+
+    if any(
+        not r["recipient_uei"] or not r["recipient_name"]
+        for r in records
+    ):
+        raise RuntimeError(
+            "Missing required company information"
+        )
+
+    print("\nSTARTING DATABASE INGESTION")
+
+    save_companies(records)
+    save_awards(records)
+    save_transactions(records)
+
+    reconcile_transactions(records)
+
+    print("\nBULK IMPORT COMPLETE")
+
 
 
 if __name__ == "__main__":
