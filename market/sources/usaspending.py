@@ -149,7 +149,7 @@ def save_company(recipient):
         INSERT OR IGNORE INTO company_identifiers
         (company_id, identifier_type, identifier_value,
          source, verified)
-        VALUES (?, 'uei', ?, 'usaspending', 1)
+        VALUES (?, 'UEI', ?, 'usaspending', 1)
         """,
         [company_id, uei]
     )
