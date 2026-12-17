@@ -13,37 +13,22 @@ url = (
     f"{account}/d1/database/{database}/query"
 )
 
-payload = [
-    {
-        "sql": """
-            UPDATE data_sources
-            SET description = description
-            WHERE source_key = ?
-        """,
-        "params": ["usaspending"]
-    },
-    {
-        "sql": """
-            SELECT COUNT(*) AS companies
-            FROM companies
-        """,
-        "params": []
-    },
-    {
-        "sql": """
-            SELECT COUNT(*) AS awards
-            FROM awards
-        """,
-        "params": []
-    },
-    {
-        "sql": """
-            SELECT COUNT(*) AS transactions
-            FROM transactions
-        """,
-        "params": []
-    }
-]
+
+payload = {
+    "sql": """
+        SELECT 'companies' AS table_name, COUNT(*) AS records
+        FROM companies
+        UNION ALL
+        SELECT 'awards', COUNT(*)
+        FROM awards
+        UNION ALL
+        SELECT 'transactions', COUNT(*)
+        FROM transactions
+        WHERE source = ?
+    """,
+    "params": ["usaspending"]
+}
+
 
 request = urllib.request.Request(
     url,
@@ -68,7 +53,7 @@ try:
 
     results = data.get("result", [])
 
-    if len(results) != len(payload):
+    if len(results) != 1:        
         raise RuntimeError("Unexpected result count")
 
     for index, result in enumerate(results, 1):
