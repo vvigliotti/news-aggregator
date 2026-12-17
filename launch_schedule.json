@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-17T18:20:26.668249+00:00",
-  "attempted_at": "2026-12-17T18:20:26.668249+00:00",
+  "fetched_at": "2026-12-17T19:25:32.806200+00:00",
+  "attempted_at": "2026-12-17T19:25:32.806200+00:00",
   "launches": [
     {
       "name": "Ariane 62 | Metop-SG B1",
@@ -39,7 +39,7 @@
     },
     {
       "name": "Long March 8A | SatNet LEO Group TBD?",
-      "when": "Dec 20, 2026 23:00 UTC",
+      "when": "Dec 21, 2026 00:35 UTC",
       "provider": "China Aerospace Science and Technology Corporation",
       "pad": "Commercial LC-1",
       "loc": "Wenchang Space Launch Site, People's Republic of China"
@@ -52,11 +52,11 @@
       "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
     },
     {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "when": "Dec 22, 2026 20:16 UTC",
-      "provider": "SpaceX",
-      "pad": "Space Launch Complex 4E",
-      "loc": "Vandenberg SFB, CA, USA"
+      "name": "Kuaizhou 11 | Unknown Payload",
+      "when": "Dec 21, 2026 18:28 UTC",
+      "provider": "ExPace",
+      "pad": "Launch Area 95A",
+      "loc": "Jiuquan Satellite Launch Center, People's Republic of China"
     }
   ]
 }
