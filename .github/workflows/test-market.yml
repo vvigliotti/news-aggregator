@@ -52,6 +52,14 @@ jobs:
       - name: Test USAspending Bulk Download
         run: python market/tests/test_bulk_download.py
 
+      - name: Test D1 Batch Execution
+        env:
+          CF_MARKET_ACCOUNT_ID: ${{ secrets.CF_MARKET_ACCOUNT_ID }}
+          CF_MARKET_DATABASE_ID: ${{ secrets.CF_MARKET_DATABASE_ID }}
+          CF_MARKET_API_TOKEN: ${{ secrets.CF_MARKET_API_TOKEN }}
+        run: python market/tests/test_d1_batch.py
+
+
 
 
 
