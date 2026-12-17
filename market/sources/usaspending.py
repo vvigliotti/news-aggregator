@@ -296,7 +296,7 @@ def run_pilot():
     print("Starting USAspending pilot import...")
 
     award = fetch_award(PILOT_AWARD)
-    transactions = fetch_transactions(PILOT_AWARD)
+    transactions = fetch_transactions(PILOT_AWARD, limit=100)
 
     if not transactions:
         raise RuntimeError("No transactions returned")
