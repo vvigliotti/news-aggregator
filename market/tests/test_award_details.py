@@ -20,7 +20,10 @@ request = urllib.request.Request(
 try:
     with urllib.request.urlopen(request, timeout=60) as response:
         data = json.loads(response.read().decode("utf-8"))
-
+    
+    print("RECIPIENT DETAILS:")
+    print(json.dumps(data.get("recipient"), indent=2))
+    raise SystemExit(0)
 
     print("Available top-level fields:")
     print(json.dumps(list(data.keys()), indent=2))
