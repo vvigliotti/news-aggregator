@@ -15,41 +15,22 @@ url = (
 
 
 
+
 payload = {
     "sql": """
-        INSERT INTO transactions (
-            source,
-            source_transaction_id,
-            award_id,
-            modification_number,
-            action_date,
-            fiscal_year,
-            fiscal_quarter,
-            obligation_cents,
-            description
-        )
         SELECT
-            source,
-            source_transaction_id,
-            award_id,
-            modification_number,
-            action_date,
-            fiscal_year,
-            fiscal_quarter,
-            obligation_cents,
-            description
-        FROM transactions
-        WHERE source = ?
-        ORDER BY id
-        LIMIT 5
-        ON CONFLICT(source, source_transaction_id)
-        DO UPDATE SET
-            obligation_cents = excluded.obligation_cents
-        RETURNING id, source_transaction_id, obligation_cents
+            json_extract(value, '$.name') AS name,
+            json_extract(value, '$.amount') AS amount
+        FROM json_each(?)
     """,
-    "params": ["usaspending"]
+    "params": [
+        json.dumps([
+            {"name": "Test A", "amount": 100},
+            {"name": "Test B", "amount": -50},
+            {"name": "Test C", "amount": 0}
+        ])
+    ]
 }
-
 
 
 request = urllib.request.Request(
