@@ -114,6 +114,15 @@ with zipfile.ZipFile(io.BytesIO(archive)) as zipped:
                     )
 
                 if count == 1:
+                    for key in reader.fieldnames:
+                        if any(term in key for term in [
+                            "parent_uei",
+                            "parent_name",
+                            "total_dollars",
+                            "total_obligated",
+                            "contract_award_type"
+                        ]):
+                            print(f"FIELD CHECK: {key} = {row.get(key)}")
                     print("Sample transaction:")
 
                     selected = {
