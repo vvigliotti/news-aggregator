@@ -98,8 +98,7 @@ with zipfile.ZipFile(io.BytesIO(archive)) as zipped:
 
             print(f"\nFile: {filename}")
 
-            print("Available columns:")
-            print(json.dumps(reader.fieldnames, indent=2))
+            print(f"Available columns: {len(reader.fieldnames)}")
 
             count = 0
 
@@ -108,7 +107,36 @@ with zipfile.ZipFile(io.BytesIO(archive)) as zipped:
 
                 if count == 1:
                     print("Sample transaction:")
-                    print(json.dumps(row, indent=2))
+
+                    selected = {
+                        key: value
+                        for key, value in row.items()
+                        if any(term in key.lower() for term in [
+                            "transaction_unique",
+                            "award_unique",
+                            "obligation",
+                            "potential",
+                            "award_id",
+                            "recipient_name",
+                            "recipient_uei",
+                            "parent_recipient",
+                            "description",
+                            "action_date",
+                            "fiscal_year",
+                            "modification",
+                            "agency_name",
+                            "sub_agency",
+                            "naics",
+                            "product_or_service",
+                            "city_name",
+                            "state_code",
+                            "country_code",
+                            "period_of_performance",
+                            "last_modified"
+                        ])
+                    }
+
+                    print(json.dumps(selected, indent=2))
 
             print(f"Total CSV records: {count:,}")
 
