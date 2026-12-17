@@ -42,9 +42,7 @@ SEARCHES = {
         }
     },
     "Space R&D": {
-        "psc_codes": {
-            "require": ["AR"]
-        }
+        "psc_codes": ["AR"]
     },
     "Space keyword matches": {
         "keywords": ["space"]
