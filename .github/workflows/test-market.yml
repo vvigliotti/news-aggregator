@@ -10,7 +10,7 @@ permissions:
 jobs:
   test-usaspending:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
@@ -49,6 +49,8 @@ jobs:
 
       - name: Test Market Data Volume
         run: python market/tests/test_market_volume.py
+      - name: Test USAspending Bulk Download
+        run: python market/tests/test_bulk_download.py
 
 
 
