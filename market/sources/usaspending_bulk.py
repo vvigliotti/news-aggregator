@@ -589,13 +589,32 @@ def save_transactions(records):
                 excluded.source_last_modified_at,
             updated_at = CURRENT_TIMESTAMP
         WHERE
-            transactions.source_last_modified_at IS NULL
-            OR (
-                excluded.source_last_modified_at IS NOT NULL
-                AND julianday(excluded.source_last_modified_at)
-                    >= julianday(
-                        transactions.source_last_modified_at
-                    )
+            (
+                transactions.source_last_modified_at IS NULL
+                OR (
+                    excluded.source_last_modified_at IS NOT NULL
+                    AND julianday(excluded.source_last_modified_at)
+                        >= julianday(
+                            transactions.source_last_modified_at
+                        )
+                )
+            )
+            AND (
+                transactions.award_id IS NOT excluded.award_id
+                OR transactions.modification_number IS NOT excluded.modification_number
+                OR transactions.action_date IS NOT excluded.action_date
+                OR transactions.fiscal_year IS NOT excluded.fiscal_year
+                OR transactions.fiscal_quarter IS NOT excluded.fiscal_quarter
+                OR transactions.obligation_cents IS NOT excluded.obligation_cents
+                OR transactions.description IS NOT excluded.description
+                OR transactions.awarding_agency IS NOT excluded.awarding_agency
+                OR transactions.awarding_subagency IS NOT excluded.awarding_subagency
+                OR transactions.funding_agency IS NOT excluded.funding_agency
+                OR transactions.funding_subagency IS NOT excluded.funding_subagency
+                OR transactions.performance_city IS NOT excluded.performance_city
+                OR transactions.performance_state IS NOT excluded.performance_state
+                OR transactions.performance_country IS NOT excluded.performance_country
+                OR transactions.source_last_modified_at IS NOT excluded.source_last_modified_at
             )
     """
 
