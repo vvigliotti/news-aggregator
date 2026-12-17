@@ -37,3 +37,7 @@ jobs:
       - name: Test USAspending Transactions
         run: python market/tests/test_transactions.py
 
+      - name: Test USAspending Award Details
+        run: python market/tests/test_award_details.py
+
+
