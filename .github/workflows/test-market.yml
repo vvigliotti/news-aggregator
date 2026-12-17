@@ -40,4 +40,12 @@ jobs:
       - name: Test USAspending Award Details
         run: python market/tests/test_award_details.py
 
+      - name: Run USAspending Pilot Import
+        env:
+          CF_MARKET_ACCOUNT_ID: ${{ secrets.CF_MARKET_ACCOUNT_ID }}
+          CF_MARKET_DATABASE_ID: ${{ secrets.CF_MARKET_DATABASE_ID }}
+          CF_MARKET_API_TOKEN: ${{ secrets.CF_MARKET_API_TOKEN }}
+        run: python market/sources/usaspending.py
+
+
 
