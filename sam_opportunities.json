@@ -1,18 +1,6 @@
 {
-  "fetched_at": "2026-12-16T07:36:19.930505+00:00",
+  "fetched_at": "2026-12-17T07:40:52.285587+00:00",
   "opportunities": [
-    {
-      "notice_id": "69c567dbc7b04e79b55440786e61fd07",
-      "title": "Continued sustainment and enhancement of the Nuclear Command, Control, and Communications (NC3) Missile Warning and Legacy Space Command (LSC2) missions. Contractor personnel shall have a secure, reliable System Integration Lab (SIL/SCIF)",
-      "agency": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.SPACE SYSTEMS COMMAND.PEO SPACE DOMAIN AWARENESS ANDCOMBAT POWER.FA8723  SSC BCK-CO",
-      "posted_date": "2026-11-17",
-      "response_deadline": null,
-      "notice_type": "Justification",
-      "solicitation_number": "JustificationApproval2613",
-      "naics_code": "541513",
-      "link": "https://sam.gov/workspace/contract/opp/69c567dbc7b04e79b55440786e61fd07/view",
-      "relevance_score": 50
-    },
     {
       "notice_id": "5500b1b031ac48848647b29873f41279",
       "title": "LEASE OF GOVERNMENT LAND AND FACILITIES FOR LAUNCH SUPPORT OPERATIONS CAPE CANAVERAL SPACE FORCE STATION",
@@ -72,6 +60,18 @@
       "naics_code": null,
       "link": "https://sam.gov/workspace/contract/opp/2c490d2182554dc189d0366922cf3119/view",
       "relevance_score": 35
+    },
+    {
+      "notice_id": "881825ae9f984cf08c661c03ce932c5c",
+      "title": "Vulcan Centaur V Upper Stage for Space Launch System",
+      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA MARSHALL SPACE FLIGHT CENTER",
+      "posted_date": "2026-12-16",
+      "response_deadline": null,
+      "notice_type": "Justification",
+      "solicitation_number": "80MSFC-VC5-JOFOC",
+      "naics_code": "336415",
+      "link": "https://sam.gov/workspace/contract/opp/881825ae9f984cf08c661c03ce932c5c/view",
+      "relevance_score": 34
     },
     {
       "notice_id": "e7937c05970d4c86a27bda67ab38c27d",
