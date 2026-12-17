@@ -26,3 +26,10 @@ jobs:
 
       - name: Test Historical Spending Trends
         run: python market/tests/test_spending_trends.py
+
+      - name: Test Cloudflare D1 Connection
+        env:
+          CF_MARKET_ACCOUNT_ID: ${{ secrets.CF_MARKET_ACCOUNT_ID }}
+          CF_MARKET_DATABASE_ID: ${{ secrets.CF_MARKET_DATABASE_ID }}
+          CF_MARKET_API_TOKEN: ${{ secrets.CF_MARKET_API_TOKEN }}
+        run: python market/tests/test_d1.py
