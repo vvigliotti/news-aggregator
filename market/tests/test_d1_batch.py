@@ -14,20 +14,42 @@ url = (
 )
 
 
+
 payload = {
     "sql": """
-        SELECT 'companies' AS table_name, COUNT(*) AS records
-        FROM companies
-        UNION ALL
-        SELECT 'awards', COUNT(*)
-        FROM awards
-        UNION ALL
-        SELECT 'transactions', COUNT(*)
+        INSERT INTO transactions (
+            source,
+            source_transaction_id,
+            award_id,
+            modification_number,
+            action_date,
+            fiscal_year,
+            fiscal_quarter,
+            obligation_cents,
+            description
+        )
+        SELECT
+            source,
+            source_transaction_id,
+            award_id,
+            modification_number,
+            action_date,
+            fiscal_year,
+            fiscal_quarter,
+            obligation_cents,
+            description
         FROM transactions
         WHERE source = ?
+        ORDER BY id
+        LIMIT 5
+        ON CONFLICT(source, source_transaction_id)
+        DO UPDATE SET
+            obligation_cents = excluded.obligation_cents
+        RETURNING id, source_transaction_id, obligation_cents
     """,
     "params": ["usaspending"]
 }
+
 
 
 request = urllib.request.Request(
