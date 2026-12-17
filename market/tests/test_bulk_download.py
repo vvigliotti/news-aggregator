@@ -104,6 +104,14 @@ with zipfile.ZipFile(io.BytesIO(archive)) as zipped:
 
             for row in reader:
                 count += 1
+                if row.get("award_id_piid") == "NAS1510000":
+                    print(
+                        "BOEING MATCH:",
+                        row.get("contract_transaction_unique_key"),
+                        row.get("modification_number"),
+                        row.get("action_date"),
+                        row.get("federal_action_obligation")
+                    )
 
                 if count == 1:
                     print("Sample transaction:")
