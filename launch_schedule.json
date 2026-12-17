@@ -1,14 +1,7 @@
 {
-  "fetched_at": "2026-12-17T05:45:31.552364+00:00",
-  "attempted_at": "2026-12-17T05:45:31.552364+00:00",
+  "fetched_at": "2026-12-17T06:45:35.660519+00:00",
+  "attempted_at": "2026-12-17T06:45:35.660519+00:00",
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | USSF-491",
-      "when": "Dec 17, 2026 02:21 UTC",
-      "provider": "SpaceX",
-      "pad": "Space Launch Complex 4E",
-      "loc": "Vandenberg SFB, CA, USA"
-    },
     {
       "name": "Ariane 62 | Metop-SG B1",
       "when": "Dec 18, 2026 00:36 UTC",
@@ -57,6 +50,13 @@
       "provider": "Rocket Lab",
       "pad": "Unknown Pad",
       "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "when": "Dec 22, 2026 20:16 UTC",
+      "provider": "SpaceX",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA"
     }
   ]
 }
