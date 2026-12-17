@@ -47,5 +47,9 @@ jobs:
           CF_MARKET_API_TOKEN: ${{ secrets.CF_MARKET_API_TOKEN }}
         run: python market/sources/usaspending.py
 
+      - name: Test Market Data Volume
+        run: python market/tests/test_market_volume.py
+
+
 
 
