@@ -552,6 +552,92 @@ def save_transactions(records):
             f"{processed:,}/{len(records):,}"
         )
 
+
+def reconcile_transactions(records):
+    sql = """
+        SELECT
+            json_extract(r.value, '$.source_transaction_id')
+                AS source_transaction_id,
+            t.id AS database_id,
+            t.obligation_cents AS stored_cents,
+            t.action_date AS stored_date,
+            a.source_award_id AS stored_award_id
+        FROM json_each(?) AS r
+        LEFT JOIN transactions AS t
+            ON t.source = 'usaspending'
+            AND t.source_transaction_id =
+                json_extract(r.value, '$.source_transaction_id')
+        LEFT JOIN awards AS a
+            ON a.id = t.award_id
+    """
+
+    matched = 0
+    missing = 0
+    mismatched = 0
+    stored_total = 0
+
+    for batch in batches(records):
+        expected = {
+            r["source_transaction_id"]: r
+            for r in batch
+        }
+
+        result = d1_query(sql, [json.dumps(batch)])
+
+        for row in result["results"]:
+            record = expected[row["source_transaction_id"]]
+
+            if row["database_id"] is None:
+                missing += 1
+                print(
+                    "MISSING:",
+                    row["source_transaction_id"]
+                )
+                continue
+
+            stored_total += row["stored_cents"]
+
+            if (
+                row["stored_cents"] != record["obligation_cents"]
+                or row["stored_date"] != record["action_date"]
+                or row["stored_award_id"] != record["source_award_id"]
+            ):
+                mismatched += 1
+                print(
+                    "MISMATCH:",
+                    row["source_transaction_id"]
+                )
+            else:
+                matched += 1
+
+    expected_total = sum(
+        r["obligation_cents"] for r in records
+    )
+
+    print("\n" + "=" * 60)
+    print("DATABASE RECONCILIATION REPORT")
+    print("=" * 60)
+    print(f"Expected transactions: {len(records):,}")
+    print(f"Matched transactions: {matched:,}")
+    print(f"Missing transactions: {missing:,}")
+    print(f"Mismatched transactions: {mismatched:,}")
+    print(f"Expected obligations: {dollars(expected_total)}")
+    print(f"Stored obligations: {dollars(stored_total)}")
+    print(
+        f"Financial difference: "
+        f"{dollars(stored_total - expected_total)}"
+    )
+
+    if (
+        missing
+        or mismatched
+        or matched != len(records)
+        or stored_total != expected_total
+    ):
+        raise RuntimeError("Database reconciliation failed")
+
+    print("RECONCILIATION SUCCESSFUL")
+
 def dollars(cents):
     return f"${Decimal(cents) / 100:,.2f}"
 
