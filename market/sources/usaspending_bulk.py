@@ -7,7 +7,7 @@ import time
 import zipfile
 import urllib.request
 
-from datetime import date
+from datetime import date, datetime, timezone
 from decimal import Decimal
 
 USA_BASE = "https://api.usaspending.gov/api/v2"
@@ -110,6 +110,27 @@ def fiscal_period(value):
 
 def clean(value):
     return str(value or "").strip() or None
+
+
+def normalize_timestamp(value):
+    value = clean(value)
+
+    if not value:
+        return None
+
+    if value.endswith("+00"):
+        value += ":00"
+
+    timestamp = datetime.fromisoformat(value)
+
+    if timestamp.tzinfo is None:
+        raise ValueError(
+            f"Missing timestamp timezone: {value}"
+        )
+
+    return timestamp.astimezone(
+        timezone.utc
+    ).isoformat()
 
 
 def download_transactions():
@@ -298,7 +319,7 @@ def normalize_transaction(row):
         "performance_country": clean(
             row.get("primary_place_of_performance_country_code")
         ),
-        "source_last_modified_at": clean(
+        "source_last_modified_at": normalize_timestamp(
             row.get("last_modified_date")
         )
     }
