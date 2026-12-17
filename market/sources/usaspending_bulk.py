@@ -20,6 +20,13 @@ DRY_RUN = os.environ.get(
     "IMPORT_DRY_RUN", "true"
 ).lower() != "false"
 
+D1_USAGE = {
+    "queries": 0,
+    "rows_read": 0,
+    "rows_written": 0,
+    "duration_ms": 0.0,
+    "database_size_bytes": 0
+}
 
 def request_json(url, payload=None):
     data = None
@@ -114,6 +121,30 @@ def d1_query(sql, params=None):
 
     if not result.get("success"):
         raise RuntimeError(result)
+
+    meta = result.get("meta") or {}
+
+    if (
+        "rows_read" not in meta
+        or "rows_written" not in meta
+    ):
+        raise RuntimeError(
+            "D1 usage metrics unavailable. "
+            "Stopping import for cost protection."
+        )
+
+    D1_USAGE["queries"] += 1
+    D1_USAGE["rows_read"] += int(meta["rows_read"])
+    D1_USAGE["rows_written"] += int(meta["rows_written"])
+
+    D1_USAGE["duration_ms"] += float(
+        meta.get("duration") or 0
+    )
+
+    D1_USAGE["database_size_bytes"] = int(
+        meta.get("size_after")
+        or D1_USAGE["database_size_bytes"]
+    )
 
     return result
 
@@ -715,6 +746,37 @@ def reconcile_transactions(records):
         raise RuntimeError("Database reconciliation failed")
 
     print("RECONCILIATION SUCCESSFUL")
+def print_d1_usage():
+    print("\n" + "=" * 60)
+    print("CLOUDFLARE D1 RESOURCE USAGE")
+    print("=" * 60)
+
+    reads = D1_USAGE["rows_read"]
+    writes = D1_USAGE["rows_written"]
+    size = D1_USAGE["database_size_bytes"]
+
+    print(f"Successful queries: {D1_USAGE['queries']:,}")
+    print(f"Rows read: {reads:,}")
+    print(f"Rows written: {writes:,}")
+
+    print(
+        f"Database execution time: "
+        f"{D1_USAGE['duration_ms']:,.2f} ms"
+    )
+
+    print(f"Database size: {size / 1_000_000:,.2f} MB")
+
+    print(
+        f"Free daily read allowance used by import: "
+        f"{reads / 5_000_000 * 100:.2f}%"
+    )
+
+    print(
+        f"Free daily write allowance used by import: "
+        f"{writes / 100_000 * 100:.2f}%"
+    )
+
+    print("=" * 60)
 
 def dollars(cents):
     return f"${Decimal(cents) / 100:,.2f}"
@@ -842,6 +904,8 @@ def main():
     print("\nBULK IMPORT COMPLETE")
 
 
-
-if __name__ == "__main__":
-    main()
+    if __name__ == "__main__":
+        try:
+            main()
+        finally:
+            print_d1_usage()
