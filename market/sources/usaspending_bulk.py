@@ -41,6 +41,52 @@ def request_json(url, payload=None):
         return json.load(response)
 
 
+def d1_query(sql, params=None):
+    account = os.environ["CF_MARKET_ACCOUNT_ID"]
+    database = os.environ["CF_MARKET_DATABASE_ID"]
+    token = os.environ["CF_MARKET_API_TOKEN"]
+
+    url = (
+        f"https://api.cloudflare.com/client/v4/accounts/"
+        f"{account}/d1/database/{database}/query"
+    )
+
+    request = urllib.request.Request(
+        url,
+        data=json.dumps({
+            "sql": sql,
+            "params": params or []
+        }).encode("utf-8"),
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json"
+        },
+        method="POST"
+    )
+
+    with urllib.request.urlopen(
+        request, timeout=60
+    ) as response:
+        data = json.load(response)
+
+    if not data.get("success"):
+        raise RuntimeError(data.get("errors"))
+
+    result = data["result"][0]
+
+    if not result.get("success"):
+        raise RuntimeError(result)
+
+    return result
+
+
+def batches(records, size=50):
+    for index in range(0, len(records), size):
+        yield records[index:index + size]
+
+
+
+
 def to_cents(value):
     if value is None or str(value).strip() == "":
         return None
@@ -256,6 +302,95 @@ def normalize_transaction(row):
             row.get("last_modified_date")
         )
     }
+
+
+def save_companies(records):
+    companies = {}
+
+    for record in sorted(
+        records,
+        key=lambda r: (
+            r["source_last_modified_at"] or "",
+            r["action_date"]
+        )
+    ):
+        uei = record["recipient_uei"]
+        name = record["recipient_name"]
+
+        if not uei or not name:
+            raise ValueError(
+                "Missing recipient identifier or name"
+            )
+
+        companies[uei] = {
+            "uei": uei,
+            "name": name,
+            "normalized_name": " ".join(
+                name.lower().split()
+            ),
+            "city": record["recipient_city"],
+            "state": record["recipient_state"],
+            "country": record["recipient_country"]
+        }
+
+    sql = """
+        INSERT INTO companies (
+            uei,
+            name,
+            normalized_name,
+            city,
+            state,
+            country
+        )
+        SELECT
+            json_extract(value, '$.uei'),
+            json_extract(value, '$.name'),
+            json_extract(value, '$.normalized_name'),
+            json_extract(value, '$.city'),
+            json_extract(value, '$.state'),
+            json_extract(value, '$.country')
+        FROM json_each(?)
+        WHERE 1 = 1
+        ON CONFLICT(uei) DO NOTHING
+    """
+
+    identifiers_sql = """
+        INSERT INTO company_identifiers (
+            company_id,
+            identifier_type,
+            identifier_value,
+            source,
+            verified
+        )
+        SELECT
+            companies.id,
+            'UEI',
+            companies.uei,
+            'usaspending',
+            1
+        FROM json_each(?) AS records
+        JOIN companies
+            ON companies.uei =
+                json_extract(records.value, '$.uei')
+        WHERE 1 = 1
+        ON CONFLICT(
+            identifier_type,
+            identifier_value
+        ) DO NOTHING
+    """
+
+    company_records = list(companies.values())
+
+    for batch in batches(company_records):
+        payload = json.dumps(batch)
+
+        d1_query(sql, [payload])
+        d1_query(identifiers_sql, [payload])
+
+    print(
+        f"Company records processed: "
+        f"{len(company_records):,}"
+    )
 
 
 def dollars(cents):
