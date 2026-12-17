@@ -14,24 +14,20 @@ url = (
 )
 
 
-
-
 payload = {
     "sql": """
         SELECT
-            json_extract(value, '$.name') AS name,
-            json_extract(value, '$.amount') AS amount
-        FROM json_each(?)
+            julianday(?) AS older_timestamp,
+            julianday(?) AS newer_timestamp,
+            julianday(?) > julianday(?) AS comparison_valid
     """,
     "params": [
-        json.dumps([
-            {"name": "Test A", "amount": 100},
-            {"name": "Test B", "amount": -50},
-            {"name": "Test C", "amount": 0}
-        ])
+        "2026-10-19 16:54:23+00",
+        "2026-12-16 12:00:00+00",
+        "2026-12-16 12:00:00+00",
+        "2026-10-19 16:54:23+00"
     ]
 }
-
 
 request = urllib.request.Request(
     url,
