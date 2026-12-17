@@ -393,6 +393,165 @@ def save_companies(records):
     )
 
 
+def save_awards(records):
+    awards = {}
+
+    for record in sorted(
+        records,
+        key=lambda r: (
+            r["source_last_modified_at"] or "",
+            r["action_date"]
+        )
+    ):
+        awards[record["source_award_id"]] = record
+
+    sql = """
+        INSERT INTO awards (
+            source,
+            source_award_id,
+            award_number,
+            company_id,
+            description,
+            awarding_agency,
+            awarding_subagency,
+            funding_agency,
+            funding_subagency,
+            naics_code,
+            naics_description,
+            psc_code,
+            psc_description,
+            start_date,
+            end_date,
+            total_obligated_cents,
+            potential_value_cents,
+            source_url
+        )
+        SELECT
+            'usaspending',
+            json_extract(r.value, '$.source_award_id'),
+            json_extract(r.value, '$.award_number'),
+            c.id,
+            json_extract(r.value, '$.award_description'),
+            json_extract(r.value, '$.awarding_agency'),
+            json_extract(r.value, '$.awarding_subagency'),
+            json_extract(r.value, '$.funding_agency'),
+            json_extract(r.value, '$.funding_subagency'),
+            json_extract(r.value, '$.naics_code'),
+            json_extract(r.value, '$.naics_description'),
+            json_extract(r.value, '$.psc_code'),
+            json_extract(r.value, '$.psc_description'),
+            json_extract(r.value, '$.start_date'),
+            json_extract(r.value, '$.end_date'),
+            json_extract(r.value, '$.total_obligated_cents'),
+            json_extract(r.value, '$.potential_value_cents'),
+            'https://www.usaspending.gov/award/' ||
+                json_extract(r.value, '$.source_award_id')
+        FROM json_each(?) AS r
+        JOIN companies AS c
+            ON c.uei =
+                json_extract(r.value, '$.recipient_uei')
+        WHERE 1 = 1
+        ON CONFLICT(source, source_award_id)
+        DO NOTHING
+    """
+
+    award_records = list(awards.values())
+
+    for batch in batches(award_records):
+        d1_query(sql, [json.dumps(batch)])
+
+    print(
+        f"Award records processed: "
+        f"{len(award_records):,}"
+    )
+
+def save_transactions(records):
+    sql = """
+        INSERT INTO transactions (
+            source,
+            source_transaction_id,
+            award_id,
+            modification_number,
+            action_date,
+            fiscal_year,
+            fiscal_quarter,
+            obligation_cents,
+            description,
+            awarding_agency,
+            awarding_subagency,
+            funding_agency,
+            funding_subagency,
+            performance_city,
+            performance_state,
+            performance_country,
+            source_last_modified_at
+        )
+        SELECT
+            'usaspending',
+            json_extract(r.value, '$.source_transaction_id'),
+            a.id,
+            json_extract(r.value, '$.modification_number'),
+            json_extract(r.value, '$.action_date'),
+            json_extract(r.value, '$.fiscal_year'),
+            json_extract(r.value, '$.fiscal_quarter'),
+            json_extract(r.value, '$.obligation_cents'),
+            json_extract(r.value, '$.description'),
+            json_extract(r.value, '$.awarding_agency'),
+            json_extract(r.value, '$.awarding_subagency'),
+            json_extract(r.value, '$.funding_agency'),
+            json_extract(r.value, '$.funding_subagency'),
+            json_extract(r.value, '$.performance_city'),
+            json_extract(r.value, '$.performance_state'),
+            json_extract(r.value, '$.performance_country'),
+            json_extract(r.value, '$.source_last_modified_at')
+        FROM json_each(?) AS r
+        JOIN awards AS a
+            ON a.source = 'usaspending'
+            AND a.source_award_id =
+                json_extract(r.value, '$.source_award_id')
+        WHERE 1 = 1
+        ON CONFLICT(source, source_transaction_id)
+        DO UPDATE SET
+            award_id = excluded.award_id,
+            modification_number = excluded.modification_number,
+            action_date = excluded.action_date,
+            fiscal_year = excluded.fiscal_year,
+            fiscal_quarter = excluded.fiscal_quarter,
+            obligation_cents = excluded.obligation_cents,
+            description = excluded.description,
+            awarding_agency = excluded.awarding_agency,
+            awarding_subagency = excluded.awarding_subagency,
+            funding_agency = excluded.funding_agency,
+            funding_subagency = excluded.funding_subagency,
+            performance_city = excluded.performance_city,
+            performance_state = excluded.performance_state,
+            performance_country = excluded.performance_country,
+            source_last_modified_at =
+                excluded.source_last_modified_at,
+            updated_at = CURRENT_TIMESTAMP
+        WHERE
+            transactions.source_last_modified_at IS NULL
+            OR (
+                excluded.source_last_modified_at IS NOT NULL
+                AND julianday(excluded.source_last_modified_at)
+                    >= julianday(
+                        transactions.source_last_modified_at
+                    )
+            )
+    """
+
+    processed = 0
+
+    for batch in batches(records):
+        d1_query(sql, [json.dumps(batch)])
+
+        processed += len(batch)
+
+        print(
+            f"Transactions processed: "
+            f"{processed:,}/{len(records):,}"
+        )
+
 def dollars(cents):
     return f"${Decimal(cents) / 100:,.2f}"
 
