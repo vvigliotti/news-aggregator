@@ -428,7 +428,7 @@ def save_companies(records):
             'usaspending',
             1
         FROM json_each(?) AS records
-        JOIN companies
+        CROSS JOIN companies
             ON companies.uei =
                 json_extract(records.value, '$.uei')
         WHERE 1 = 1
@@ -506,7 +506,7 @@ def save_awards(records):
             'https://www.usaspending.gov/award/' ||
                 json_extract(r.value, '$.source_award_id')
         FROM json_each(?) AS r
-        JOIN companies AS c
+        CROSS JOIN companies AS c
             ON c.uei =
                 json_extract(r.value, '$.recipient_uei')
         WHERE 1 = 1
@@ -564,7 +564,7 @@ def save_transactions(records):
             json_extract(r.value, '$.performance_country'),
             json_extract(r.value, '$.source_last_modified_at')
         FROM json_each(?) AS r
-        JOIN awards AS a
+        CROSS JOIN awards AS a
             ON a.source = 'usaspending'
             AND a.source_award_id =
                 json_extract(r.value, '$.source_award_id')
