@@ -51,6 +51,44 @@ try:
     print("Cloudflare D1 connection successful!")
     print(json.dumps(result["results"], indent=2))
 
+    print("Testing Cloudflare D1 write access...")
+
+    write_sql = """
+    UPDATE data_sources
+    SET last_attempt_at = CURRENT_TIMESTAMP
+    WHERE source_key = 'usaspending';
+    """
+
+    write_request = urllib.request.Request(
+        url,
+        data=json.dumps({"sql": write_sql}).encode("utf-8"),
+        headers={
+            "Authorization": f"Bearer {api_token}",
+            "Content-Type": "application/json"
+        },
+        method="POST"
+    )
+
+    with urllib.request.urlopen(write_request, timeout=30) as response:
+        write_data = json.loads(response.read().decode("utf-8"))
+
+    if not write_data.get("success"):
+        raise RuntimeError(write_data.get("errors"))
+
+    write_result = write_data["result"][0]
+
+    if not write_result.get("success"):
+        raise RuntimeError("D1 write test failed")
+
+    changes = write_result.get("meta", {}).get("changes", 0)
+
+    if changes != 1:
+        raise RuntimeError(f"Expected 1 updated row, got {changes}")
+
+    print("Cloudflare D1 write access successful!")
+    print(f"Rows updated: {changes}")
+
+
 except urllib.error.HTTPError as error:
     print(f"HTTP error: {error.code}")
     print(error.read().decode("utf-8"))
