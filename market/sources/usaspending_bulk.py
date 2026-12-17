@@ -6,6 +6,7 @@ import json
 import time
 import zipfile
 import urllib.request
+import urllib.error
 
 from datetime import date, datetime, timezone
 from decimal import Decimal
@@ -64,10 +65,47 @@ def d1_query(sql, params=None):
         method="POST"
     )
 
-    with urllib.request.urlopen(
-        request, timeout=60
-    ) as response:
-        data = json.load(response)
+
+    for attempt in range(8):
+        try:
+            time.sleep(1)
+
+            with urllib.request.urlopen(
+                request, timeout=60
+            ) as response:
+                data = json.load(response)
+
+            break
+
+        except urllib.error.HTTPError as error:
+            if error.code not in (
+                429, 500, 502, 503, 504
+            ) or attempt == 7:
+                print(
+                    error.read().decode(
+                        "utf-8", errors="replace"
+                    )
+                )
+                raise
+
+            retry_after = error.headers.get(
+                "Retry-After", ""
+            )
+
+            delay = min(120, 5 * (2 ** attempt))
+
+            if retry_after.isdigit():
+                delay = max(delay, int(retry_after))
+
+            print(
+                f"D1 HTTP {error.code}. "
+                f"Retrying in {delay} seconds "
+                f"(attempt {attempt + 1}/8)...",
+                flush=True
+            )
+
+            time.sleep(delay)
+
 
     if not data.get("success"):
         raise RuntimeError(data.get("errors"))
