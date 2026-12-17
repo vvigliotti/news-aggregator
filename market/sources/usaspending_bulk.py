@@ -28,6 +28,14 @@ D1_USAGE = {
     "database_size_bytes": 0
 }
 
+# Conservative per-import resource limits.
+MAX_IMPORT_TRANSACTIONS = 5_000
+MAX_D1_ROWS_READ = 1_000_000
+MAX_D1_ROWS_WRITTEN = 30_000
+MAX_D1_QUERIES = 500
+MAX_D1_DATABASE_BYTES = 400_000_000
+MAX_D1_ATTEMPTS = 3
+
 def request_json(url, payload=None):
     data = None
 
@@ -47,10 +55,33 @@ def request_json(url, payload=None):
         request, timeout=60
     ) as response:
         return json.load(response)
+def enforce_d1_limits():
+    limits = (
+        ("rows_read", MAX_D1_ROWS_READ),
+        ("rows_written", MAX_D1_ROWS_WRITTEN),
+        ("queries", MAX_D1_QUERIES),
+        ("database_size_bytes", MAX_D1_DATABASE_BYTES)
+    )
 
+    for resource, limit in limits:
+        current = D1_USAGE[resource]
 
-def d1_query(sql, params=None):
-    account = os.environ["CF_MARKET_ACCOUNT_ID"]
+        if current >= limit:
+            raise RuntimeError(
+                f"RESOURCE SAFEGUARD ACTIVATED: "
+                f"{resource} reached {current:,} "
+                f"(limit: {limit:,}). "
+                f"Import stopped to protect usage budget."
+            )
+
+    D1_USAGE["database_size_bytes"] = int(
+        meta.get("size_after")
+        or D1_USAGE["database_size_bytes"]
+    )
+
+    enforce_d1_limits()
+
+    return result
     database = os.environ["CF_MARKET_DATABASE_ID"]
     token = os.environ["CF_MARKET_API_TOKEN"]
 
@@ -73,7 +104,7 @@ def d1_query(sql, params=None):
     )
 
 
-    for attempt in range(8):
+    for attempt in range(MAX_D1_ATTEMPTS):
         try:
             time.sleep(1)
 
@@ -85,9 +116,10 @@ def d1_query(sql, params=None):
             break
 
         except urllib.error.HTTPError as error:
-            if error.code not in (
-                429, 500, 502, 503, 504
-            ) or attempt == 7:
+            if (
+                error.code != 429
+                or attempt == MAX_D1_ATTEMPTS - 1
+            ):
                 print(
                     error.read().decode(
                         "utf-8", errors="replace"
@@ -107,7 +139,7 @@ def d1_query(sql, params=None):
             print(
                 f"D1 HTTP {error.code}. "
                 f"Retrying in {delay} seconds "
-                f"(attempt {attempt + 1}/8)...",
+                f"(attempt {attempt + 1}/{MAX_D1_ATTEMPTS})...",
                 flush=True
             )
 
@@ -884,7 +916,16 @@ def main():
         print("\nDRY RUN COMPLETE")
         print("No database records were modified.")
         return
-
+    
+    if len(records) > MAX_IMPORT_TRANSACTIONS:
+        raise RuntimeError(
+            f"IMPORT SIZE SAFEGUARD ACTIVATED: "
+            f"{len(records):,} transactions exceed "
+            f"the {MAX_IMPORT_TRANSACTIONS:,} "
+            f"transaction limit. "
+            f"Reduce the requested date range."
+        )
+        
     if any(
         not r["recipient_uei"] or not r["recipient_name"]
         for r in records
