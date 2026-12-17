@@ -74,14 +74,12 @@ def enforce_d1_limits():
                 f"Import stopped to protect usage budget."
             )
 
-    D1_USAGE["database_size_bytes"] = int(
-        meta.get("size_after")
-        or D1_USAGE["database_size_bytes"]
-    )
 
+
+def d1_query(sql, params=None):
     enforce_d1_limits()
 
-    return result
+    account = os.environ["CF_MARKET_ACCOUNT_ID"]
     database = os.environ["CF_MARKET_DATABASE_ID"]
     token = os.environ["CF_MARKET_API_TOKEN"]
 
@@ -177,6 +175,8 @@ def enforce_d1_limits():
         meta.get("size_after")
         or D1_USAGE["database_size_bytes"]
     )
+
+    enforce_d1_limits()
 
     return result
 
@@ -945,8 +945,8 @@ def main():
     print("\nBULK IMPORT COMPLETE")
 
 
-    if __name__ == "__main__":
-        try:
-            main()
-        finally:
-            print_d1_usage()
+if __name__ == "__main__":
+    try:
+        main()
+    finally:
+        print_d1_usage()
