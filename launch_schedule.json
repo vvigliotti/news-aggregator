@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-18T17:40:33.490764+00:00",
-  "attempted_at": "2026-12-18T17:40:33.490764+00:00",
+  "fetched_at": "2026-12-18T18:40:52.640632+00:00",
+  "attempted_at": "2026-12-18T18:40:52.640632+00:00",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -45,18 +45,18 @@
       "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
     },
     {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "when": "Dec 22, 2026 20:16 UTC",
-      "provider": "SpaceX",
-      "pad": "Space Launch Complex 4E",
-      "loc": "Vandenberg SFB, CA, USA"
-    },
-    {
       "name": "Vega-C | IRIDE 1",
       "when": "Dec 23, 2026 09:44 UTC",
       "provider": "Avio S.p.A",
       "pad": "Ariane Launch Area 1 (ELV)",
       "loc": "Guiana Space Centre, French Guiana"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "when": "Dec 23, 2026 20:02 UTC",
+      "provider": "SpaceX",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA"
     }
   ]
 }
