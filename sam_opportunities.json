@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T07:40:52.285587+00:00",
+  "fetched_at": "2026-12-18T07:45:38.031651+00:00",
   "opportunities": [
     {
       "notice_id": "5500b1b031ac48848647b29873f41279",
@@ -26,15 +26,15 @@
       "relevance_score": 37
     },
     {
-      "notice_id": "62f15cdea79c44e69f185967aeb0a83c",
+      "notice_id": "bfdba130c9014c8fa06ee9f98711c7e1",
       "title": "National Security Space Launch (NSSL) Phase 3 Lane 2 Emergent Missions J&A",
       "agency": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.SPACE SYSTEMS COMMAND.PEO ASSURED ACCESS TO SPACE.FA8811 ASSRD ACSS TO SPC SSC/AAK-LA",
-      "posted_date": "2026-12-10",
+      "posted_date": "2026-12-17",
       "response_deadline": null,
       "notice_type": "Justification",
       "solicitation_number": "JA2633",
       "naics_code": "481212",
-      "link": "https://sam.gov/workspace/contract/opp/62f15cdea79c44e69f185967aeb0a83c/view",
+      "link": "https://sam.gov/workspace/contract/opp/bfdba130c9014c8fa06ee9f98711c7e1/view",
       "relevance_score": 36
     },
     {
