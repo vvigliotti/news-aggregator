@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-18T01:40:51.361592+00:00",
-  "attempted_at": "2026-12-18T01:40:51.361592+00:00",
+  "fetched_at": "2026-12-18T02:45:34.438102+00:00",
+  "attempted_at": "2026-12-18T02:45:34.438102+00:00",
   "launches": [
     {
       "name": "Long March 6A | Unknown Payload",
@@ -45,18 +45,18 @@
       "loc": "Wenchang Space Launch Site, People's Republic of China"
     },
     {
-      "name": "Electron | LOXSAT 1",
-      "when": "Dec 21, 2026 01:45 UTC",
-      "provider": "Rocket Lab",
-      "pad": "Unknown Pad",
-      "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
-    },
-    {
       "name": "Kuaizhou 11 | Unknown Payload",
       "when": "Dec 21, 2026 18:28 UTC",
       "provider": "ExPace",
       "pad": "Launch Area 95A",
       "loc": "Jiuquan Satellite Launch Center, People's Republic of China"
+    },
+    {
+      "name": "Electron | LOXSAT 1",
+      "when": "Dec 22, 2026 01:45 UTC",
+      "provider": "Rocket Lab",
+      "pad": "Unknown Pad",
+      "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
     }
   ]
 }
