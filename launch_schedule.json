@@ -1,14 +1,7 @@
 {
-  "fetched_at": "2026-12-19T22:05:34.484985+00:00",
-  "attempted_at": "2026-12-19T22:05:34.484985+00:00",
+  "fetched_at": "2026-12-19T23:10:36.953028+00:00",
+  "attempted_at": "2026-12-19T23:10:36.953028+00:00",
   "launches": [
-    {
-      "name": "Ariane 62 | Metop-SG B1",
-      "when": "Dec 20, 2026 00:36 UTC",
-      "provider": "Arianespace",
-      "pad": "Ariane Launch Area 4",
-      "loc": "Guiana Space Centre, French Guiana"
-    },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "when": "Dec 20, 2026 20:45 UTC",
@@ -38,6 +31,20 @@
       "loc": "Jiuquan Satellite Launch Center, People's Republic of China"
     },
     {
+      "name": "Ariane 62 | Metop-SG B1",
+      "when": "Dec 22, 2026 00:36 UTC",
+      "provider": "Arianespace",
+      "pad": "Ariane Launch Area 4",
+      "loc": "Guiana Space Centre, French Guiana"
+    },
+    {
+      "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+      "when": "Dec 22, 2026 01:45 UTC",
+      "provider": "Rocket Lab",
+      "pad": "Unknown Pad",
+      "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+    },
+    {
       "name": "Vega-C | IRIDE 1",
       "when": "Dec 23, 2026 09:44 UTC",
       "provider": "Avio S.p.A",
@@ -50,13 +57,6 @@
       "provider": "SpaceX",
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "name": "Long March 2C | Unknown Payload",
-      "when": "Dec 24, 2026 14:21 UTC",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "pad": "Launch Complex 3 (LC-3/LA-1)",
-      "loc": "Xichang Satellite Launch Center, People's Republic of China"
     }
   ]
 }
