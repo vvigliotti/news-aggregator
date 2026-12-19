@@ -1,14 +1,7 @@
 {
-  "fetched_at": "2026-12-19T10:25:33.372740+00:00",
-  "attempted_at": "2026-12-19T10:25:33.372740+00:00",
+  "fetched_at": "2026-12-19T11:30:45.150004+00:00",
+  "attempted_at": "2026-12-19T11:30:45.150004+00:00",
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "when": "Dec 19, 2026 08:54 UTC",
-      "provider": "SpaceX",
-      "pad": "Space Launch Complex 40",
-      "loc": "Cape Canaveral SFS, FL, USA"
-    },
     {
       "name": "Ariane 62 | Metop-SG B1",
       "when": "Dec 20, 2026 00:36 UTC",
@@ -57,6 +50,13 @@
       "provider": "SpaceX",
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "name": "Long March 2C | Unknown Payload",
+      "when": "Dec 24, 2026 14:21 UTC",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "pad": "Launch Complex 3 (LC-3/LA-1)",
+      "loc": "Xichang Satellite Launch Center, People's Republic of China"
     }
   ]
 }
