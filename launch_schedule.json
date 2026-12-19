@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-19T07:20:31.069266+00:00",
-  "attempted_at": "2026-12-19T07:20:31.069266+00:00",
+  "fetched_at": "2026-12-19T08:20:43.501991+00:00",
+  "attempted_at": "2026-12-19T08:20:43.501991+00:00",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "when": "Dec 19, 2026 08:53 UTC",
+      "when": "Dec 19, 2026 08:54 UTC",
       "provider": "SpaceX",
       "pad": "Space Launch Complex 40",
       "loc": "Cape Canaveral SFS, FL, USA"
