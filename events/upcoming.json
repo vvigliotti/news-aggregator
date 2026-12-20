@@ -1,0 +1,562 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-20T22:32:09.733877+00:00",
+  "events": [
+    {
+      "title": "SpaceWERX Funding Opportunities Webinar: What’s Coming and How to Compete",
+      "start_date": "2027-01-06",
+      "end_date": null,
+      "location": "Virtual Event",
+      "format": "Virtual",
+      "category": "Webinar",
+      "url": "https://spacewerx.us/events-calendar/spacewerx-funding-opportunities-webinar-whats-coming-and-how-to-compete/",
+      "source": "SpaceWERX",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "SpaceWERX",
+          "url": "https://spacewerx.us/events-calendar/spacewerx-funding-opportunities-webinar-whats-coming-and-how-to-compete/"
+        }
+      ]
+    },
+    {
+      "title": "Commercial Space Week",
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-14",
+      "location": "Orlando, FL",
+      "format": "In person",
+      "category": "Conference",
+      "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MCJJKWVICU6ZD7FDJ75G3MQFG5HM",
+      "source": "USSF Front Door",
+      "organizations": "SLD30 – Vandenberg SFB, SLD45 – Patrick SFB, SYD84 – SBMWT",
+      "sources": [
+        {
+          "name": "USSF Front Door",
+          "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MCJJKWVICU6ZD7FDJ75G3MQFG5HM"
+        }
+      ]
+    },
+    {
+      "title": "SciTech Forum",
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-15",
+      "location": "Orlando, FL",
+      "format": "In person",
+      "category": "Networking / forum",
+      "url": "https://scitech.aiaa.org/",
+      "source": "NASA S3VI",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "NASA S3VI",
+          "url": "https://scitech.aiaa.org/"
+        }
+      ]
+    },
+    {
+      "title": "Connecting Industry in 2027: Cislunar Collaboration Forum",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-12",
+      "location": "Virtual",
+      "format": "Virtual",
+      "category": "Networking / forum",
+      "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MCM5CWIXDT45DY3IVPRE4JUUV5DE",
+      "source": "USSF Front Door",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "USSF Front Door",
+          "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MCM5CWIXDT45DY3IVPRE4JUUV5DE"
+        }
+      ]
+    },
+    {
+      "title": "Hyperspace Challenge Webinar",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "location": "Virtual",
+      "format": "Virtual",
+      "category": "Webinar",
+      "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MCFLDQWAVXTNFF5KRTBQLZDQOMT4",
+      "source": "USSF Front Door",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "USSF Front Door",
+          "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MCFLDQWAVXTNFF5KRTBQLZDQOMT4"
+        }
+      ]
+    },
+    {
+      "title": "VELOCITY: SPACE NUCLEAR ENERGY",
+      "start_date": "2027-01-27",
+      "end_date": null,
+      "location": "The BR-DGE | 777 S. Aviation Blvd., 2nd Floor, Ste. 210, El Segundo, CA 90247",
+      "format": "In person",
+      "category": "Industry day",
+      "url": "https://spacewerx.us/events-calendar/velocity-space-nuclear-energy/",
+      "source": "SpaceWERX",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "SpaceWERX",
+          "url": "https://spacewerx.us/events-calendar/velocity-space-nuclear-energy/"
+        }
+      ]
+    },
+    {
+      "title": "SmallSat Symposium",
+      "start_date": "2027-02-09",
+      "end_date": "2027-02-11",
+      "location": "Mountain View, CA",
+      "format": "In person",
+      "category": "Conference",
+      "url": "https://smallsatshow.com/",
+      "source": "NASA S3VI",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "NASA S3VI",
+          "url": "https://smallsatshow.com/"
+        }
+      ]
+    },
+    {
+      "title": "Small Satellites & Services International Forum (SSSIF)",
+      "start_date": "2027-02-16",
+      "end_date": "2027-02-18",
+      "location": "Malaga, Spain",
+      "format": "In person",
+      "category": "Networking / forum",
+      "url": "https://sssif.com/",
+      "source": "NASA S3VI",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "NASA S3VI",
+          "url": "https://sssif.com/"
+        }
+      ]
+    },
+    {
+      "title": "Miami Space Summit",
+      "start_date": "2027-02-17",
+      "end_date": "2027-02-17",
+      "location": "Miami, FL",
+      "format": "In person",
+      "category": "Conference",
+      "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MCRJUQSSCA6ZDUPDYPY5ICOKQDVU",
+      "source": "USSF Front Door",
+      "organizations": "COMSO",
+      "sources": [
+        {
+          "name": "USSF Front Door",
+          "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MCRJUQSSCA6ZDUPDYPY5ICOKQDVU"
+        }
+      ]
+    },
+    {
+      "title": "Introduction to Flight Software and F Prime",
+      "start_date": "2027-02-22",
+      "end_date": "2027-02-24",
+      "location": "Caltech, Pasadena, CA",
+      "format": "In person",
+      "category": "Industry event",
+      "url": "https://fprime.jpl.nasa.gov/news/2026/11/10/two-workshops-scheduled-for-february-2027-at-caltech/",
+      "source": "NASA S3VI",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "NASA S3VI",
+          "url": "https://fprime.jpl.nasa.gov/news/2026/11/10/two-workshops-scheduled-for-february-2027-at-caltech/"
+        }
+      ]
+    },
+    {
+      "title": "Advanced F Prime Flight Software Development Workshop",
+      "start_date": "2027-02-25",
+      "end_date": "2027-02-26",
+      "location": "Caltech, Pasadena, CA",
+      "format": "In person",
+      "category": "Workshop",
+      "url": "https://fprime.jpl.nasa.gov/news/2026/11/10/two-workshops-scheduled-for-february-2027-at-caltech/",
+      "source": "NASA S3VI",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "NASA S3VI",
+          "url": "https://fprime.jpl.nasa.gov/news/2026/11/10/two-workshops-scheduled-for-february-2027-at-caltech/"
+        }
+      ]
+    },
+    {
+      "title": "IEEE Aerospace Conference",
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-13",
+      "location": "Big Sky, MT",
+      "format": "In person",
+      "category": "Conference",
+      "url": "https://www.aeroconf.org/",
+      "source": "NASA S3VI",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "NASA S3VI",
+          "url": "https://www.aeroconf.org/"
+        }
+      ]
+    },
+    {
+      "title": "CubeSat Developers Workshop",
+      "start_date": "2027-03-30",
+      "end_date": "2027-04-01",
+      "location": "CalPoly, San Luis Obispo, CA",
+      "format": "In person",
+      "category": "Workshop",
+      "url": "https://www.cubesatdw.org/",
+      "source": "NASA S3VI",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "NASA S3VI",
+          "url": "https://www.cubesatdw.org/"
+        }
+      ]
+    },
+    {
+      "title": "Space Symposium",
+      "start_date": "2027-04-12",
+      "end_date": "2027-04-15",
+      "location": "The Broadmoor, Colorado Springs, CO USA",
+      "format": "In person",
+      "category": "Conference",
+      "url": "https://www.spacefoundation.org/events/space-symposium/",
+      "source": "Space Foundation",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "Space Foundation",
+          "url": "https://www.spacefoundation.org/events/space-symposium/"
+        },
+        {
+          "name": "NASA S3VI",
+          "url": "https://www.spacesymposium.org/"
+        }
+      ]
+    },
+    {
+      "title": "MILSATCOM USA 2027",
+      "start_date": "2027-06-14",
+      "end_date": "2027-06-16",
+      "location": "Arlington, VA",
+      "format": "In person",
+      "category": "Industry event",
+      "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MC4GGSZ3SUMZFTHJT4Q7H3EHEFWI",
+      "source": "USSF Front Door",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "USSF Front Door",
+          "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MC4GGSZ3SUMZFTHJT4Q7H3EHEFWI"
+        }
+      ]
+    },
+    {
+      "title": "Small Satellite Conference",
+      "start_date": "2027-08-01",
+      "end_date": "2027-08-04",
+      "location": "Salt Lake City, UT",
+      "format": "In person",
+      "category": "Conference",
+      "url": "https://smallsat.org/",
+      "source": "NASA S3VI",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "NASA S3VI",
+          "url": "https://smallsat.org/"
+        }
+      ]
+    },
+    {
+      "title": "Value of Space Summit VIII",
+      "start_date": "2027-08-30",
+      "end_date": "2027-09-02",
+      "location": "Colorado Springs, Colorado",
+      "format": "In person",
+      "category": "Conference",
+      "url": "https://spaceisac.org/events",
+      "source": "Space ISAC",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "Space ISAC",
+          "url": "https://spaceisac.org/events"
+        }
+      ]
+    },
+    {
+      "title": "Advanced Maui Optical and Space Surveillance Technologies (AMOS) Conference",
+      "start_date": "2027-09-14",
+      "end_date": "2027-09-17",
+      "location": "Maui, HI",
+      "format": "In person",
+      "category": "Conference",
+      "url": "https://amostech.com/",
+      "source": "NASA S3VI",
+      "organizations": "",
+      "sources": [
+        {
+          "name": "NASA S3VI",
+          "url": "https://amostech.com/"
+        }
+      ]
+    }
+  ],
+  "source_state": {
+    "SpaceWERX": {
+      "status": "ok",
+      "last_success": "2026-12-20T22:32:09.733877+00:00",
+      "events": [
+        {
+          "title": "SpaceWERX Funding Opportunities Webinar: What’s Coming and How to Compete",
+          "start_date": "2027-01-06",
+          "end_date": null,
+          "location": "Virtual Event",
+          "format": "Virtual",
+          "category": "Webinar",
+          "url": "https://spacewerx.us/events-calendar/spacewerx-funding-opportunities-webinar-whats-coming-and-how-to-compete/",
+          "source": "SpaceWERX",
+          "organizations": ""
+        },
+        {
+          "title": "VELOCITY: SPACE NUCLEAR ENERGY",
+          "start_date": "2027-01-27",
+          "end_date": null,
+          "location": "The BR-DGE | 777 S. Aviation Blvd., 2nd Floor, Ste. 210, El Segundo, CA 90247",
+          "format": "In person",
+          "category": "Industry day",
+          "url": "https://spacewerx.us/events-calendar/velocity-space-nuclear-energy/",
+          "source": "SpaceWERX",
+          "organizations": ""
+        }
+      ]
+    },
+    "Catalyst Campus": {
+      "status": "ok",
+      "last_success": "2026-12-20T22:32:09.733877+00:00",
+      "events": []
+    },
+    "Space ISAC": {
+      "status": "ok",
+      "last_success": "2026-12-20T22:32:09.733877+00:00",
+      "events": [
+        {
+          "title": "Value of Space Summit VIII",
+          "start_date": "2027-08-30",
+          "end_date": "2027-09-02",
+          "location": "Colorado Springs, Colorado",
+          "format": "In person",
+          "category": "Conference",
+          "url": "https://spaceisac.org/events",
+          "source": "Space ISAC",
+          "organizations": ""
+        }
+      ]
+    },
+    "Space Foundation": {
+      "status": "ok",
+      "last_success": "2026-12-20T22:32:09.733877+00:00",
+      "events": [
+        {
+          "title": "Space Symposium",
+          "start_date": "2027-04-12",
+          "end_date": "2027-04-15",
+          "location": "The Broadmoor, Colorado Springs, CO USA",
+          "format": "In person",
+          "category": "Conference",
+          "url": "https://www.spacefoundation.org/events/space-symposium/",
+          "source": "Space Foundation",
+          "organizations": ""
+        }
+      ]
+    },
+    "USSF Front Door": {
+      "status": "ok",
+      "last_success": "2026-12-20T22:32:09.733877+00:00",
+      "events": [
+        {
+          "title": "Commercial Space Week",
+          "start_date": "2027-01-11",
+          "end_date": "2027-01-14",
+          "location": "Orlando, FL",
+          "format": "In person",
+          "category": "Conference",
+          "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MCJJKWVICU6ZD7FDJ75G3MQFG5HM",
+          "source": "USSF Front Door",
+          "organizations": "SLD30 – Vandenberg SFB, SLD45 – Patrick SFB, SYD84 – SBMWT"
+        },
+        {
+          "title": "Connecting Industry in 2027: Cislunar Collaboration Forum",
+          "start_date": "2027-01-12",
+          "end_date": "2027-01-12",
+          "location": "Virtual",
+          "format": "Virtual",
+          "category": "Networking / forum",
+          "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MCM5CWIXDT45DY3IVPRE4JUUV5DE",
+          "source": "USSF Front Door",
+          "organizations": ""
+        },
+        {
+          "title": "Hyperspace Challenge Webinar",
+          "start_date": "2027-01-21",
+          "end_date": "2027-01-21",
+          "location": "Virtual",
+          "format": "Virtual",
+          "category": "Webinar",
+          "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MCFLDQWAVXTNFF5KRTBQLZDQOMT4",
+          "source": "USSF Front Door",
+          "organizations": ""
+        },
+        {
+          "title": "Miami Space Summit",
+          "start_date": "2027-02-17",
+          "end_date": "2027-02-17",
+          "location": "Miami, FL",
+          "format": "In person",
+          "category": "Conference",
+          "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MCRJUQSSCA6ZDUPDYPY5ICOKQDVU",
+          "source": "USSF Front Door",
+          "organizations": "COMSO"
+        },
+        {
+          "title": "MILSATCOM USA 2027",
+          "start_date": "2027-06-14",
+          "end_date": "2027-06-16",
+          "location": "Arlington, VA",
+          "format": "In person",
+          "category": "Industry event",
+          "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/events/MC4GGSZ3SUMZFTHJT4Q7H3EHEFWI",
+          "source": "USSF Front Door",
+          "organizations": ""
+        }
+      ]
+    },
+    "NASA S3VI": {
+      "status": "ok",
+      "last_success": "2026-12-20T22:32:09.733877+00:00",
+      "events": [
+        {
+          "title": "SciTech Forum",
+          "start_date": "2027-01-11",
+          "end_date": "2027-01-15",
+          "location": "Orlando, FL",
+          "format": "In person",
+          "category": "Networking / forum",
+          "url": "https://scitech.aiaa.org/",
+          "source": "NASA S3VI",
+          "organizations": ""
+        },
+        {
+          "title": "SmallSat Symposium",
+          "start_date": "2027-02-09",
+          "end_date": "2027-02-11",
+          "location": "Mountain View, CA",
+          "format": "In person",
+          "category": "Conference",
+          "url": "https://smallsatshow.com/",
+          "source": "NASA S3VI",
+          "organizations": ""
+        },
+        {
+          "title": "Small Satellites & Services International Forum (SSSIF)",
+          "start_date": "2027-02-16",
+          "end_date": "2027-02-18",
+          "location": "Malaga, Spain",
+          "format": "In person",
+          "category": "Networking / forum",
+          "url": "https://sssif.com/",
+          "source": "NASA S3VI",
+          "organizations": ""
+        },
+        {
+          "title": "Introduction to Flight Software and F Prime",
+          "start_date": "2027-02-22",
+          "end_date": "2027-02-24",
+          "location": "Caltech, Pasadena, CA",
+          "format": "In person",
+          "category": "Industry event",
+          "url": "https://fprime.jpl.nasa.gov/news/2026/11/10/two-workshops-scheduled-for-february-2027-at-caltech/",
+          "source": "NASA S3VI",
+          "organizations": ""
+        },
+        {
+          "title": "Advanced F Prime Flight Software Development Workshop",
+          "start_date": "2027-02-25",
+          "end_date": "2027-02-26",
+          "location": "Caltech, Pasadena, CA",
+          "format": "In person",
+          "category": "Workshop",
+          "url": "https://fprime.jpl.nasa.gov/news/2026/11/10/two-workshops-scheduled-for-february-2027-at-caltech/",
+          "source": "NASA S3VI",
+          "organizations": ""
+        },
+        {
+          "title": "IEEE Aerospace Conference",
+          "start_date": "2027-03-06",
+          "end_date": "2027-03-13",
+          "location": "Big Sky, MT",
+          "format": "In person",
+          "category": "Conference",
+          "url": "https://www.aeroconf.org/",
+          "source": "NASA S3VI",
+          "organizations": ""
+        },
+        {
+          "title": "CubeSat Developers Workshop",
+          "start_date": "2027-03-30",
+          "end_date": "2027-04-01",
+          "location": "CalPoly, San Luis Obispo, CA",
+          "format": "In person",
+          "category": "Workshop",
+          "url": "https://www.cubesatdw.org/",
+          "source": "NASA S3VI",
+          "organizations": ""
+        },
+        {
+          "title": "42nd Space Symposium",
+          "start_date": "2027-04-12",
+          "end_date": "2027-04-15",
+          "location": "Colorado Springs, CO",
+          "format": "In person",
+          "category": "Conference",
+          "url": "https://www.spacesymposium.org/",
+          "source": "NASA S3VI",
+          "organizations": ""
+        },
+        {
+          "title": "Small Satellite Conference",
+          "start_date": "2027-08-01",
+          "end_date": "2027-08-04",
+          "location": "Salt Lake City, UT",
+          "format": "In person",
+          "category": "Conference",
+          "url": "https://smallsat.org/",
+          "source": "NASA S3VI",
+          "organizations": ""
+        },
+        {
+          "title": "Advanced Maui Optical and Space Surveillance Technologies (AMOS) Conference",
+          "start_date": "2027-09-14",
+          "end_date": "2027-09-17",
+          "location": "Maui, HI",
+          "format": "In person",
+          "category": "Conference",
+          "url": "https://amostech.com/",
+          "source": "NASA S3VI",
+          "organizations": ""
+        }
+      ]
+    }
+  }
+}
