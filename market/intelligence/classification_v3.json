@@ -1,0 +1,2974 @@
+{
+  "version": "3.0.0-preview.1",
+  "audit_date": "2026-12-20",
+  "baseline_fiscal_years": [
+    2022,
+    2026
+  ],
+  "policy": "Exact award ID + awarding agency, only if V2 has already included as mission unclassified. No new discovery, alias-only rules, scope exclusions, or changes to overlapping mission counts. Proposed review status is not an authoritative government classification.",
+  "taxonomy_source": "Existing SpaceHeadlines V2 mission IDs; independent crosswalk, not an official USSF taxonomy.",
+  "organization_crosswalk": [
+    {
+      "portfolio": "Space Access",
+      "system_delta": "SYD 80",
+      "candidate_missions": [
+        "space-access",
+        "space-mobility-logistics"
+      ],
+      "as_of": "2026-10",
+      "source": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/learn",
+      "use": "Context only; verify individual award and historical organization. Do not classify on organization alone."
+    },
+    {
+      "portfolio": "Infrastructure",
+      "system_delta": "SYD 81",
+      "candidate_missions": [
+        "enterprise-support",
+        "ground-infrastructure"
+      ],
+      "as_of": "2026-10",
+      "source": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/learn",
+      "use": "Context only; verify individual award and historical organization. Do not classify on organization alone."
+    },
+    {
+      "portfolio": "Missile Warning & Tracking",
+      "system_delta": "SYD 84",
+      "candidate_missions": [
+        "missile-warning-tracking"
+      ],
+      "as_of": "2026-10",
+      "source": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/learn",
+      "use": "Context only; verify individual award and historical organization. Do not classify on organization alone."
+    },
+    {
+      "portfolio": "BMC3I",
+      "system_delta": "SYD 85",
+      "candidate_missions": [
+        "space-c2",
+        "sda",
+        "ground-infrastructure",
+        "isr"
+      ],
+      "as_of": "2026-10",
+      "source": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/learn",
+      "use": "Context only; verify individual award and historical organization. Do not classify on organization alone."
+    },
+    {
+      "portfolio": "SATCOM & PNT",
+      "system_delta": "SYD 88",
+      "candidate_missions": [
+        "satcom"
+      ],
+      "as_of": "2026-10",
+      "source": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/learn",
+      "use": "Context only; verify individual award and historical organization. Do not classify on organization alone."
+    },
+    {
+      "portfolio": "Space Combat Power",
+      "system_delta": "SYD 89",
+      "candidate_missions": [
+        "space-control-protection"
+      ],
+      "as_of": "2026-10",
+      "source": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/learn",
+      "use": "Context only; verify individual award and historical organization. Do not classify on organization alone."
+    },
+    {
+      "portfolio": "Space-Based Sensing & Targeting",
+      "system_delta": "SYD 810",
+      "candidate_missions": [
+        "isr"
+      ],
+      "as_of": "2026-10",
+      "source": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/learn",
+      "use": "Context only; verify individual award and historical organization. Do not classify on organization alone."
+    },
+    {
+      "portfolio": "SATCOM & PNT",
+      "system_delta": "SYD 831",
+      "candidate_missions": [
+        "pnt"
+      ],
+      "as_of": "2026-10",
+      "source": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/learn",
+      "use": "Context only; verify individual award and historical organization. Do not classify on organization alone."
+    }
+  ],
+  "source_registry": [
+    {
+      "name": "USSF Front Door Learn and briefings",
+      "url": "https://sscfrontdoor.experience.crmforce.mil/SSCFrontDoor/s/learn"
+    },
+    {
+      "name": "SSC System Delta infographic (Feb 2026)",
+      "url": "https://www.ssc.spaceforce.mil/Portals/3/SYD%20Infographic%20MAR2026.pdf"
+    },
+    {
+      "name": "NASA Science Missions",
+      "url": "https://science.nasa.gov/science-missions/"
+    },
+    {
+      "name": "NASA Earth Missions",
+      "url": "https://science.nasa.gov/missions-/"
+    }
+  ],
+  "ambiguity_guards": [
+    "Never classify SDA alone: Space Domain Awareness vs. Space Development Agency.",
+    "Never classify generic ATLAS, Orion, Dragonfly, GPS, or C2 by text-only alias without validated context.",
+    "Do not infer the end mission from awarding office, recipient, NAICS, or PSC alone.",
+    "Distinguish space science, Earth observation, and planetary defense from security-oriented SDA.",
+    "Do not exclude candidate airborne or generic DOE awards until scope and policy review."
+  ],
+  "program_dictionary": [
+    {
+      "program": "Orion",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Human spaceflight"
+      ],
+      "award_ids": [
+        "CONT_AWD_NNJ06TA25C_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.nasa.gov/reference/management-roles-and-facilities/"
+      ]
+    },
+    {
+      "program": "Dragonfly",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80MSFC22F0048_8000_80MSFC20D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/dragonfly/"
+      ]
+    },
+    {
+      "program": "NEO Surveyor",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary defense"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0020F0054_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/neo-surveyor/"
+      ]
+    },
+    {
+      "program": "GRACE-C (formerly Mass Change)",
+      "mission_id": "isr",
+      "capabilities": [
+        "Earth gravity and water cycle"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0021F0037_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.nasa.gov/wp-content/uploads/2024/03/nasa-fy-2025-congressional-justification.pdf#page=276"
+      ]
+    },
+    {
+      "program": "GeoXO",
+      "mission_id": "isr",
+      "capabilities": [
+        "Weather and environmental observation"
+      ],
+      "award_ids": [
+        "CONT_AWD_80GSFC24CA001_8000_-NONE-_-NONE-",
+        "CONT_AWD_80GSFC23CA044_8000_-NONE-_-NONE-",
+        "CONT_AWD_80GSFC23CA072_8000_-NONE-_-NONE-",
+        "CONT_AWD_80GSFC25CA013_8000_-NONE-_-NONE-",
+        "CONT_AWD_80GSFC24CA035_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.nesdis.noaa.gov/our-satellites/future-programs/geostationary-extended-observations-geoxo"
+      ]
+    },
+    {
+      "program": "Hubble Space Telescope",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Astronomy"
+      ],
+      "award_ids": [
+        "CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/19940032288"
+      ]
+    },
+    {
+      "program": "Ares I-X",
+      "mission_id": "space-access",
+      "capabilities": [
+        "Launch vehicle development"
+      ],
+      "award_ids": [
+        "CONT_AWD_NNM07AA75C_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.nasa.gov/wp-content/uploads/2018/09/396682main_ares_i-x-pk.pdf"
+      ]
+    },
+    {
+      "program": "IMAP",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Heliophysics"
+      ],
+      "award_ids": [
+        "CONT_AWD_80MSFC21F0224_8000_80MSFC20D0004_8000",
+        "CONT_AWD_80GSFC19C0027_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/imap/"
+      ]
+    },
+    {
+      "program": "NISAR",
+      "mission_id": "isr",
+      "capabilities": [
+        "Earth observation"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0710_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.jpl.nasa.gov/missions/nasa-isro-synthetic-aperture-radar-nisar/"
+      ]
+    },
+    {
+      "program": "Chandra X-ray Observatory (CXO)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Astronomy"
+      ],
+      "award_ids": [
+        "CONT_AWD_MSFC0200308DNAS803060_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://wwwastro.msfc.nasa.gov/xray/index.html"
+      ]
+    },
+    {
+      "program": "Surface Biology & Geology (SBG)",
+      "mission_id": "isr",
+      "capabilities": [
+        "Earth observation"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0021F0036_8000_80NM0018D0004_8000",
+        "CONT_AWD_80NM0025F7004_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0021F0036_8000_80NM0018D0004_8000",
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0025F7004_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Multi-slit Solar Explorer (MUSE)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Heliophysics"
+      ],
+      "award_ids": [
+        "CONT_AWD_80GSFC21C0011_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80GSFC21C0011_8000_-NONE-_-NONE-"
+      ]
+    },
+    {
+      "program": "NASA Sounding Rocket Operations (NSROC)",
+      "mission_id": "space-access",
+      "capabilities": [
+        "Suborbital launch services"
+      ],
+      "award_ids": [
+        "CONT_AWD_80GSFC23CA077_8000_-NONE-_-NONE-",
+        "CONT_AWD_NNG16WA70C_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-awards-sounding-rocket-operations-follow-on-contract/",
+        "https://science.nasa.gov/heliophysics/programs/sounding-rockets/"
+      ]
+    },
+    {
+      "program": "Spacecraft engineering R&D services",
+      "mission_id": "enterprise-support",
+      "capabilities": [
+        "Cross-cutting technical services"
+      ],
+      "award_ids": [
+        "CONT_AWD_N0017320C2021_9700_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_N0017320C2021_9700_-NONE-_-NONE-"
+      ]
+    },
+    {
+      "program": "Advanced Multi-Mission Operations System (AMMOS)",
+      "mission_id": "ground-infrastructure",
+      "capabilities": [
+        "Shared mission operations"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0020F0080_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://deepspace.jpl.nasa.gov/files/6_NASA_MOCS_2014_10_01_14.pdf#page=10"
+      ]
+    },
+    {
+      "program": "Mars Science Laboratory",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0607_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0607_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Wide-Field Infrared Survey Telescope (WFIRST / Roman)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Astronomy"
+      ],
+      "award_ids": [
+        "CONT_AWD_80GSFC19C0054_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80GSFC19C0054_8000_-NONE-_-NONE-"
+      ]
+    },
+    {
+      "program": "SPHEREx",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Astronomy"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0517_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/spherex/"
+      ]
+    },
+    {
+      "program": "INCUS",
+      "mission_id": "isr",
+      "capabilities": [
+        "Atmospheric observation"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0022F0041_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/incus/"
+      ]
+    },
+    {
+      "program": "TRACERS",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Heliophysics"
+      ],
+      "award_ids": [
+        "CONT_AWD_80GSFC18C0008_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/tracers/"
+      ]
+    },
+    {
+      "program": "Weather System Follow-on – Microwave (WSF-M)",
+      "mission_id": "isr",
+      "capabilities": [
+        "Environmental monitoring"
+      ],
+      "award_ids": [
+        "CONT_AWD_FA881018C0002_9700_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.ssc.spaceforce.mil/Portals/3/SSC%20Space%20Sensing%20Fact%20Sheets_v5.pdf#page=5"
+      ]
+    },
+    {
+      "program": "VIPER",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Lunar science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80JSC020F0220_8000_80HQTR19D0005_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/lunar-science/programs/clps/"
+      ]
+    },
+    {
+      "program": "Compton Spectrometer and Imager (COSI)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Astronomy"
+      ],
+      "award_ids": [
+        "CONT_AWD_80GSFC21C0059_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80GSFC21C0059_8000_-NONE-_-NONE-"
+      ]
+    },
+    {
+      "program": "Digital Bloodhound",
+      "mission_id": "space-cybersecurity",
+      "capabilities": [
+        "Defensive space cybersecurity"
+      ],
+      "award_ids": [
+        "CONT_AWD_47QFMA24F0023_4732_GS00Q14OADS610_4732"
+      ],
+      "sources": [
+        "https://www.mtsi-va.com/mtsi-awarded-640m-digital-bloodhound-program/"
+      ]
+    },
+    {
+      "program": "Mars Reconnaissance Orbiter",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0629_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/"
+      ]
+    },
+    {
+      "program": "EnVision",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0019F0090_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0019F0090_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "CRISTAL",
+      "mission_id": "isr",
+      "capabilities": [
+        "Cryosphere monitoring"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0023F0035_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://sup.apex.esa.int/en/missions/cristal"
+      ]
+    },
+    {
+      "program": "Blossom Point Tracking Facility",
+      "mission_id": "ground-infrastructure",
+      "capabilities": [
+        "Satellite ground operations"
+      ],
+      "award_ids": [
+        "CONT_AWD_FA880619C0003_9700_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.nrl.navy.mil/Media/News/Article/4560246/naval-research-lab-tracking-station-steers-space-operations-70-years-of-eyes-in/"
+      ]
+    },
+    {
+      "program": "Skyfall",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Mars technology demonstration"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0026F7029_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0026F7029_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Mars Ascent Vehicle",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Mars exploration"
+      ],
+      "award_ids": [
+        "CONT_AWD_80MSFC22CA005_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80MSFC22CA005_8000_-NONE-_-NONE-"
+      ]
+    },
+    {
+      "program": "Rosalind Franklin (ExoMars)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Mars exploration"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0024F0002_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/rosalind-franklin/"
+      ]
+    },
+    {
+      "program": "Advanced Tracking and Launch Analysis System (ATLAS)",
+      "mission_id": "sda",
+      "capabilities": [
+        "Space situational awareness"
+      ],
+      "award_ids": [
+        "CONT_AWD_FA880622F0009_9700_FA880621D0003_9700"
+      ],
+      "sources": [
+        "https://www.ssc.spaceforce.mil/Newsroom/Article-Display/Article/4319013/us-space-forces-atlas-system-achieves-operational-acceptance-revolutionizing-sp"
+      ]
+    },
+    {
+      "program": "HelioSwarm",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Heliophysics"
+      ],
+      "award_ids": [
+        "CONT_AWD_80ARC024CA007_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/helioswarm/"
+      ]
+    },
+    {
+      "program": "Mars Program Management",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Mars exploration support"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0603_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0603_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "GOES-R",
+      "mission_id": "isr",
+      "capabilities": [
+        "Weather observation"
+      ],
+      "award_ids": [
+        "CONT_AWD_NNG09HR00C_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.nesdis.noaa.gov/our-satellites/future-programs/geostationary-extended-observations-geoxo"
+      ]
+    },
+    {
+      "program": "Juno",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0452_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/juno/"
+      ]
+    },
+    {
+      "program": "Commercial Lunar Payload Services (CLPS)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Lunar delivery and science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80JSC022F0022_8000_80HQTR19D0010_8000",
+        "CONT_AWD_80JSC026F7009_8000_80HQTR19D0010_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/lunar-science/programs/clps/"
+      ]
+    },
+    {
+      "program": "Solar electric propulsion demonstration",
+      "mission_id": "emerging-technologies",
+      "capabilities": [
+        "Advanced propulsion"
+      ],
+      "award_ids": [
+        "CONT_AWD_NNC16CA21C_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_NNC16CA21C_8000_-NONE-_-NONE-"
+      ]
+    },
+    {
+      "program": "VERITAS",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Venus exploration"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0020F0035_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0020F0035_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Surface Water and Ocean Topography (SWOT)",
+      "mission_id": "isr",
+      "capabilities": [
+        "Earth observation"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0561_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0561_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Planetary Science Program Support",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0560_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0560_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Cryogenic smart propulsion flight demonstration",
+      "mission_id": "emerging-technologies",
+      "capabilities": [
+        "Advanced propulsion"
+      ],
+      "award_ids": [
+        "CONT_AWD_80MSFC21CA004_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80MSFC21CA004_8000_-NONE-_-NONE-"
+      ]
+    },
+    {
+      "program": "JPL lunar drones",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Lunar technology demonstration"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0026F7025_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0026F7025_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Cooperative Autonomous Distributed Robotic Explorers (CADRE)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Lunar robotics"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0020F0013_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0020F0013_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Advanced space vehicle research (SESPD II)",
+      "mission_id": "space-systems-manufacturing",
+      "capabilities": [
+        "Spacecraft hardware and software development"
+      ],
+      "award_ids": [
+        "CONT_AWD_N0017322C2002_9700_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_N0017322C2002_9700_-NONE-_-NONE-"
+      ]
+    },
+    {
+      "program": "Astrophysics research and guest observer support",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Astronomy research"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0610_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0610_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Magnetospheric Multiscale (MMS)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Heliophysics"
+      ],
+      "award_ids": [
+        "CONT_AWD_NNG04EB99C_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_NNG04EB99C_8000_-NONE-_-NONE-"
+      ]
+    },
+    {
+      "program": "Cold Atom Laboratory (CAL)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Microgravity science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0581_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/cold-atom-laboratory/"
+      ]
+    },
+    {
+      "program": "Planetary Data System (PDS)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary science data"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0021F0057_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0021F0057_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Lucy",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary science"
+      ],
+      "award_ids": [
+        "CONT_AWD_NNM16AA08C_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/lucy/"
+      ]
+    },
+    {
+      "program": "Mars Odyssey",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0595_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/odyssey/"
+      ]
+    },
+    {
+      "program": "Great Observatory Maturation Program (GOMAP)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Astronomy mission development"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0024F0010_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/wp-content/uploads/2023/12/tor-hwo-start-final-fy23-signed.pdf"
+      ]
+    },
+    {
+      "program": "Satellite Needs Working Group (SNWG)",
+      "mission_id": "isr",
+      "capabilities": [
+        "Earth observation data products"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0020F0044_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20240015130/downloads/AGU24%20SY021%20SNWG%20Survey%20Analysis%20Poster.pdf"
+      ]
+    },
+    {
+      "program": "Planetary instrument concept studies",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0613_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0613_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Exoplanet Exploration Program (ExEP)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Astronomy"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0020F0074_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0020F0074_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Cryogenic demonstration mission",
+      "mission_id": "emerging-technologies",
+      "capabilities": [
+        "Cryogenic technology"
+      ],
+      "award_ids": [
+        "CONT_AWD_80MSFC21CA001_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80MSFC21CA001_8000_-NONE-_-NONE-"
+      ]
+    },
+    {
+      "program": "Soil Moisture Active Passive (SMAP)",
+      "mission_id": "isr",
+      "capabilities": [
+        "Earth observation"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0533_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/smap/"
+      ]
+    },
+    {
+      "program": "Euclid",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Astronomy"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0576_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0576_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "FALCON-Radar",
+      "mission_id": "isr",
+      "capabilities": [
+        "Atmospheric satellite observation"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0026F7037_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0026F7037_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Outer solar system and asteroid research",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0612_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0612_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Far-Side Seismic Suite",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Lunar science"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0021F0042_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0021F0042_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Mars technology development",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary mission development"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0439_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0439_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Radioisotope Power Systems (RPS)",
+      "mission_id": "emerging-technologies",
+      "capabilities": [
+        "Space power"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0546_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0546_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Space Geodesy Project (SGP)",
+      "mission_id": "ground-infrastructure",
+      "capabilities": [
+        "Ground geodetic infrastructure"
+      ],
+      "award_ids": [
+        "CONT_AWD_80GSFC18C0072_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://earth.gsfc.nasa.gov/geo/networks/sgp"
+      ]
+    },
+    {
+      "program": "Electrojet Zeeman Imaging Explorer (EZIE)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Heliophysics"
+      ],
+      "award_ids": [
+        "CONT_AWD_80MSFC21F0138_8000_80MSFC20D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/ezie/"
+      ]
+    },
+    {
+      "program": "GRACE-FO",
+      "mission_id": "isr",
+      "capabilities": [
+        "Earth gravity and water cycle"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0569_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0569_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "Space Reactor-1 Freedom",
+      "mission_id": "emerging-technologies",
+      "capabilities": [
+        "Space power"
+      ],
+      "award_ids": [
+        "CONT_AWD_80GRC026FA019_8000_80GRC024DA003_8000",
+        "CONT_AWD_80GRC026FA018_8000_80GRC024DA003_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80GRC026FA019_8000_80GRC024DA003_8000",
+        "https://www.usaspending.gov/award/CONT_AWD_80GRC026FA018_8000_80GRC024DA003_8000"
+      ]
+    },
+    {
+      "program": "Environmental Monitoring for Long Duration Exploration",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Human exploration support"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0572_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0572_8000_80NM0018D0004_8000"
+      ]
+    },
+    {
+      "program": "GeoCarb",
+      "mission_id": "isr",
+      "capabilities": [
+        "Earth observation"
+      ],
+      "award_ids": [
+        "CONT_AWD_80LARC17C0001_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80LARC17C0001_8000_-NONE-_-NONE-"
+      ]
+    },
+    {
+      "program": "Near-Earth Object Surveillance Mission (NEOSM)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Planetary defense"
+      ],
+      "award_ids": [
+        "CONT_AWD_80MSFC20C0043_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/neo-surveyor/"
+      ]
+    },
+    {
+      "program": "Ultraviolet Explorer (UVEX)",
+      "mission_id": "civil-space-exploration",
+      "capabilities": [
+        "Astronomy"
+      ],
+      "award_ids": [
+        "CONT_AWD_80GSFC23CA028_8000_-NONE-_-NONE-"
+      ],
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA028_8000_-NONE-_-NONE-"
+      ]
+    },
+    {
+      "program": "Orbiting Carbon Observatory-2 (OCO-2)",
+      "mission_id": "isr",
+      "capabilities": [
+        "Earth observation"
+      ],
+      "award_ids": [
+        "CONT_AWD_80NM0018F0498_8000_80NM0018D0004_8000"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/oco-2/"
+      ]
+    }
+  ],
+  "reviewed_awards": [
+    {
+      "rank": 1,
+      "award_id": "CONT_AWD_NNJ06TA25C_8000_-NONE-_-NONE-",
+      "net_cents": 190418656821,
+      "transactions": 165,
+      "description": "TAS::80 0124::TAS DESIGN, DEVELOPMENT, TEST&EVALUATION OF PROJECT ORION",
+      "recipient": "LOCKHEED MARTIN CORP",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR33",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_NNJ06TA25C_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Orion",
+      "capability": "Human spaceflight",
+      "source_url": "https://www.nasa.gov/reference/management-roles-and-facilities/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 2,
+      "award_id": "CONT_AWD_80MSFC22F0048_8000_80MSFC20D0004_8000",
+      "net_cents": 133871027100,
+      "transactions": 48,
+      "description": "DRAGONFLY EXTENDED PHASE B MISSION UNDER 80MSFC20D0004 AEROSPACE RESEARCH, DEVELOPMENT AND ENGINEERING SUPPORT (ARDES) II.",
+      "recipient": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC22F0048_8000_80MSFC20D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Dragonfly",
+      "capability": "Planetary science",
+      "source_url": "https://science.nasa.gov/mission/dragonfly/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 3,
+      "award_id": "CONT_AWD_80NM0020F0054_8000_80NM0018D0004_8000",
+      "net_cents": 84789447500,
+      "transactions": 36,
+      "description": "NEAR EARTH OBJECT SURVEYOR (NEO SURVEYOR) PROJECT (71-107722)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0020F0054_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "NEO Surveyor",
+      "capability": "Planetary defense",
+      "source_url": "https://science.nasa.gov/mission/neo-surveyor/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 4,
+      "award_id": "CONT_AWD_80NM0021F0037_8000_80NM0018D0004_8000",
+      "net_cents": 44033765500,
+      "transactions": 23,
+      "description": "MASS CHANGE (MC) PRE-PHASE A AND PHASE A PLAN (89-109861)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0021F0037_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "GRACE-C (formerly Mass Change)",
+      "capability": "Earth gravity and water cycle",
+      "source_url": "https://www.nasa.gov/wp-content/uploads/2024/03/nasa-fy-2025-congressional-justification.pdf#page=276",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 5,
+      "award_id": "CONT_AWD_80GSFC24CA001_8000_-NONE-_-NONE-",
+      "net_cents": 43837460100,
+      "transactions": 29,
+      "description": "DESIGN BUILD AND DELIVER 3 GEOXO SPACECRAFT",
+      "recipient": "LOCKHEED MARTIN CORP",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR15",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC24CA001_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "GeoXO",
+      "capability": "Weather and environmental observation",
+      "source_url": "https://www.nesdis.noaa.gov/our-satellites/future-programs/geostationary-extended-observations-geoxo",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 6,
+      "award_id": "CONT_AWD_80GSFC23CA044_8000_-NONE-_-NONE-",
+      "net_cents": 39595563800,
+      "transactions": 44,
+      "description": "GEOXO IMAGER (GXI) INSTRUMENT IMPLEMENTATION",
+      "recipient": "L3HARRIS TECHNOLOGIES, INC.",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR15",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA044_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "GeoXO",
+      "capability": "Weather and environmental observation",
+      "source_url": "https://www.nesdis.noaa.gov/our-satellites/future-programs/geostationary-extended-observations-geoxo",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 7,
+      "award_id": "CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-",
+      "net_cents": 37648955800,
+      "transactions": 76,
+      "description": "THE PRIMARY ACTIVITIES COVERED BY THIS EFFORT INCLUDE THE FINAL SERVICING MISSION AND SUBSEQUENT OPERATIONS THROUGH END-OF-MISSION. THESE ACTIVITIES INCLUDE: A. SCIENCE PROGRAM IMPLEMENTATION INCLUDING: MISSION PLANNING SUPPORT, SCIENCE PROGRAM DEFINITION SUPPORT, MANAGEMENT OF THE PROPOSAL SELECTION, TIME ALLOCATION, AND GRANT AWARD COMMITTEE PROCESSES, AND SCIENCE COMMUNITY OUTREACH. B. ROUTINE SCIENCE OPERATIONS INCLUDING: PROPOSAL GENERATION AND RECEIPT, OBSERVATION PLANNING AND SCHEDULING, UPDATING INSTRUMENT HANDBOOKS, OBSERVING AND USER SUPPORT, DATA PROCESSING AND PRODUCT GENERATION, ARCHIVAL AND DATA DISTRIBUTION SERVICES, CALIBRATION ASSISTANCE AND DATA ANALYSIS, ANOMALY INVESTIGATION SUPPORT, USER GRANT ADMINISTRATION, OBSERVER ASSISTANCE AND ENGINEERING OPERATIONS SUPPORT. C. GROUND SYSTEM SUSTAINING ENGINEERING INCLUDING: SCIENCE OPERATION SYSTEM MAINTENANCE, INFRASTRUCTURE ADMINISTRATION AND SUPPORT, AND DOCUMENTATION MAINTENANCE D. SERVICING MISSION SUPPORT INCLUDING: PREPARATION AND EXECUTION OF THE OBSERVATORY VERIFICATION PROGRAM, INSTRUMENT DEVELOPMENT SUPPORT, AND OPTICAL ALIGNMENT TESTING SUPPORT E. GENERATION OF PERFORMANCE, SCIENCE RETURN, AND OTHER PERTINENT INFORMATIONAL REPORTS TO THE HSTP F. ASTRONOMICAL COMMUNITY AND GENERAL PUBLIC/EDUCATIONAL OUTREACH G. SPECIAL PROJECTS INCLUDING ORIGINS FORUM AND INDEPENDENT RESEARCH THIS CONTRACT INCLUDES AN ADDITIONAL TWO-YEAR PERIOD AFTER THE END OF HST'S SCIENCE-MISSION.  THIS EXTRA TIME FOLLOWING THE CESSATION OF SCIENTIFIC OBSERVATIONS IS FOR TWO YEARS OF FOLLOW-ON ARCHIVAL RESEARCH. DURING THE FINAL TWO YEARS OF THE CONTRACT, ARCHIVAL OPERATIONS AND MAINTENANCE, AN ARCHIVAL RESEARCH PROPOSAL SELECTION PROCESS AND ASSOCIATED GRANT ADMINISTRATION, AND A PUBLIC OUTREACH PROGRAM WILL CONTINUE. DATA ANALYSIS SOFTWARE WILL ALSO BE MAINTAINED BUT AT A LOWER LEVEL OF SUPPORT SUCH THAT ONLY MODEST ENHANCEMENTS MAY STILL BE MADE.  CONTINUING SUPPORT WILL ALSO INCLUDE THE COORDINATION OF DATA ANALYSIS SOFTWARE THAT IS PRODUCED BY THE ASTRONOMICAL COMMUNITY.  ORIG PSC AR20",
+      "recipient": "ASSOCIATION OF UNIVERSITIES FOR RESEARCH IN ASTRONOMY, INC.",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR21",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Hubble Space Telescope",
+      "capability": "Astronomy",
+      "source_url": "https://ntrs.nasa.gov/citations/19940032288",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 8,
+      "award_id": "CONT_AWD_NNM07AA75C_8000_-NONE-_-NONE-",
+      "net_cents": 36185730900,
+      "transactions": 76,
+      "description": "FIRST DDT AND E, ARES I-X, AND FLIGHT TESTS.  FIRST STAGE WILL BE A FIVE SEGMENT, SOLID ROCKET BOOSTER DERIVED FROM THE SPACE SHUTTLE PROGRAM (SSP) SOLID ROCKET BOOSTER (SRB)/REUSABLE SOLID ROCKET MOTOR (RSRM). THE CONTRACTOR SHALL FURNISH THE NECESSARY MANAGEMENT, ENGINEERING, LABOR, FACILITIES, TOOLS, EQUIPMENT, AND MATERIALS REQUIRED FOR FIRST STAGE DEVELOPMENT, QUALIFICATION, CERTIFICATION AND ACCEPTANCE PROGRAM. ACTIVITIES INCLUDE:  REDESIGN AND TESTING OF THE MOTOR TO INCORPORATE THE FIFTH SEGMENT AND PRODUCTION OF FIVE FULL SCALE GROUND STATIC TEST MOTORS: TWO DEVELOPMENT MOTORS (DMS)-AND THREE QUALIFICATION MOTORS (QMS); STRUCTURAL TEST ARTICLE (STA), GROUND VIBRATION TEST MOTORS (GVTMS) AND OTHER DEVELOPMENT TESTING; REDESIGN OF THE AVIONICS, DECELERATION, SEPARATION, AND FLIGHT TERMINATION SYSTEM (FTS) SUBSYSTEMS; ARES I-X: SIMULATED ARES I OUTER MOLD LINE/MASS PROPERTIES USING MODIFIED SRB/RSRM; AND THREE FLIGHT TEST VEHICLES. TAS::80 0124::TAS",
+      "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_NNM07AA75C_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "space-access",
+      "program": "Ares I-X",
+      "capability": "Launch vehicle development",
+      "source_url": "https://www.nasa.gov/wp-content/uploads/2018/09/396682main_ares_i-x-pk.pdf",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 9,
+      "award_id": "CONT_AWD_80MSFC21F0224_8000_80MSFC20D0004_8000",
+      "net_cents": 35302141200,
+      "transactions": 25,
+      "description": "INTERSTELLAR MAPPING AND ACCELERATION PROBE (IMAP) PHASE CD",
+      "recipient": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC21F0224_8000_80MSFC20D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "IMAP",
+      "capability": "Heliophysics",
+      "source_url": "https://science.nasa.gov/mission/imap/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 10,
+      "award_id": "CONT_AWD_80NM0018F0710_8000_80NM0018D0004_8000",
+      "net_cents": 33337815338,
+      "transactions": 27,
+      "description": "NASA ISRO SYNTHETIC APERTURE RADAR (NISAR) MISSION 89-17620",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0710_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "NISAR",
+      "capability": "Earth observation",
+      "source_url": "https://www.jpl.nasa.gov/missions/nasa-isro-synthetic-aperture-radar-nisar/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 11,
+      "award_id": "CONT_AWD_MSFC0200308DNAS803060_8000_-NONE-_-NONE-",
+      "net_cents": 32547046504,
+      "transactions": 35,
+      "description": "FOLLOW ON CONTRACT TO PROVIDE OPERATIONS AND SCIENCE SUPPORT TO THE CXO",
+      "recipient": "SMITHSONIAN INSTITUTION",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR91",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_MSFC0200308DNAS803060_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Chandra X-ray Observatory (CXO)",
+      "capability": "Astronomy",
+      "source_url": "https://wwwastro.msfc.nasa.gov/xray/index.html",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 12,
+      "award_id": "CONT_AWD_80GSFC23CA040_8000_-NONE-_-NONE-",
+      "net_cents": 28308248841,
+      "transactions": 63,
+      "description": "SPACE AND EARTH SCIENCES DATA ANALYSIS (SESDA V)",
+      "recipient": "ADNET SYSTEMS INC",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA040_8000_-NONE-_-NONE-",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA040_8000_-NONE-_-NONE-",
+      "evidence_type": "needs-review",
+      "note": "Space and Earth science data analysis spans multiple missions; no allocation evidence."
+    },
+    {
+      "rank": 13,
+      "award_id": "CONT_AWD_80NM0021F0036_8000_80NM0018D0004_8000",
+      "net_cents": 24483679500,
+      "transactions": 36,
+      "description": "SURFACE BIOLOGY & GEOLOGY (SBG): PRE-PHASE A AND PHASE A PLAN",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0021F0036_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "Surface Biology & Geology (SBG)",
+      "capability": "Earth observation",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0021F0036_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 14,
+      "award_id": "CONT_AWD_80GSFC23CA072_8000_-NONE-_-NONE-",
+      "net_cents": 23600000000,
+      "transactions": 39,
+      "description": "GEOXO SOUNDER INSTRUMENT",
+      "recipient": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR15",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA072_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "GeoXO",
+      "capability": "Weather and environmental observation",
+      "source_url": "https://www.nesdis.noaa.gov/our-satellites/future-programs/geostationary-extended-observations-geoxo",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 15,
+      "award_id": "CONT_AWD_80GSFC21C0011_8000_-NONE-_-NONE-",
+      "net_cents": 22762808128,
+      "transactions": 43,
+      "description": "MULTI-SLIT SOLAR EXPLORER (MUSE) MISSION PHASE A",
+      "recipient": "LOCKHEED MARTIN CORPORATION",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR13",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC21C0011_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Multi-slit Solar Explorer (MUSE)",
+      "capability": "Heliophysics",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC21C0011_8000_-NONE-_-NONE-",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 16,
+      "award_id": "CONT_AWD_80GSFC23CA077_8000_-NONE-_-NONE-",
+      "net_cents": 19024579532,
+      "transactions": 45,
+      "description": "NSROC IV CONTRACTOR SHALL DESIGN, FABRICATE, INTEGRATE, & PERFORM FLIGHT QUALIFICATION TESTING OF SUB-ORBITAL PAYLOADS, PROVIDE LAUNCH VEHICLES & ASSOCIATED HARDWARE, & PROVIDE VARIOUS ACTIVITIES ASSOCIATED WITH SUBSEQUENT MISSION LAUNCH OPERATIONS",
+      "recipient": "PERATON INC.",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA077_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "space-access",
+      "program": "NASA Sounding Rocket Operations (NSROC)",
+      "capability": "Suborbital launch services",
+      "source_url": "https://www.nasa.gov/news-release/nasa-awards-sounding-rocket-operations-follow-on-contract/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 17,
+      "award_id": "CONT_AWD_N0017320C2021_9700_-NONE-_-NONE-",
+      "net_cents": 17488049670,
+      "transactions": 93,
+      "description": "SPACECRAFT ENGINEERING, SOFTWARE, RESEARCH AND DEVELOPMENT SERVICES",
+      "recipient": "SPACE GROUND SYSTEM SOLUTIONS, INC.",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Navy",
+      "psc": "AR23",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_N0017320C2021_9700_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "enterprise-support",
+      "program": "Spacecraft engineering R&D services",
+      "capability": "Cross-cutting technical services",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_N0017320C2021_9700_-NONE-_-NONE-",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 18,
+      "award_id": "CONT_AWD_80NM0020F0080_8000_80NM0018D0004_8000",
+      "net_cents": 17423477900,
+      "transactions": 32,
+      "description": "ADVANCED MULTI-MISSION OPERATING SYSTEM (AMMOS) (93-107877)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0020F0080_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "ground-infrastructure",
+      "program": "Advanced Multi-Mission Operations System (AMMOS)",
+      "capability": "Shared mission operations",
+      "source_url": "https://deepspace.jpl.nasa.gov/files/6_NASA_MOCS_2014_10_01_14.pdf#page=10",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 19,
+      "award_id": "CONT_AWD_80NM0018F0607_8000_80NM0018D0004_8000",
+      "net_cents": 17063945600,
+      "transactions": 49,
+      "description": "MARS SCIENCE LABORATORY 67-8636",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0607_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Mars Science Laboratory",
+      "capability": "Planetary science",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0607_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 20,
+      "award_id": "CONT_AWD_80GSFC19C0054_8000_-NONE-_-NONE-",
+      "net_cents": 16636474100,
+      "transactions": 52,
+      "description": "THIS CONTRACT IS FOR THE PRODUCTS AND SERVICES ASSOCIATED WITH THE DESIGN PHASE OF THE WIDE-FIELD INFRARED SURVEY TELESCOPE (WFIRST) SCIENCE OPERATIONS CENTER (SOC)",
+      "recipient": "ASSOCIATION OF UNIVERSITIES FOR RESEARCH IN ASTRONOMY, INC.",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR45",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC19C0054_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Wide-Field Infrared Survey Telescope (WFIRST / Roman)",
+      "capability": "Astronomy",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC19C0054_8000_-NONE-_-NONE-",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 21,
+      "award_id": "CONT_AWD_80NM0018F0517_8000_80NM0018D0004_8000",
+      "net_cents": 16405479600,
+      "transactions": 29,
+      "description": "SPHEREX:AN ALL-SKY SPECTRAL SURVEY 71-700089",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0517_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "SPHEREx",
+      "capability": "Astronomy",
+      "source_url": "https://science.nasa.gov/mission/spherex/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 22,
+      "award_id": "CONT_AWD_80NM0022F0041_8000_80NM0018D0004_8000",
+      "net_cents": 16127279800,
+      "transactions": 24,
+      "description": "INCUS (INVESTIGATION OF CONVECTIVE UPDRAFTS) (89-111155)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0022F0041_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "INCUS",
+      "capability": "Atmospheric observation",
+      "source_url": "https://science.nasa.gov/mission/incus/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 23,
+      "award_id": "CONT_AWD_80GSFC18C0008_8000_-NONE-_-NONE-",
+      "net_cents": 15384309989,
+      "transactions": 52,
+      "description": "THE TANDEM RECONNECTION AND CUSP ELECTRODYNAMICS RECONNAISSANCE SATELLITE (TRACERS) IS PROPOSED BY THE CONTRACTOR IN RESPONSE TO THE NATIONAL AERONAUTIC AND SPACE ADMINSTRATION'S (NASA) 2016 HELIOPHYSICS SMALL EXPLORER (SMEX) ANNOUNCEMENT OF OPPORTUNITY (AO). THIS STATEMENT OF WORK (SOW) DESCRIBES THE WORK TO BE CONDUCTED BY THE CONTRACTOR DURING THE PHASE A (TRACERS) PROJECT. THE CONTRACTOR SHALL PROVIDE THE NECESSARY PERSONNEL, MATERIALS, EQUIPMENT, AND FACILITIES TO PRODUCE THE TRACERS PHASE A CONCEPT STUDY REPORT (CSR) THAT ENCOMPASSES: 1. PRINCIPAL INVESTIGATOR PROGRAM OFFICE (PIPO). 2. INSTRUMENT SYSTEM ENGINEERING, INCLUDING INSTRUMENT MISSION ASSURANCE. 3. DESIGN OF A FLIGHT QUALIFIED TRACERS INSTRUMENT MEETING MISSION AND SCIENCE REQUIREMENTS. 4. DEVELOP PLANS IN SUPPORT OF INTEGRATION AND TEST OF THE TRACERS INSTRUMENT FLIGHT SYSTEM. 5. DEVELOP PLANS IN SUPPORT OF ESSENTIAL FIELD OPERATIONS. 6. DEVELOP PLANS IN SUPPORT OF LAUNCH OPERATIONS, FLIGHT OPERATIONS. 7. DEVELOP PLANS FOR AND LEAD THE TRACERS SCIENCE INVESTIGATION, AS WELL AS THE GENERATION OF RESULTING DATA PRODUCTS. THE CONTRACTOR SHALL PROVIDE A BRIEFING ON THE TRACERS SCIENCE AND SCIENCE IMPLEMENTATION PLAN AT THE PHASE A SITE VISIT. THE CONTRACTOR SHALL PROVIDE AN ORGANIZATION CHART DEFINING THE CONTRACTOR ROLES AND RESPONSIBILITIES, REPORTING PROCEDURES, AND LINES OF AUTHORITY. PARTICIPATE IN DEFINING THE RELATIONSHIPS BETWEEN THE CONTRACTOR PIPO AND THE NASA EXPLORERS PROGRAM OFFICE. THE CONTRACTOR SHALL DEVELOP A TRACERS INSTRUMENT SYSTEMS REQUIREMENTS DOCUMENT AND A TRACERS MISSION SYSTEMS REQUIREMENTS DOCUMENT. THE CONTRACTOR SHALL DEVELOP DETAILED BLOCK DIAGRAMS AND TECHNICAL DESCRIPTIONS OF ALL INSTRUMENT SYSTEMS. THE CONTRACTOR SHALL CONDUCT IN-DEPTH INSTRUMENT-LEVEL REVIEWS OF THE PROPOSED INSTRUMENT DESIGN. CONDUCT ESSENTIAL TRADE STUDIES, ANALYSES, MODELING AND SIMULATIONS TO ASSURE COMPLIANCE WITH INSTRUMENT REQUIREMENTS. THE CONTRACTOR SHALL LEAD THE SCIENCE TEAM. THE CONTRACTOR SHALL DEVELOP AN INSTRUMENT-LEVEL TEST PLAN AND PARTICIPATE IN PLANNING FOR INTEGRATION AND TEST. THE CONTRACTOR SHALL PREPARE A DETAILED INSTRUMENT DEVELOPMENT SCHEDULE COVERING ALL MISSION PHASES, LISTING MAJOR MILESTONES AND INCLUDING A DEFINED CRITICAL PATH AND SCHEDULE RESERVES. THE CONTRACTOR SHALL PREPARE UPDATED INSTRUMENT BUDGETS AND REVIEW AND APPROVE THE OVERALL TRACERS BUDGET. THE CONTRACTOR SHALL PREPARE AND SUBMIT THE CONCEPT STUDY REPORT.",
+      "recipient": "THE UNIVERSITY OF IOWA",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC18C0008_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "TRACERS",
+      "capability": "Heliophysics",
+      "source_url": "https://science.nasa.gov/mission/tracers/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 24,
+      "award_id": "CONT_AWD_FA881018C0002_9700_-NONE-_-NONE-",
+      "net_cents": 15365860157,
+      "transactions": 84,
+      "description": "WEATHER SYSTEM FOLLOW-ON - MICROWAVE - SYSTEM DESIGN OF SATELLITE WITH MICROWAVE RADIOMETER AND SENSOR",
+      "recipient": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "psc": "AR35",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_FA881018C0002_9700_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "Weather System Follow-on – Microwave (WSF-M)",
+      "capability": "Environmental monitoring",
+      "source_url": "https://www.ssc.spaceforce.mil/Portals/3/SSC%20Space%20Sensing%20Fact%20Sheets_v5.pdf#page=5",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 25,
+      "award_id": "CONT_AWD_80JSC020F0220_8000_80HQTR19D0005_8000",
+      "net_cents": 15073219200,
+      "transactions": 19,
+      "description": "VOLATILES INVESTIGATING POLAR EXPLORATION ROVER (VIPER) DELIVERY",
+      "recipient": "ASTROBOTIC TECHNOLOGY INC",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR37",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80JSC020F0220_8000_80HQTR19D0005_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "VIPER",
+      "capability": "Lunar science",
+      "source_url": "https://science.nasa.gov/lunar-science/programs/clps/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 26,
+      "award_id": "CONT_AWD_80GSFC21C0059_8000_-NONE-_-NONE-",
+      "net_cents": 13408033300,
+      "transactions": 37,
+      "description": "THE COMPTON SPECTROMETER AND IMAGER (COSI)",
+      "recipient": "REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC21C0059_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Compton Spectrometer and Imager (COSI)",
+      "capability": "Astronomy",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC21C0059_8000_-NONE-_-NONE-",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 27,
+      "award_id": "CONT_AWD_47QFMA24F0023_4732_GS00Q14OADS610_4732",
+      "net_cents": 12994792051,
+      "transactions": 41,
+      "description": "DIGITAL BLOODHOUND",
+      "recipient": "MODERN TECHNOLOGY SOLUTIONS, INC.",
+      "agency": "General Services Administration",
+      "subagency": "Federal Acquisition Service",
+      "psc": "AR15",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_47QFMA24F0023_4732_GS00Q14OADS610_4732",
+      "status": "proposed_map",
+      "mission_id": "space-cybersecurity",
+      "program": "Digital Bloodhound",
+      "capability": "Defensive space cybersecurity",
+      "source_url": "https://www.mtsi-va.com/mtsi-awarded-640m-digital-bloodhound-program/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 28,
+      "award_id": "CONT_AWD_80NM0018F0629_8000_80NM0018D0004_8000",
+      "net_cents": 12387636400,
+      "transactions": 30,
+      "description": "MARS RECONNAISSANCE ORBITER: PHASE E 62-10131",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0629_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Mars Reconnaissance Orbiter",
+      "capability": "Planetary science",
+      "source_url": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 29,
+      "award_id": "CONT_AWD_80NM0019F0090_8000_80NM0018D0004_8000",
+      "net_cents": 12075796200,
+      "transactions": 31,
+      "description": "JPL CONTRIBUTIONS TO ENVISION  42-711260",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0019F0090_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "EnVision",
+      "capability": "Planetary science",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0019F0090_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 30,
+      "award_id": "CONT_AWD_80NM0023F0035_8000_80NM0018D0004_8000",
+      "net_cents": 11465925300,
+      "transactions": 19,
+      "description": "CRISTAL PROJECT - FORMULATION PHASE A/B (89-210198)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0023F0035_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "CRISTAL",
+      "capability": "Cryosphere monitoring",
+      "source_url": "https://sup.apex.esa.int/en/missions/cristal",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 31,
+      "award_id": "CONT_AWD_FA880619C0003_9700_-NONE-_-NONE-",
+      "net_cents": 11050502918,
+      "transactions": 51,
+      "description": "BLOSSOM POINT TRACKING FACILITY NODE",
+      "recipient": "PARSONS GOVERNMENT SERVICES INC.",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "psc": "AR15",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_FA880619C0003_9700_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "ground-infrastructure",
+      "program": "Blossom Point Tracking Facility",
+      "capability": "Satellite ground operations",
+      "source_url": "https://www.nrl.navy.mil/Media/News/Article/4560246/naval-research-lab-tracking-station-steers-space-operations-70-years-of-eyes-in/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 32,
+      "award_id": "CONT_AWD_89233120CNA000134_8900_-NONE-_-NONE-",
+      "net_cents": 10782634685,
+      "transactions": 40,
+      "description": "SYSTEM ENGINEERING AND INTEGRATION (SE&I) SUPPORT AND INDEPENDENT TECHNICAL AND PROGRAMMATIC ANALYSIS FOR THE OFFICES OF DEFENSE NUCLEAR NONPROLIFERATION AND DEFENSE PROGRAMS",
+      "recipient": "THE AEROSPACE CORPORATION",
+      "agency": "Department of Energy",
+      "subagency": "Department of Energy",
+      "psc": "AR16",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_89233120CNA000134_8900_-NONE-_-NONE-",
+      "status": "scope_review",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_89233120CNA000134_8900_-NONE-_-NONE-",
+      "evidence_type": "needs-review",
+      "note": "Generic nuclear-program engineering; potential non-space scope, do not exclude without scope verification."
+    },
+    {
+      "rank": 33,
+      "award_id": "CONT_AWD_80NM0026F7029_8000_80NM0018D0004_8000",
+      "net_cents": 10083460000,
+      "transactions": 5,
+      "description": "SKYFALL (54-233220)THIS TASK PLAN DOCUMENTS AT HIGH-LEVEL THE EFFORT TO DEVELOP SKYFALL, A LOW-COST MARS TECHNOLOGY DEMONSTRATION MISSION THAT WILL DELIVER THREE (3) HELICOPTERS TO THE ARCADIA PLANITIA REGION OF MARS.",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0026F7029_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Skyfall",
+      "capability": "Mars technology demonstration",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0026F7029_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 34,
+      "award_id": "CONT_AWD_80MSFC22CA005_8000_-NONE-_-NONE-",
+      "net_cents": 9984323751,
+      "transactions": 34,
+      "description": "RESEARCH AND DEVELOPMENT SERVICES RELATED TO THE PRODUCTION OF THE MARS ASCENT VEHICLE INTEGRATED SYSTEMCHAN",
+      "recipient": "LOCKHEED MARTIN CORP",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR14",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC22CA005_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Mars Ascent Vehicle",
+      "capability": "Mars exploration",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC22CA005_8000_-NONE-_-NONE-",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 35,
+      "award_id": "CONT_AWD_80NM0024F0002_8000_80NM0018D0004_8000",
+      "net_cents": 9312617100,
+      "transactions": 24,
+      "description": "NASA ROSALIND FRANKLIN MISSION PROJECT (40-712104)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0024F0002_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Rosalind Franklin (ExoMars)",
+      "capability": "Mars exploration",
+      "source_url": "https://science.nasa.gov/mission/rosalind-franklin/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 36,
+      "award_id": "CONT_AWD_FA880622F0009_9700_FA880621D0003_9700",
+      "net_cents": 9044643218,
+      "transactions": 41,
+      "description": "ADVANCED TRACKING AND LAUNCH ANALYSIS SYSTEM",
+      "recipient": "L3HARRIS TECHNOLOGIES, INC.",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_FA880622F0009_9700_FA880621D0003_9700",
+      "status": "proposed_map",
+      "mission_id": "sda",
+      "program": "Advanced Tracking and Launch Analysis System (ATLAS)",
+      "capability": "Space situational awareness",
+      "source_url": "https://www.ssc.spaceforce.mil/Newsroom/Article-Display/Article/4319013/us-space-forces-atlas-system-achieves-operational-acceptance-revolutionizing-sp",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 37,
+      "award_id": "CONT_AWD_80ARC024CA007_8000_-NONE-_-NONE-",
+      "net_cents": 9013076805,
+      "transactions": 24,
+      "description": "HELIOSWARM PROGRAM SUPPORT",
+      "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR13",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80ARC024CA007_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "HelioSwarm",
+      "capability": "Heliophysics",
+      "source_url": "https://science.nasa.gov/mission/helioswarm/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 38,
+      "award_id": "CONT_AWD_80NM0018F0603_8000_80NM0018D0004_8000",
+      "net_cents": 8680652700,
+      "transactions": 79,
+      "description": "MARS PROGRAM MANAGEMENT AND FUTURE PLANNING 60-8583",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0603_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Mars Program Management",
+      "capability": "Mars exploration support",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0603_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 39,
+      "award_id": "CONT_AWD_NNG09HR00C_8000_-NONE-_-NONE-",
+      "net_cents": 8674075700,
+      "transactions": 51,
+      "description": "THE GOVERNMENT IS PROCURING THE NEXT-GENERATION GEOSTATIONARY OPERATIONAL ENVIRONMENTAL SATELLITES (GOES) SERIES TO CONTINUE ITS MISSION THROUGH NEW REQUIREMENTS SPECIFIED IN THE GOES-R LEVEL I REQUIREMENTS DOCUMENT AND MISSION REQUIREMENTS DOCUMENT (MRD). THE FIRST SATELLITE OF THIS NEW SERIES, DESIGNATED AS GOES-R, WILL PROVIDE THE FIRST MAJOR IMPROVEMENT IN INSTRUMENT TECHNOLOGY SINCE GOES-I LAUNCHED IN 1994. THE GOES-R SERIES WILL INTRODUCE OTHER NEW TECHNOLOGIES IN BOTH THE SPACE AND GROUND SEGMENTS. THESE ADVANCES WILL IMPROVE THE NATION'S ABILITY TO MONITOR AND FORECAST WEATHER AND ENVIRONMENTAL PHENOMENA WITH A SIGNIFICANT INCREASE IN THE NUMBER OF PRODUCTS.  ONE OF NOAA'S PRINCIPAL MISSIONS IS TO PROVIDE FORECASTS AND WARNINGS FOR THE UNITED STATES, ITS TERRITORIES, ADJACENT WATERS AND OCEAN AREA FOR THE PROTECTION OF LIFE AND PROPERTY AND ENHANCEMENT OF THE NATIONAL ECONOMY. THIS MISSION REQUIRES THE CAPABILITY TO ACQUIRE, PROCESS, AND DISSEMINATE ENVIRONMENTAL DATA ON AN EXTENSIVE SPATIAL RANGE (GLOBAL, REGIONAL AND LOCAL) ON A VARIETY OF TIME SCALES. THESE DATA INCLUDE, BUT ARE NOT LIMITED TO: GLOBAL IMAGERY; CLOUD AND PRECIPITATION PARAMETERS; ATMOSPHERIC PROFILES OF TEMPERATURE, MOISTURE, WINDS, AEROSOLS, AND OZONE; SURFACE CONDITIONS CONCERNING ICE, SNOW AND VEGETATION; OCEAN PARAMETERS AND SEA-SURFACE TEMPERATURE; AND SOLAR AND IN-SITU SPACE ENVIRONMENT CONDITIONS.  THE STATEMENT OF WORK (SOW) DEFINES THOSE TASKS TO DESIGN, ANALYZE, VALIDATE, DEVELOP, FABRICATE, ASSEMBLE, INTEGRATE, TEST, VERIFY, EVALUATE, DELIVER GOES-R SERIES SATELLITES AND SUPPORT LAUNCH AND POST LAUNCH, SUPPLY AND MAINTAIN THE GROUND SUPPORT EQUIPMENT (GSE), AND SUPPORT THE NOAA SATELLITE OPERATIONS CONTROL CENTER (SOCC).  THE CONTRACTOR SHALL PROVIDE THE PERSONNEL, MATERIALS, FACILITIES, AND OTHER RESOURCES TO DESIGN, VALIDATE, FABRICATE, ASSEMBLE, INTEGRATE, TEST, VERIFY, AND DELIVER GOES-R SERIES SATELLITES AND PROVIDE PRE-LAUNCH, LAUNCH, AND POST-LAUNCH SUPPORT AND TRAINING UNDER THE BASIC CONTRACT, AND OPTIONS WHEN EXERCISED BY THE GOVERNMENT.",
+      "recipient": "LOCKHEED MARTIN CORP",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR35",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_NNG09HR00C_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "GOES-R",
+      "capability": "Weather observation",
+      "source_url": "https://www.nesdis.noaa.gov/our-satellites/future-programs/geostationary-extended-observations-geoxo",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 40,
+      "award_id": "CONT_AWD_80NM0018F0452_8000_80NM0018D0004_8000",
+      "net_cents": 8591500700,
+      "transactions": 29,
+      "description": "JUNO PHASE E 44-16499",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0452_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Juno",
+      "capability": "Planetary science",
+      "source_url": "https://science.nasa.gov/mission/juno/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 41,
+      "award_id": "CONT_AWD_80JSC022F0022_8000_80HQTR19D0010_8000",
+      "net_cents": 8564608000,
+      "transactions": 13,
+      "description": "CLPS TASK ORDER CP-11 CLPS PAYLOADS AND RESEARCH INVESTIGATIONS ON THE SURFACE OF THE MOON",
+      "recipient": "INTUITIVE MACHINES, LLC",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR14",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80JSC022F0022_8000_80HQTR19D0010_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Commercial Lunar Payload Services (CLPS)",
+      "capability": "Lunar delivery and science",
+      "source_url": "https://science.nasa.gov/lunar-science/programs/clps/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 42,
+      "award_id": "CONT_AWD_NNC16CA21C_8000_-NONE-_-NONE-",
+      "net_cents": 8342370000,
+      "transactions": 50,
+      "description": "IGF::OT::IGF NASA, THROUGH THE SPACE TECHNOLOGY MISSION DIRECTORATE (STMD,) SEEKS TO DEMONSTRATE AN ADVANCED SOLAR ELECTRIC PROPULSION (EP) SYSTEM THAT WILL ENABLE FUTURE DEEP SPACE HUMAN AND ROBOTIC EXPLORATION APPLICABLE TO THE UNITED STATES PRIVATE AND PUBLIC SECTOR SPACE NEEDS. THE PURPOSE OF THE ADVANCED ELECTRIC PROPULSION (EP) SYSTEM (AEPS) CONTRACT IS THE DEVELOPMENT AND DELIVERY OF EP STRING SETS TO SUPPORT AN ADVANCED SEP DEMONSTRATION MISSION. DURING THE CONTRACT BASE PERIOD OF PERFORMANCE, THE CONTRACTOR WILL DEVELOP, TEST, AND DELIVER ENGINEERING DEVELOPMENT END ITEMS THAT WILL REDUCE THE RISK OF DEVELOPING THE FLIGHT END ITEMS. DURING THE OPTION PERIOD OF PERFORMANCE, IF EXERCISED, THE CONTRACTOR WILL DEVELOP, VERIFY, AND DELIVER THE FLIGHT END ITEMS.",
+      "recipient": "AEROJET ROCKETDYNE, INC.",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR14",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_NNC16CA21C_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "emerging-technologies",
+      "program": "Solar electric propulsion demonstration",
+      "capability": "Advanced propulsion",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_NNC16CA21C_8000_-NONE-_-NONE-",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 43,
+      "award_id": "CONT_AWD_80NM0020F0035_8000_80NM0018D0004_8000",
+      "net_cents": 8118983400,
+      "transactions": 29,
+      "description": "VERITAS (VENUS EMISSIVITY, RADIO SCIENCE, INSAR, TOPOGRAPHY, AND SPECTROSCOPY) (41-108259)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0020F0035_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "VERITAS",
+      "capability": "Venus exploration",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0020F0035_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 44,
+      "award_id": "CONT_AWD_FA881920F1005_9700_FA881918D0009_9700",
+      "net_cents": 8041718200,
+      "transactions": 26,
+      "description": "DEVELOPMENT OF A CAPABILITY THAT LEVERAGES PHYSICS-BASED MODELING, SIMULATION, AND ANALYSIS",
+      "recipient": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_FA881920F1005_9700_FA881918D0009_9700",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_FA881920F1005_9700_FA881918D0009_9700",
+      "evidence_type": "needs-review",
+      "note": "Physics-based modeling; no identified space mission."
+    },
+    {
+      "rank": 45,
+      "award_id": "CONT_AWD_FA881025FB002_9700_GS00Q14OADS619_4732",
+      "net_cents": 7804433032,
+      "transactions": 23,
+      "description": "ADVISORY AND ASSISTANCE SERVICES.",
+      "recipient": "TECOLOTE RESEARCH, INC.",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "psc": "AR14",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_FA881025FB002_9700_GS00Q14OADS619_4732",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_FA881025FB002_9700_GS00Q14OADS619_4732",
+      "evidence_type": "needs-review",
+      "note": "Generic advisory services; end mission not identified."
+    },
+    {
+      "rank": 46,
+      "award_id": "CONT_AWD_80NM0018F0561_8000_80NM0018D0004_8000",
+      "net_cents": 7798589900,
+      "transactions": 25,
+      "description": "SURFACE WATER AND OCEAN TOPOGRAPHY (SWOT) 83-16443",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0561_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "Surface Water and Ocean Topography (SWOT)",
+      "capability": "Earth observation",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0561_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 47,
+      "award_id": "CONT_AWD_80NM0018F0560_8000_80NM0018D0004_8000",
+      "net_cents": 7792134462,
+      "transactions": 141,
+      "description": "PLANETARY SCIENCE PROGRAM SUPPORT 40-15961",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0560_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Planetary Science Program Support",
+      "capability": "Planetary science",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0560_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 48,
+      "award_id": "CONT_AWD_80MSFC21CA004_8000_-NONE-_-NONE-",
+      "net_cents": 7638654200,
+      "transactions": 25,
+      "description": "CRYOGENIC (H2-O2) SMART PROPULSION FLIGHT DEMONSTRATION",
+      "recipient": "UNITED LAUNCH ALLIANCE, L.L.C",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR13",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC21CA004_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "emerging-technologies",
+      "program": "Cryogenic smart propulsion flight demonstration",
+      "capability": "Advanced propulsion",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC21CA004_8000_-NONE-_-NONE-",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 49,
+      "award_id": "CONT_AWD_FA880617C0001_9700_-NONE-_-NONE-",
+      "net_cents": 7578182241,
+      "transactions": 71,
+      "description": "IGF::CL,CT::IGF RANGE AND NETWORK DIVISION'S SYSTEMS ENGINEERING AND INTEGRATION EFFORT",
+      "recipient": "ENSCO INC",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "psc": "AR16",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_FA880617C0001_9700_-NONE-_-NONE-",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_FA880617C0001_9700_-NONE-_-NONE-",
+      "evidence_type": "needs-review",
+      "note": "Range/network engineering could span multiple programs; check historical office."
+    },
+    {
+      "rank": 50,
+      "award_id": "CONT_AWD_80NM0026F7025_8000_80NM0018D0004_8000",
+      "net_cents": 7572957039,
+      "transactions": 6,
+      "description": "JPL LUNAR DRONES (54-232663)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0026F7025_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "JPL lunar drones",
+      "capability": "Lunar technology demonstration",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0026F7025_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 51,
+      "award_id": "CONT_AWD_FA880622F0008_9700_FA880621D0001_9700",
+      "net_cents": 7481629975,
+      "transactions": 38,
+      "description": "SOFTWARE DEVELOPMENT",
+      "recipient": "THE BOEING COMPANY",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_FA880622F0008_9700_FA880621D0001_9700",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_FA880622F0008_9700_FA880621D0001_9700",
+      "evidence_type": "needs-review",
+      "note": "Generic software development; no mission evidence."
+    },
+    {
+      "rank": 52,
+      "award_id": "CONT_AWD_80GSFC25CA013_8000_-NONE-_-NONE-",
+      "net_cents": 7400000000,
+      "transactions": 15,
+      "description": "NASA GSFC GEOSTATIONARY EXTENDED OBSERVATIONS (GEOXO) LIGHTNING MAPPER (LMX) INSTRUMENT IMPLEMENTATION. THE LMX INSTRUMENT IS A SINGLE SPECTRAL CHANNEL INSTRUMENT USED TO MEASURE THE LOCATION AND INTENSITY OF OPTICAL TRANSIENTS PRODUCED BY LIGHTNING.",
+      "recipient": "LOCKHEED MARTIN CORP",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR15",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC25CA013_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "GeoXO",
+      "capability": "Weather and environmental observation",
+      "source_url": "https://www.nesdis.noaa.gov/our-satellites/future-programs/geostationary-extended-observations-geoxo",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 53,
+      "award_id": "CONT_AWD_80NM0020F0013_8000_80NM0018D0004_8000",
+      "net_cents": 7381848000,
+      "transactions": 33,
+      "description": "COOPERATIVE AUTONOMOUS DISTRIBUTED ROBOTIC EXPLORERS TECH DEMONSTRATION (CADRE) 15-107746",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0020F0013_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Cooperative Autonomous Distributed Robotic Explorers (CADRE)",
+      "capability": "Lunar robotics",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0020F0013_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 54,
+      "award_id": "CONT_AWD_80NM0025F7004_8000_80NM0018D0004_8000",
+      "net_cents": 7107676400,
+      "transactions": 17,
+      "description": "SURFACE BIOLOGY & GEOLOGY (SBG) - THERMAL INFRARED (TIR) - PHASE B (89-224991)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0025F7004_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "Surface Biology & Geology (SBG)",
+      "capability": "Earth observation",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0025F7004_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 55,
+      "award_id": "CONT_AWD_N0017322C2002_9700_-NONE-_-NONE-",
+      "net_cents": 6498813263,
+      "transactions": 84,
+      "description": "SESPD II - ADVANCED SPACE RESEARCH TO INCLUDE THE DESIGN, DEVELOPMENT AND MANUFACTURING OF SPACE VEHICLE HARDWARE AND SOFTWARE.",
+      "recipient": "PERATON INC.",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Navy",
+      "psc": "AR13",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_N0017322C2002_9700_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "space-systems-manufacturing",
+      "program": "Advanced space vehicle research (SESPD II)",
+      "capability": "Spacecraft hardware and software development",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_N0017322C2002_9700_-NONE-_-NONE-",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 56,
+      "award_id": "CONT_AWD_80NM0018F0585_8000_80NM0018D0004_8000",
+      "net_cents": 6471807000,
+      "transactions": 81,
+      "description": "RESEARCH AND ANALYSIS (R&A), EARTH SCIENCE, CLIMATE VARIABILITY AND CHANGE",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0585_8000_80NM0018D0004_8000",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0585_8000_80NM0018D0004_8000",
+      "evidence_type": "needs-review",
+      "note": "Climate research and analysis is not necessarily space-based."
+    },
+    {
+      "rank": 57,
+      "award_id": "CONT_AWD_80GSFC19C0027_8000_-NONE-_-NONE-",
+      "net_cents": 6312401948,
+      "transactions": 39,
+      "description": "INTERSTELLAR MAPPING AND ACCELERATION PROBE (IMAP) IS A WATERSHED MISSION THAT SIMULTANEOUSLY INVESTIGATES THE ACCELERATION OF ENERGETIC PARTICLES AND INTERACTION OF THE SOLAR WIND WITH THE LOCAL INTERSTELLAR MEDIUM. IMAP WILL 1) ADVANCE THE UNDERSTANDING OF THE TEMPORAL AND SPATIAL EVOLUTION OF THE BOUNDARY REGION IN WHICH THE SOLAR WIND AND INTERSTELLAR MEDIUM INTERACT, 2) IDENTIFY AND ADVANCE THE UNDERSTANDING OF PROCESSES RELATED TO THE INTERACTIONS OF THE MAGNETIC FIELD OF THE SUN AND THE LOCAL INTERSTELLAR MEDIUM, 3) IMPROVE THE UNDERSTANDING OF THE COMPOSITION AND PROPERTIES OF THE LOCAL INTERSTELLAR MEDIUM, AND 4) IDENTIFY AND ADVANCE THE UNDERSTANDING OF PARTICLE INJECTION AND ACCELERATION PROCESSES NEAR THE SUN, IN THE HELIOSPHERE AND HELIOSHEATH. IMAP IS BASED ON A COMPLETE AND SYNERGISTIC SET OF OBSERVATIONS. IN SITU AT 1AU, THIS REQUIRES DETAILED OBSERVATIONS OF THE SOLAR WIND ELECTRONS AND IONS SUPRATHERMAL, PICKUP, AND ENERGETIC ION POPULATIONS AND MAGNETIC FIELD. FOR THE OUTER HELIOSPHERE INTERACTION, IT REQUIRES ADVANCED GLOBAL OBSERVATIONS OF THE REMOTE PLASMA AND ENERGETIC IONS OVER A BROAD ENERGY RANGE VIA ENERGETIC NEUTRAL ATOM (ENA) IMAGING, AS WELL AS PRECISE OBSERVATION OF THE NEUTRAL INTERSTELLAR ATOMS PENETRATING THE HELIOSPHERE. COMPLEMENTARY OBSERVATIONS OF INTERSTELLAR DUST AND THE UV GLOW OF INTERSTELLAR NEUTRALS, WHILE NOT REQUIRED FOR THE THRESHOLD MISSION, ADD IMPORTANT CONTEXT AND INSIGHTS TO DEEPEN PHYSICAL UNDERSTANDING OF THE BASELINE MISSION. THESE OBSERVATIONAL NEEDS WILL REQUIRE AN INTEGRATED AND COORDINATED SUITE OF 10 INSTRUMENTS THAT SPAN BOTH THE IN SITU AND REMOTE IMAGING ASPECTS OF THE INVESTIGATION. AS THE PI INSTITUTION PRINCETON UNIVERSITY OVERSEES THE DEVELOPMENT OF IMAP TO ENSURE COST, RISK, AND SCIENCE OBJECTIVES ARE MET IN THE CONTEXT OF AN OVERALL PLAN TO DEVELOP, INTEGRATE, TEST, LAUNCH, COMMISSION, AND OPERATE THE IMAP MISSION. PRINCETON WILL DEVELOP THE SOLAR WIND AND PICKUP ION (SWAPI) INSTRUMENT, MANAGE THE MISSION SCIENCE TEAM, DEVELOP THE INTERSTELLAR DUST EXPERIMENT (IDEX) INSTRUMENT DATA PIPELINE, INITIATE THE FUTURE LEADERS PROGRAM, AND OVERSEE THE MISSION STUDENT COLLABORATION.",
+      "recipient": "THE TRUSTEES OF PRINCETON UNIVERSITY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC19C0027_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "IMAP",
+      "capability": "Heliophysics",
+      "source_url": "https://science.nasa.gov/mission/imap/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 58,
+      "award_id": "CONT_AWD_NNG16WA70C_8000_-NONE-_-NONE-",
+      "net_cents": 6159316130,
+      "transactions": 39,
+      "description": "IGF::OT::IGF NASA SOUNDING ROCKET OPERATIONS CONTRACT (NSROC) III THE PURPOSE OF THE CONTRACT IS TO SERVE AS THE PRINCIPAL MECHANISM FOR IMPLEMENTATION OF THE NASA SOUNDING ROCKETS PROGRAM (NSRP).  THE NSROC III CONTRACTOR SHALL MANAGE AND BE RESPONSIBLE FOR PROVIDING ALL ASSOCIATED SERVICES AND SUPPLIES (EXCEPT THOSE PROVIDED AS GOVERNMENT FURNISHED PROPERTY).  AS SUCH, THE CONTRACTOR SHALL DESIGN, FABRICATE, INTEGRATE, AND PERFORM FLIGHT QUALIFICATION TESTING OF SUB-ORBITAL PAYLOADS, PROVIDE LAUNCH VEHICLES AND ASSOCIATED HARDWARE, AND PROVIDE VARIOUS ACTIVITIES ASSOCIATED WITH SUBSEQUENT MISSION LAUNCH OPERATIONS.  THE CONTRACTOR WILL CONDUCT AN ESTIMATED 18 LAUNCHES PER YEAR, BASED ON THE MISSION MODEL, THROUGHOUT THE PERIOD OF PERFORMANCE.",
+      "recipient": "PERATON INC.",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR21",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_NNG16WA70C_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "space-access",
+      "program": "NASA Sounding Rocket Operations (NSROC)",
+      "capability": "Suborbital launch services",
+      "source_url": "https://science.nasa.gov/heliophysics/programs/sounding-rockets/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 59,
+      "award_id": "CONT_AWD_80NM0018F0610_8000_80NM0018D0004_8000",
+      "net_cents": 6124680100,
+      "transactions": 65,
+      "description": "SCIENCE MISSION DIRECTORATE, RESEARCH AND ANALYSIS (R&A), FOR ASTROPHYSICS ROSES AWARDS AND GUEST OBSERVER AWARD SUPPORT",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0610_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Astrophysics research and guest observer support",
+      "capability": "Astronomy research",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0610_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 60,
+      "award_id": "CONT_AWD_80JSC021F0098_8000_80HQTR19D0009_8000",
+      "net_cents": 6071383214,
+      "transactions": 21,
+      "description": "ENHAMCED LANDING AND MONILITY STUDY",
+      "recipient": "FIREFLY AEROSPACE INC.",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR14",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80JSC021F0098_8000_80HQTR19D0009_8000",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80JSC021F0098_8000_80HQTR19D0009_8000",
+      "evidence_type": "needs-review",
+      "note": "Landing and mobility study is ambiguous without the project name."
+    },
+    {
+      "rank": 61,
+      "award_id": "CONT_AWD_NNG04EB99C_8000_-NONE-_-NONE-",
+      "net_cents": 5994348039,
+      "transactions": 30,
+      "description": "TAS::80 0120::TAS AS THE PRINCIPAL INVESTIGATOR (PI) INSTITUTION FOR THE MAGNETOSPHERIC MULTISCALE  (MMS) INSTRUMENT SUITE SCIENCE TEAM (ISST), THE CONTRACTOR IS RESPONSIBLE FOR LEADING THE SOLVING MAGNETOSPHERIC ACCELERATION RECONNECTION AND TURBULENCE (SMART) TEAM THROUGH ALL MISSION PHASES. THE SCOPE OF WORK SHALL INCLUDE, BUT NOT BE LIMITED, TO THE FOLLOWING: - MANAGE THE SMART TEAM THROUGH PHASES B THROUGH E OF THE MMS MISSION,  - DEFINING SCIENCE GOALS AND OBJECTIVES - ASSIST THE MMS PROJECT AND HQ SCIENCE MISSION DIRECTORATE HELIOPHYSICS DIVISION IN THE PREPARATION OF LEVEL 1 REQUIREMENTS FOR THE MMS MISSION - FLOW-DOWN OF TOP-LEVEL MISSION REQUIREMENTS TO THE APPROPRIATE ELEMENTS OF THE INSTRUMENT SUITE - DESIGN, FABRICATION, INTEGRATION, CALIBRATION, TESTING AND DELIVERY OF FOUR FULLY QUALIFIED, FLIGHT INSTRUMENT SUITES TO OBSERVATORY INTEGRATION AND TEST (I&T) PLUS SPARES - DESIGN, DEVELOPMENT, INTEGRATION AND TESTING OF THE SOC - SUPPORT OBSERVATORY-LEVEL I&T ACTIVITIES - PROVIDE SUSTAINING ENGINEERING AND I&T SUPPORT OF THE INSTRUMENT SUITES AFTER DELIVERY TO NASA - RESPONSIBILITY FOR THE ON-ORBIT OPERATION, HEALTH AND SAFETY OF THE INSTRUMENT SUITES - RESPONSIBILITY FOR OPERATING AND MAINTAINING THE SOC POST-LAUNCH - ESTABLISHING AND MANAGING SUBCONTRACTS WITH INSTRUMENT SUITE TEAM MEMBERS - ESTABLISHING AND MAINTAINING THE REQUIRED INTERNATIONAL TRAFFIC IN ARMS REGULATIONS (ITAR) AND EXPORT CONTROL DOCUMENTATION NECESSARY FOR WORKING WITH ITS INTERNATIONAL TEAM MEMBERS - IMPLEMENTATION OF AN EPO PROGRAM FOR THE MMS MISSION",
+      "recipient": "SOUTHWEST RESEARCH INSTITUTE",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR21",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_NNG04EB99C_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Magnetospheric Multiscale (MMS)",
+      "capability": "Heliophysics",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_NNG04EB99C_8000_-NONE-_-NONE-",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 62,
+      "award_id": "CONT_AWD_N0017320C6002_9700_-NONE-_-NONE-",
+      "net_cents": 5969982537,
+      "transactions": 93,
+      "description": "C4ISR RDT&E LABOR",
+      "recipient": "EVERWATCH SOLUTIONS INC.",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Navy",
+      "psc": "AR23",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_N0017320C6002_9700_-NONE-_-NONE-",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_N0017320C6002_9700_-NONE-_-NONE-",
+      "evidence_type": "needs-review",
+      "note": "Generic C4ISR labor; no demonstrated space-specific use."
+    },
+    {
+      "rank": 63,
+      "award_id": "CONT_AWD_80GSFC24F0033_8000_80GSFC19D0011_8000",
+      "net_cents": 5961190539,
+      "transactions": 27,
+      "description": "NASA-WIDE SPECIALIZED ENGINEERING, EVALUATION AND TEST SERVICES (NSEETS).",
+      "recipient": "THE AEROSPACE CORPORATION",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC24F0033_8000_80GSFC19D0011_8000",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC24F0033_8000_80GSFC19D0011_8000",
+      "evidence_type": "needs-review",
+      "note": "NASA-wide engineering/test services; crosscutting and potentially non-space."
+    },
+    {
+      "rank": 64,
+      "award_id": "CONT_AWD_80NM0018F0581_8000_80NM0018D0004_8000",
+      "net_cents": 5841009997,
+      "transactions": 28,
+      "description": "COLD ATOM LAB (CAL) 70-18547",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0581_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Cold Atom Laboratory (CAL)",
+      "capability": "Microgravity science",
+      "source_url": "https://science.nasa.gov/mission/cold-atom-laboratory/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 65,
+      "award_id": "CONT_AWD_80NM0021F0057_8000_80NM0018D0004_8000",
+      "net_cents": 5506922100,
+      "transactions": 34,
+      "description": "JPL PLANETARY DATA SYSTEMS (PDS) NODES AND SUB-NODES (93-109847)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0021F0057_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Planetary Data System (PDS)",
+      "capability": "Planetary science data",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0021F0057_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 66,
+      "award_id": "CONT_AWD_NNM16AA08C_8000_-NONE-_-NONE-",
+      "net_cents": 5497991570,
+      "transactions": 33,
+      "description": "IGF::CL,CT::IGF LUCY IS A PLANNED NASA SPACE PROBE THAT WILL TOUR FIVE JUPITER TROJANS, ASTEROIDS WHICH SHARE JUPITER'S ORBIT AROUND THE SUN, ORBITING EITHER AHEAD OF OR BEHIND THE PLANET AND ONE MAIN BELT ASTEROID. ALL TARGET ENCOUNTERS WILL BE FLY-BY ENCOUNTERS.",
+      "recipient": "SOUTHWEST RESEARCH INSTITUTE",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR14",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_NNM16AA08C_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Lucy",
+      "capability": "Planetary science",
+      "source_url": "https://science.nasa.gov/mission/lucy/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 67,
+      "award_id": "CONT_AWD_80NM0018F0595_8000_80NM0018D0004_8000",
+      "net_cents": 5351074500,
+      "transactions": 33,
+      "description": "MARS ODYSSEY: PHASE E 68-6480",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0595_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Mars Odyssey",
+      "capability": "Planetary science",
+      "source_url": "https://science.nasa.gov/mission/odyssey/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 68,
+      "award_id": "CONT_AWD_N0017322C6000_9700_-NONE-_-NONE-",
+      "net_cents": 5154118383,
+      "transactions": 73,
+      "description": "RESEARCH & DEVELOPMENT FOR NRL SPACE SCIENCES DIVISION",
+      "recipient": "TECHNOLOGY SERVICE CORP",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Navy",
+      "psc": "AR13",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_N0017322C6000_9700_-NONE-_-NONE-",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_N0017322C6000_9700_-NONE-_-NONE-",
+      "evidence_type": "needs-review",
+      "note": "Broad NRL space science research; mission not identified."
+    },
+    {
+      "rank": 69,
+      "award_id": "CONT_AWD_80GSFC24CA035_8000_-NONE-_-NONE-",
+      "net_cents": 5000000000,
+      "transactions": 22,
+      "description": "GEOXO OCEAN COLOR INSTRUMENT IMPLEMENTATION CONTRACT",
+      "recipient": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR15",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC24CA035_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "GeoXO",
+      "capability": "Weather and environmental observation",
+      "source_url": "https://www.nesdis.noaa.gov/our-satellites/future-programs/geostationary-extended-observations-geoxo",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 70,
+      "award_id": "CONT_AWD_80NM0024F0010_8000_80NM0018D0004_8000",
+      "net_cents": 4904934600,
+      "transactions": 12,
+      "description": "THE GREAT OBSERVATORY MATURATION PROGRAM (GOMAP) (71-215312)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0024F0010_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Great Observatory Maturation Program (GOMAP)",
+      "capability": "Astronomy mission development",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2023/12/tor-hwo-start-final-fy23-signed.pdf",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 71,
+      "award_id": "CONT_AWD_FA881818F0006_9700_80JSC017D0008_8000",
+      "net_cents": 4888734642,
+      "transactions": 85,
+      "description": "IGF::CT::IGF  DEPARTMENT OF DEFENSE HUMAN-RATED PAYLOAD SUPPORT TASK ORDER (DHSTO)",
+      "recipient": "AEGIS AEROSPACE INC",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "psc": "AR32",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_FA881818F0006_9700_80JSC017D0008_8000",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_FA881818F0006_9700_80JSC017D0008_8000",
+      "evidence_type": "needs-review",
+      "note": "Human-rated payload support could serve multiple missions; verify end use."
+    },
+    {
+      "rank": 72,
+      "award_id": "CONT_AWD_80JSC026F7009_8000_80HQTR19D0010_8000",
+      "net_cents": 4683189200,
+      "transactions": 3,
+      "description": "CLPS TASK ORDER CT-4 PAYLOADS AND RESEARCH INVESTIGATIONS ON THE SURFACE OF THE MOON.",
+      "recipient": "INTUITIVE MACHINES, LLC",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR14",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80JSC026F7009_8000_80HQTR19D0010_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Commercial Lunar Payload Services (CLPS)",
+      "capability": "Lunar delivery and science",
+      "source_url": "https://science.nasa.gov/lunar-science/programs/clps/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 73,
+      "award_id": "CONT_AWD_80NM0020F0044_8000_80NM0018D0004_8000",
+      "net_cents": 4675798100,
+      "transactions": 12,
+      "description": "PRODUCTION SYSTEM: DATA PRODUCTS (SNWG 18-2, SNWG 18-4, SNWG 18-5) IN SUPPORT OF SATELLITE NEEDS WORKING GROUP (SNWG) 2018-2019 (83-108220)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0020F0044_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "Satellite Needs Working Group (SNWG)",
+      "capability": "Earth observation data products",
+      "source_url": "https://ntrs.nasa.gov/api/citations/20240015130/downloads/AGU24%20SY021%20SNWG%20Survey%20Analysis%20Poster.pdf",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 74,
+      "award_id": "CONT_AWD_80NM0018F0613_8000_80NM0018D0004_8000",
+      "net_cents": 4630667885,
+      "transactions": 47,
+      "description": "PLANETARY SCIENCE DIVISION, CONCEPT STUDIES FOR PLANETARY INSTRUMENTS",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0613_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Planetary instrument concept studies",
+      "capability": "Planetary science",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0613_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 75,
+      "award_id": "CONT_AWD_80NM0020F0074_8000_80NM0018D0004_8000",
+      "net_cents": 4548334500,
+      "transactions": 31,
+      "description": "EXOPLANET EXPLORATION (EXEP) PROGRAM OFFICE (73-108020)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0020F0074_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Exoplanet Exploration Program (ExEP)",
+      "capability": "Astronomy",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0020F0074_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 76,
+      "award_id": "CONT_AWD_80MSFC21CA001_8000_-NONE-_-NONE-",
+      "net_cents": 4522110100,
+      "transactions": 17,
+      "description": "TIPPING POINT CRYOGENIC DEMONSTRATION MISSION (CDM) DELIVER GROUND AND MISSION DATA TO CHARACTERIZE FULL-SCALE CRYOGENIC INTEGRATED SYSTEM PERFORMANCE.",
+      "recipient": "LOCKHEED MARTIN CORP",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR13",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC21CA001_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "emerging-technologies",
+      "program": "Cryogenic demonstration mission",
+      "capability": "Cryogenic technology",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC21CA001_8000_-NONE-_-NONE-",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 77,
+      "award_id": "CONT_AWD_80NM0018F0763_8000_80NM0018D0004_8000",
+      "net_cents": 4517060100,
+      "transactions": 33,
+      "description": "ADVANCED EARTH SCIENCE MISSION CONCEPT STUDIES - SMD 83-11311",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0763_8000_80NM0018D0004_8000",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0763_8000_80NM0018D0004_8000",
+      "evidence_type": "needs-review",
+      "note": "Earth science concepts may include non-space methods; verify program."
+    },
+    {
+      "rank": 78,
+      "award_id": "CONT_AWD_80NM0018F0533_8000_80NM0018D0004_8000",
+      "net_cents": 4491506200,
+      "transactions": 19,
+      "description": "SMAP (SOIL MOISTURE ACTIVE/PASSIVE) MISSION 88-12659",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0533_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "Soil Moisture Active Passive (SMAP)",
+      "capability": "Earth observation",
+      "source_url": "https://science.nasa.gov/mission/smap/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 79,
+      "award_id": "CONT_AWD_80NM0018F0576_8000_80NM0018D0004_8000",
+      "net_cents": 4348461300,
+      "transactions": 14,
+      "description": "EUCLID PROJECT 70-16372",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0576_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Euclid",
+      "capability": "Astronomy",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0576_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 80,
+      "award_id": "CONT_AWD_80NM0026F7037_8000_80NM0018D0004_8000",
+      "net_cents": 4339100000,
+      "transactions": 5,
+      "description": "TASK PLAN TO DEVELOP THE FLEET FOR THE ATMOSPHERE LINKING COMMERCIAL OBSERVATIONS WITH NASA (FALCON)-RADAR A CLOUD-MONITORING RADAR MISSION AND CONSTELLATION DESIGNED TO STUDY ATMOSPHERIC PARTICLES, CLOUDS, AND PRECIPITATION.",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0026F7037_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "FALCON-Radar",
+      "capability": "Atmospheric satellite observation",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0026F7037_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 81,
+      "award_id": "CONT_AWD_80NM0018F0612_8000_80NM0018D0004_8000",
+      "net_cents": 4206615300,
+      "transactions": 56,
+      "description": "SCIENCE MISSION DIRECTORATE, RESEARCH AND ANALYSIS FOR SPACE SCIENCE, OUTER SOLAR SYSTEM AND ASTEROID SCIENCE",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0612_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Outer solar system and asteroid research",
+      "capability": "Planetary science",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0612_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 82,
+      "award_id": "CONT_AWD_89233125FNA400697_8900_89233125DNA000062_8900",
+      "net_cents": 4177273647,
+      "transactions": 10,
+      "description": "SYSTEM ENGINEERING AND INTEGRATION (SE&I) SUPPORT AND INDEPENDENT TECHNICAL AND PROGRAMMATIC ANALYSIS FOR THE OFFICES OF DEFENSE NUCLEAR NONPROLIFERATION AND DEFENSE PROGRAMS",
+      "recipient": "THE AEROSPACE CORPORATION",
+      "agency": "Department of Energy",
+      "subagency": "Department of Energy",
+      "psc": "AR14",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_89233125FNA400697_8900_89233125DNA000062_8900",
+      "status": "scope_review",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_89233125FNA400697_8900_89233125DNA000062_8900",
+      "evidence_type": "needs-review",
+      "note": "Generic nuclear-program engineering; potential non-space scope, do not exclude yet."
+    },
+    {
+      "rank": 83,
+      "award_id": "CONT_AWD_80NM0021F0042_8000_80NM0018D0004_8000",
+      "net_cents": 4144599700,
+      "transactions": 21,
+      "description": "FAR-SIDE SEISMIC SUITE (40-110542)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0021F0042_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Far-Side Seismic Suite",
+      "capability": "Lunar science",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0021F0042_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 84,
+      "award_id": "CONT_AWD_80NM0018F0439_8000_80NM0018D0004_8000",
+      "net_cents": 4024949600,
+      "transactions": 34,
+      "description": "MARS TECHNOLOGY DEVELOPMENT 60-17814",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0439_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Mars technology development",
+      "capability": "Planetary mission development",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0439_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 85,
+      "award_id": "CONT_AWD_80NM0018F0546_8000_80NM0018D0004_8000",
+      "net_cents": 3986775500,
+      "transactions": 20,
+      "description": "JPL RADIOISOTOPE NUCLEAR SYSTEMS AND TECHNOLOGY PROGRAM SUPPORT TO NASA RADIOISOTOPE POWER SYSTEMS (RPS) PROGRAM 43-12921",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0546_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "emerging-technologies",
+      "program": "Radioisotope Power Systems (RPS)",
+      "capability": "Space power",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0546_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 86,
+      "award_id": "CONT_AWD_80GSFC18C0072_8000_-NONE-_-NONE-",
+      "net_cents": 3983810100,
+      "transactions": 38,
+      "description": "THE PURPOSE OF THIS CONTRACT IS TO ACQUIRE HARDWARE END ITEM, SOFTWARE SUPPORT SERVICES FOR THE SPACE GEODESGY PROJECT OFFICE.  THE CONTRACTOR SHALL PROVIDE CONSTRUCTION, DEPLOYMENT, AND COMMISSIONING OF THE NEXT GENERATION SPACE GEODESY SATELLITE LASER RANGING STATIONS THAT WILL BE A PART OF A NEW NASA'S SPACE GEODETIC NETWORK",
+      "recipient": "KBR WYLE SERVICES, LLC",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR45",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC18C0072_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "ground-infrastructure",
+      "program": "Space Geodesy Project (SGP)",
+      "capability": "Ground geodetic infrastructure",
+      "source_url": "https://earth.gsfc.nasa.gov/geo/networks/sgp",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 87,
+      "award_id": "CONT_AWD_80MSFC21F0138_8000_80MSFC20D0004_8000",
+      "net_cents": 3954258200,
+      "transactions": 20,
+      "description": "JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY (JHU/APL) SUPPORTS THE ELECTROJET ZEEMAN IMAGING (EZIE) PHASE B PROJECT AND ITS CONSTITUENT PROJECTS.",
+      "recipient": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC21F0138_8000_80MSFC20D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Electrojet Zeeman Imaging Explorer (EZIE)",
+      "capability": "Heliophysics",
+      "source_url": "https://science.nasa.gov/mission/ezie/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 88,
+      "award_id": "CONT_AWD_80NM0018F0569_8000_80NM0018D0004_8000",
+      "net_cents": 3940988200,
+      "transactions": 14,
+      "description": "GRAVITY RECOVERY AND CLIMATE EXPERIMENT-FOLLOW ON (GRACE-FO) MISSION: PHASE A 83-17494",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0569_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "GRACE-FO",
+      "capability": "Earth gravity and water cycle",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0569_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 89,
+      "award_id": "CONT_AWD_80GRC026FA019_8000_80GRC024DA003_8000",
+      "net_cents": 3854547283,
+      "transactions": 1,
+      "description": "SPACE REACTOR-1 FREEDOM NUCLEAR POWER MODULE POWER CONVERSION SYSTEM DO-14-305",
+      "recipient": "SIERRA LOBO INC",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GRC026FA019_8000_80GRC024DA003_8000",
+      "status": "proposed_map",
+      "mission_id": "emerging-technologies",
+      "program": "Space Reactor-1 Freedom",
+      "capability": "Space power",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80GRC026FA019_8000_80GRC024DA003_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 90,
+      "award_id": "CONT_AWD_80NM0018F0572_8000_80NM0018D0004_8000",
+      "net_cents": 3846421132,
+      "transactions": 38,
+      "description": "ENVIRONMENTAL MONITORING FOR LONG DURATION EXPLORATION (EMLDE) 47-17229",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0572_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Environmental Monitoring for Long Duration Exploration",
+      "capability": "Human exploration support",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0572_8000_80NM0018D0004_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 91,
+      "award_id": "CONT_AWD_80LARC17C0001_8000_-NONE-_-NONE-",
+      "net_cents": 3792104952,
+      "transactions": 12,
+      "description": "IGF::OT::IGF GEOSTATIONARY CARBON CYCLE OBSERVATORY (GEOCARB) MISSION  NASA HAS SELECTED A FIRST-OF-ITS-KIND EARTH SCIENCE MISSION THAT WILL EXTEND OUR NATION'S LEAD IN MEASURING KEY GREENHOUSE GASES AND VEGETATION HEALTH FROM SPACE TO ADVANCE OUR UNDERSTANDING OF EARTH'S NATURAL EXCHANGES OF CARBON BETWEEN THE LAND, ATMOSPHERE AND OCEAN. THE PRINCIPAL INVESTIGATOR (PI)-LED MISSION WILL LAUNCH ON A COMMERCIAL COMMUNICATIONS SATELLITE TO MAKE OBSERVATIONS OVER THE AMERICAS FROM AN ORBIT OF APPROXIMATELY 22,000 MILES (35,400 KILOMETERS) ABOVE THE EQUATOR. THE MISSION WAS COMPETITIVELY SELECTED FROM 15 PROPOSALS SUBMITTED TO THE AGENCY'S SECOND EARTH VENTURE - MISSION ANNOUNCEMENT OF OPPORTUNITY FOR SMALL ORBITAL INVESTIGATIONS OF THE EARTH SYSTEM.  THE PRIMARY GOALS OF THE GEOCARB MISSION ARE TO MONITOR PLANT HEALTH AND VEGETATION STRESS THROUGHOUT THE AMERICAS, TO PROBE, IN UNPRECEDENTED DETAIL, THE NATURAL SOURCES, SINKS AND EXCHANGE PROCESSES THAT CONTROL CARBON DIOXIDE, CARBON MONOXIDE AND METHANE IN THE ATMOSPHERE, AND TO PROVIDE OBSERVATIONS AND DEMONSTRATE METHODS TO REALIZE A TRANSFORMATIONAL ADVANCE IN THE SCIENTIFIC UNDERSTANDING OF THE GLOBAL CARBON CYCLE.  THE GEOCARB MISSION, A CATEGORY 3 MISSION (PER NPR 7120.5E, NASA SPACE FLIGHT PROGRAM AND PROJECT MANAGEMENT REQUIREMENTS) WITH A CLASS D PAYLOAD (PER NPR 8705.4, RISK CLASSIFICATION FOR NASA PAYLOADS), IS A SCIENCE INVESTIGATION WITH THE PRIMARY OBJECTIVE OF SIGNIFICANTLY IMPROVING KNOWLEDGE OF TERRESTRIAL FLUXES OF CO2 AND CH4 AT SCIENCE- AND POLICY-RELEVANT SCALES. THE GEOCARB MISSION UTILIZES A MULTI-CHANNEL SLIT-SCAN SPECTROMETER BASED INSTRUMENT THAT WILL MEASURE ABSORPTION SPECTRA IN SUNLIGHT REFLECTED FROM THE GROUND TO INFER THE ATMOSPHERE-COLUMN CONCENTRATIONS OF CO2, CH4, AND CARBON MONOXIDE (CO). THE INSTRUMENT WILL ALSO MEASURE SOLAR-INDUCED FLUORESCENCE (SIF), WHICH PROVIDES DIRECT INFORMATION ABOUT PHOTOSYNTHESIS.  THE CONTRACTOR AND ITS TEAM MEMBERS WILL PERFORM THE FULL NASA LIFE CYCLE FORMULATION AND IMPLEMENTATION PHASES A THROUGH F. THE GEOCARB PROPOSAL WAS SELECTED UNDER THE NASA ANNOUNCEMENT OF OPPORTUNITY NNH15ZDA011O FOR THE EARTH VENTURE MISSION - 2 ELEMENT OF THE EARTH SYSTEM SCIENCE PATHFINDER PROGRAM OFFICES EARTH VENTURE LINE.",
+      "recipient": "UNIVERSITY OF OKLAHOMA",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR21",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80LARC17C0001_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "GeoCarb",
+      "capability": "Earth observation",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80LARC17C0001_8000_-NONE-_-NONE-",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 92,
+      "award_id": "CONT_AWD_80GSFC25CA023_8000_-NONE-_-NONE-",
+      "net_cents": 3780000000,
+      "transactions": 12,
+      "description": "SPACE WEATHER CORONAGRAPH - EFFORTS INCLUDE INTEGRATE, TEST, CALIBRATE, EVALUATE, AND SUPPORT LAUNCH AND ON-ORBIT CHECK-OUT OF THE CORONAGRAPH INSTRUMENTS.",
+      "recipient": "SOUTHWEST RESEARCH INSTITUTE",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR14",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC25CA023_8000_-NONE-_-NONE-",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC25CA023_8000_-NONE-_-NONE-",
+      "evidence_type": "needs-review",
+      "note": "Space weather coronagraph is space-related; confirm beneficiary and taxonomy treatment before assigning."
+    },
+    {
+      "rank": 93,
+      "award_id": "CONT_AWD_80MSFC20C0043_8000_-NONE-_-NONE-",
+      "net_cents": 3722435600,
+      "transactions": 33,
+      "description": "THE GOAL OF THE NEAR-EARTH OBJECT SURVEILLANCE MISSION (NEOSM) IS TO FIND, TRACK, AND CHARACTERIZE THE ASTEROIDS AND COMETS THAT COULD POTENTIALLY THREATEN THE EARTH.",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR12",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC20C0043_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Near-Earth Object Surveillance Mission (NEOSM)",
+      "capability": "Planetary defense",
+      "source_url": "https://science.nasa.gov/mission/neo-surveyor/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 94,
+      "award_id": "CONT_AWD_80GRC026FA018_8000_80GRC024DA003_8000",
+      "net_cents": 3720407033,
+      "transactions": 1,
+      "description": "SPACE REACTOR-1 FREEDOM NUCLEAR POWER MODULE POWER CONVERSION SYSTEM DO-14-304",
+      "recipient": "SIERRA LOBO INC",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GRC026FA018_8000_80GRC024DA003_8000",
+      "status": "proposed_map",
+      "mission_id": "emerging-technologies",
+      "program": "Space Reactor-1 Freedom",
+      "capability": "Space power",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80GRC026FA018_8000_80GRC024DA003_8000",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 95,
+      "award_id": "CONT_AWD_80GSFC23CA028_8000_-NONE-_-NONE-",
+      "net_cents": 3630800000,
+      "transactions": 14,
+      "description": "THE ULTRAVIOLET EXPLORER (UVEX)",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA028_8000_-NONE-_-NONE-",
+      "status": "proposed_map",
+      "mission_id": "civil-space-exploration",
+      "program": "Ultraviolet Explorer (UVEX)",
+      "capability": "Astronomy",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA028_8000_-NONE-_-NONE-",
+      "evidence_type": "award-description",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 96,
+      "award_id": "CONT_AWD_80GRC024CA024_8000_-NONE-_-NONE-",
+      "net_cents": 3625457100,
+      "transactions": 13,
+      "description": "TEST ARTICLE - IF MORE INFORMATION IS NEEDED, PLEASE CONTACT THE CO DIRECTLY.",
+      "recipient": "SCALED COMPOSITES, LLC",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80GRC024CA024_8000_-NONE-_-NONE-",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80GRC024CA024_8000_-NONE-_-NONE-",
+      "evidence_type": "needs-review",
+      "note": "Test article with no detailed scope."
+    },
+    {
+      "rank": 97,
+      "award_id": "CONT_AWD_80NM0018F0498_8000_80NM0018D0004_8000",
+      "net_cents": 3613129100,
+      "transactions": 22,
+      "description": "ORBITING CARBON OBSERVATORY-2 (OCO-2) TAILORED FORMULATION 85-15362",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0498_8000_80NM0018D0004_8000",
+      "status": "proposed_map",
+      "mission_id": "isr",
+      "program": "Orbiting Carbon Observatory-2 (OCO-2)",
+      "capability": "Earth observation",
+      "source_url": "https://science.nasa.gov/mission/oco-2/",
+      "evidence_type": "award-description+program-source",
+      "note": "Assign only otherwise-unclassified transactions for this exact award and awarding agency. Program labels are not automatic keyword matches."
+    },
+    {
+      "rank": 98,
+      "award_id": "CONT_AWD_80NM0018F0795_8000_80NM0018D0004_8000",
+      "net_cents": 3583632900,
+      "transactions": 31,
+      "description": "UNINHABITED AERIAL VEHICLE SYNTHETIC APERTURE RADAR OPERATIONS (UAVSAR) 87-12820",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR22",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0795_8000_80NM0018D0004_8000",
+      "status": "scope_review",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.jpl.nasa.gov/missions/uninhabited-aerial-vehicle-synthetic-aperture-radar-uavsar/",
+      "evidence_type": "needs-review",
+      "note": "Airborne UAVSAR instrument, potential scope exclusion; NASA confirms aircraft use. Keep unchanged until scope policy is approved."
+    },
+    {
+      "rank": 99,
+      "award_id": "CONT_AWD_80JSC026F7020_8000_80HQTR19D0010_8000",
+      "net_cents": 3568380000,
+      "transactions": 4,
+      "description": "FINALIZE THE MISSION DESIGN, EXECUTE LONG LEAD PROCUREMENTS TO SUPPORT THE AGGRESSIVE SCHEDULE, AND DELIVER ALL BASE MILESTONES AND PRODUCTS.",
+      "recipient": "INTUITIVE MACHINES, LLC",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR14",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_80JSC026F7020_8000_80HQTR19D0010_8000",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80JSC026F7020_8000_80HQTR19D0010_8000",
+      "evidence_type": "needs-review",
+      "note": "Generic deliverables despite identifiable contract vehicle; no verified payload mission."
+    },
+    {
+      "rank": 100,
+      "award_id": "CONT_AWD_NNA15BB15C_8000_-NONE-_-NONE-",
+      "net_cents": 3512113637,
+      "transactions": 58,
+      "description": "IGF::OT::IGF NASA AMES RESEARCH CENTER'S ENTRY SYSTEMS TECHNOLOGY RESEARCH AND DEVELOPMENT (ESTRAD) CONTRACT WILL PROVIDE ENGINEERING SUPPORT FOR THE DEVELOPMENT OF TECHNOLOGIES FOR USE IN THE DESIGN AND FABRICATION OF VEHICLES THAT TRAVEL AT HYPERVELOCITIES IN THE ATMOSPHERE OF EARTH AND OTHER BODIES IN THE SOLAR SYSTEM IN SUPPORT OF THE ENTRY SYSTEMS AND TECHNOLOGY DIVISION (CODE TS) AT ARC.",
+      "recipient": "ANALYTICAL MECHANICS ASSOCIATES, INC.",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "psc": "AR11",
+      "award_url": "https://www.usaspending.gov/award/CONT_AWD_NNA15BB15C_8000_-NONE-_-NONE-",
+      "status": "hold",
+      "mission_id": null,
+      "program": null,
+      "capability": null,
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_NNA15BB15C_8000_-NONE-_-NONE-",
+      "evidence_type": "needs-review",
+      "note": "Entry systems technology crosses mission areas and possibly aeronautics; review scope."
+    }
+  ]
+}
