@@ -105,7 +105,9 @@ INDICATORS = [("all","All tracked space spending","Market total",{"keywords":ALL
 # NAICS 517410 is specifically satellite telecommunications. PSC AR is space R&D, not a mission.
 EXTRA_SEARCHES = [("satellite-naics",{"naics_codes":{"require":["517410"]}}),
                   ("space-rd-psc",{"psc_codes":["AR"]})]
-TAX_VERSION="2.0.0"
+import classification_v3 as overlay
+
+TAX_VERSION = overlay.VERSION
 STOP=threading.Event()
 
 def request(url,payload=None,timeout=90,binary=False):
@@ -196,8 +198,8 @@ def categories(row):
     if row["naics_code"]=="517410":found.add("satcom")
     # Cross-cutting R&D is only assigned to the unspecified group when no mission rule matches.
     if row["product_or_service_code"].upper().startswith("AR") and not found:found.add("unclassified")
-    return sorted(found)
-
+    return overlay.refine_categories(row, sorted(found))
+           
 def cents(value):
     if value is None or value=="":raise ValueError("Missing obligation amount")
     d=Decimal(value)*100
@@ -272,6 +274,7 @@ def prepare_snapshot(sources,start_fy,end_fy,preview=False):
     for i,n,g in TAXONOMY:
         entry={"id":i,"name":n,"kind":"Mission area","groups":[{"name":a,"terms":b} for a,b in g]}
         if i=="satcom":entry["codes"]=["NAICS 517410 — Satellite Telecommunications"]
+        entry["groups"].extend(overlay.program_groups(i))
         indicators.append(entry)
     indicators.append({"id":"unclassified","name":"Space R&D · Mission Unclassified","kind":"Unclassified","groups":[],
                        "codes":["PSC AR — Space R&D Services (when no mission keyword matches)"]})
