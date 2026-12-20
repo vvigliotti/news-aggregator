@@ -38,15 +38,31 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Restore download checkpoint
+        uses: actions/cache/restore@v6
+        with:
+          path: .market-snapshot-cache-v2
+          key: market-download-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            market-download-${{ github.run_id }}-
+
       - name: Build verified market snapshot
-        env:
+        id: collect        env:
           START_FY: ${{ inputs.start_fy || '2022' }}
           END_FY: ${{ inputs.end_fy }}
         run: |
           if [ -z "$END_FY" ]; then
             END_FY=$(python -c 'from datetime import date; d=date.today(); print(d.year - (d.month < 10))')
           fi
-          python -u market/intelligence/collect.py --start-fy "$START_FY" --end-fy "$END_FY"
+          python -u market/intelligence/collect.py --start-fy "$START_FY" --end-fy "$END_FY" --workers 1
+          
+      - name: Save download checkpoint
+        if: ${{ !cancelled() && steps.collect.outcome != 'skipped' }}
+        continue-on-error: true
+        uses: actions/cache/save@v6
+        with:
+          path: .market-snapshot-cache-v2
+          key: market-download-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Retain validated snapshot
         uses: actions/upload-artifact@v4
