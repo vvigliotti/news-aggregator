@@ -218,7 +218,7 @@ def prepare_snapshot(sources,start_fy,end_fy,preview=False):
     raw={};source_records={};duplicate_rows=0;revisions=0
     start=date(start_fy-1,10,1);end=date(end_fy,9,30)
     for source in sorted(sources):
-        source_records[source[0]]=0
+        source_records.setdefault(source[0],0)               
         for r in get_records(source):
             source_records[source[0]]+=1
             tx=r["contract_transaction_unique_key"]
@@ -308,15 +308,33 @@ def main():
     args.cache.mkdir(parents=True,exist_ok=True)
     searches=[(i,{"keywords":terms(g)}) for i,_,g in TAXONOMY]+EXTRA_SEARCHES
     sources=[]
+    periods=[(str(date(fy-1,10,1)),str(date(min(fy+4,args.end_fy),9,30)))
+             for fy in range(args.start_fy,args.end_fy+1,5)]
+
+    jobs=[(i,f,first,last) for first,last in periods for i,f in searches]
+
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        futures={pool.submit(fetch_source,i,f,start,end,args.cache):i for i,f in searches}
+        futures={pool.submit(fetch_source,i,f,first,last,args.cache):(i,first,last)
+                 for i,f,first,last in jobs}
         try:
             for future in as_completed(futures):
-                sources.append(future.result());print(f"Completed {len(sources)}/{len(searches)} sources",flush=True)
+                source=future.result()
+                expected=futures[future]
+                actual=(source[0],source[2]["start"],source[2]["end"])
+
+                if actual!=expected:
+                    raise ValueError(f"Unexpected source coverage: {actual} != {expected}")
+
+                sources.append(source)
+                print(f"Completed {len(sources)}/{len(jobs)} sources",flush=True)
+
         except BaseException:
             STOP.set()
             for future in futures:future.cancel()
             raise
+
+    if len(sources)!=len(jobs):
+        raise ValueError("Incomplete source coverage; refusing to publish")
     snapshot=prepare_snapshot(sources,args.start_fy,args.end_fy)
     args.output.parent.mkdir(parents=True,exist_ok=True)
     temp=args.output.with_suffix(".tmp")
