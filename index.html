@@ -556,6 +556,8 @@ AI-generated summary of today's collected headlines. Read the original articles 
 </div>
 <!-- END HEADLINES -->
 
+<script src="/events/panel.js"></script>
+
   <!-- Visitor Counter with credit -->
   <div style="text-align: center; margin-top: 1rem;">
     <a href="https://www.free-counters.org/" target="_blank" style="font-size: 0.75rem; color: gray; text-decoration: none;">
@@ -635,6 +637,13 @@ AI-generated summary of today's collected headlines. Read the original articles 
   wrapper.append(grid);
   const labels = ['🚀 Launch Schedule', '💼 Acquisition Opportunities'];
   const keys = ['launch', 'acquisition'];
+
+  const eventsPanel = grid.querySelector('.events-panel');
+  if (eventsPanel) {
+    panels.push(eventsPanel);
+    labels.push('📅 Upcoming Space Events');
+    keys.push('events');
+  }
   const buttons = panels.map((panel, i) => {
     panel.id = 'dashboard-' + keys[i];
     const button = document.createElement('button');
