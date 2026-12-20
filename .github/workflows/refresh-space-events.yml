@@ -1,0 +1,54 @@
+name: Refresh Space Events
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: refresh-space-events
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          token: ${{ secrets.MARKET_PUBLISH_TOKEN || github.token }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install event collection dependencies
+        run: |
+          pip install lxml playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Build validated event snapshot
+        run: python -u events/collect.py
+
+      - name: Publish only event data
+        run: |
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+          git add events/upcoming.json
+          if git diff --cached --quiet; then
+            echo "No changes to publish"
+            exit 0
+          fi
+          git commit -m "Refresh space events"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main || exit 1
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep $((attempt * 3))
+          done
+          exit 1
