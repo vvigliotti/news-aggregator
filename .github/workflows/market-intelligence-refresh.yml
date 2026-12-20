@@ -8,7 +8,7 @@ on:
       start_fy:
         description: First complete fiscal year
         required: true
-        default: '2022'
+        default: '2017'
       end_fy:
         description: Last complete fiscal year
         required: true
@@ -49,7 +49,7 @@ jobs:
       - name: Build verified market snapshot
         id: collect
         env:
-          START_FY: ${{ inputs.start_fy || '2022' }}
+          START_FY: ${{ inputs.start_fy || '2017' }}
           END_FY: ${{ inputs.end_fy }}
         run: |
           if [ -z "$END_FY" ]; then
