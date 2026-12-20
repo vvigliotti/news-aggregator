@@ -819,15 +819,3 @@ a:focus-visible {
   padding: 4px 8px;
   cursor: pointer;
 }
-
-@media (min-width: 801px) {
-  .dashboard-controls:has(.events-toggle) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 800px) {
-  .dashboard-controls .events-toggle {
-    grid-column: 1 / -1;
-  }
-}
