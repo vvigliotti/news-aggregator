@@ -1,14 +1,7 @@
 {
-  "fetched_at": "2026-12-20T20:35:38.415057+00:00",
-  "attempted_at": "2026-12-20T20:35:38.415057+00:00",
+  "fetched_at": "2026-12-20T21:40:36.722280+00:00",
+  "attempted_at": "2026-12-20T21:40:36.722280+00:00",
   "launches": [
-    {
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "when": "Dec 20, 2026 21:00 UTC",
-      "provider": "SpaceX",
-      "pad": "Orbital Launch Pad 2",
-      "loc": "SpaceX Starbase, TX, USA"
-    },
     {
       "name": "Long March 8A | SatNet LEO Group TBD?",
       "when": "Dec 21, 2026 00:35 UTC",
@@ -22,6 +15,13 @@
       "provider": "ExPace",
       "pad": "Launch Area 95A",
       "loc": "Jiuquan Satellite Launch Center, People's Republic of China"
+    },
+    {
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "when": "Dec 21, 2026 21:00 UTC",
+      "provider": "SpaceX",
+      "pad": "Orbital Launch Pad 2",
+      "loc": "SpaceX Starbase, TX, USA"
     },
     {
       "name": "Ariane 62 | Metop-SG B1",
