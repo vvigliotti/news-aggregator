@@ -47,7 +47,8 @@ jobs:
             market-download-${{ github.run_id }}-
 
       - name: Build verified market snapshot
-        id: collect        env:
+        id: collect
+        env:
           START_FY: ${{ inputs.start_fy || '2022' }}
           END_FY: ${{ inputs.end_fy }}
         run: |
