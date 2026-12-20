@@ -35,7 +35,7 @@ jobs:
           AUDIT_SCOPE: ${{ inputs.scope }}
         run: |
           if [ "$AUDIT_SCOPE" = "ar-only" ]; then
-            python -u market/intelligence/audit_v3.py --start-fy 2022 --end-fy 2026 --ar-only
+            python -u market/intelligence/reconcile_v3_snapshot.py
           else
             python -u market/intelligence/audit_v3.py --start-fy 2022 --end-fy 2026
           fi
