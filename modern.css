@@ -774,3 +774,60 @@ a:focus-visible {
   .launch-date { width: 52px; min-width: 52px; padding: 5px; }
   .launch-date strong { font-size: 1.25rem; }
 }
+
+/* Upcoming Space Events */
+.events-panel {
+  --intel-accent: #fbbf6b;
+  --intel-border: #594a38;
+  --intel-muted: #c8bdaf;
+  --intel-background: linear-gradient(145deg, #302719, #1b202c);
+  --intel-highlight: #fbbf6b12;
+}
+
+.events-toggle {
+  background: #302719;
+  color: #ffdc9d;
+  border-color: #594a38;
+}
+
+.events-panel .event-date {
+  background: #473520;
+  border-color: #765831;
+}
+
+.events-panel .event-date span,
+.events-panel .event-info-link,
+.events-panel .event-retry {
+  color: var(--intel-accent);
+}
+
+.events-panel .event-info-link {
+  display: inline-block;
+  margin: 4px 0;
+  font-size: .82rem;
+}
+
+.events-panel .event-source {
+  font-size: .72rem;
+}
+
+.events-panel .event-retry {
+  font: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+@media (min-width: 801px) {
+  .dashboard-controls:has(.events-toggle) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .dashboard-controls .events-toggle {
+    grid-column: 1 / -1;
+  }
+}
