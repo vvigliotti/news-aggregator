@@ -1,14 +1,7 @@
 {
-  "fetched_at": "2026-12-20T16:50:40.158772+00:00",
-  "attempted_at": "2026-12-20T16:50:40.158772+00:00",
+  "fetched_at": "2026-12-20T18:00:34.639477+00:00",
+  "attempted_at": "2026-12-20T18:00:34.639477+00:00",
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "when": "Dec 20, 2026 20:45 UTC",
-      "provider": "SpaceX",
-      "pad": "Space Launch Complex 4E",
-      "loc": "Vandenberg SFB, CA, USA"
-    },
     {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "when": "Dec 20, 2026 21:00 UTC",
@@ -52,11 +45,18 @@
       "loc": "Guiana Space Centre, French Guiana"
     },
     {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "when": "Dec 23, 2026 20:02 UTC",
       "provider": "SpaceX",
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "name": "Long March 2C | Unknown Payload",
+      "when": "Dec 24, 2026 14:21 UTC",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "pad": "Launch Complex 3 (LC-3/LA-1)",
+      "loc": "Xichang Satellite Launch Center, People's Republic of China"
     }
   ]
 }
