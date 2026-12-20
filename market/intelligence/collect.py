@@ -156,7 +156,7 @@ def fetch_source(name,filters,start,end,cache):
         status=request(status_url)
         if status["status"]=="finished":break
         if status["status"] in ("failed","error","cancelled"):raise RuntimeError(f"{name}: {status}")
-        time.sleep(10)
+        time.sleep(20)
     else:raise TimeoutError(f"{name}: download timed out")
     reported=int(status["total_rows"])
     # Search downloads are capped at 500,000 records. Fail rather than publish a truncated snapshot.
