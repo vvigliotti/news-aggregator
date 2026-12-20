@@ -193,7 +193,7 @@
 </style>
 
 <!-- SpaceHeadlines Modern Dark Theme -->
-<link rel="stylesheet" href="modern.css">
+<link rel="stylesheet" href="modern.css?v=events-grid-1">
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0ZJXSLFMH"></script>
@@ -661,6 +661,13 @@ AI-generated summary of today's collected headlines. Read the original articles 
     button.addEventListener('click', () => select(active === keys[i] ? '' : keys[i]));
     return button;
   });
+  const marketLink = document.querySelector('a.dashboard-toggle[href="/market/intelligence/"]');
+  
+  if (eventsPanel && marketLink) {
+    marketLink.style.margin = '0';
+    controls.append(marketLink);
+  }
+  
   let active = '';
   function select(key) {
     active = keys.includes(key) ? key : '';
