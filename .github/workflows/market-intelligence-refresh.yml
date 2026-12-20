@@ -1,0 +1,77 @@
+name: Refresh Market Intelligence Snapshot
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_fy:
+        description: First complete fiscal year
+        required: true
+        default: '2022'
+      end_fy:
+        description: Last complete fiscal year
+        required: true
+        default: '2026'
+
+concurrency:
+  group: refresh-market-intelligence
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout market dashboard
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          token: ${{ secrets.MARKET_PUBLISH_TOKEN || github.token }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Build verified market snapshot
+        env:
+          START_FY: ${{ inputs.start_fy }}
+          END_FY: ${{ inputs.end_fy }}
+        run: |
+          python -u market/intelligence/collect.py --start-fy "$START_FY" --end-fy "$END_FY"
+
+      - name: Retain validated snapshot
+        uses: actions/upload-artifact@v4
+        with:
+          name: market-intelligence-validated-snapshot
+          path: market/intelligence/snapshot.js
+          retention-days: 7
+
+      - name: Commit only market data
+        run: |
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+          git add market/intelligence/snapshot.js
+
+          if git diff --cached --quiet; then
+            echo "No changes to publish"
+            exit 0
+          fi
+
+          git commit -m "Refresh market intelligence snapshot"
+
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main || exit 1
+
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+
+            sleep $((attempt * 3))
+          done
+
+          echo "Unable to publish snapshot without overwriting concurrent changes"
+          exit 1
