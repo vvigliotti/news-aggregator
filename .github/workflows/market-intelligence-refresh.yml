@@ -1,6 +1,8 @@
 name: Refresh Market Intelligence Snapshot
 
 on:
+  schedule:
+    - cron: '17 10 * * 1'
   workflow_dispatch:
     inputs:
       start_fy:
@@ -38,9 +40,12 @@ jobs:
 
       - name: Build verified market snapshot
         env:
-          START_FY: ${{ inputs.start_fy }}
+          START_FY: ${{ inputs.start_fy || '2022' }}
           END_FY: ${{ inputs.end_fy }}
         run: |
+          if [ -z "$END_FY" ]; then
+            END_FY=$(python -c 'from datetime import date; d=date.today(); print(d.year - (d.month < 10))')
+          fi
           python -u market/intelligence/collect.py --start-fy "$START_FY" --end-fy "$END_FY"
 
       - name: Retain validated snapshot
