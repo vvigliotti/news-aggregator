@@ -280,6 +280,16 @@
   <span>📊 Market Intelligence <small>(Beta)</small></span>
   <span aria-hidden="true">→</span>
 </a>
+
+<a id="orbital-explorer-link"
+   href="https://orbital.spaceheadlines.com/"
+   class="dashboard-toggle"
+   style="grid-column:1 / -1; max-width:1050px; margin:0 auto 24px;
+          background:#3b2432; color:#ffb9c2;
+          border-color:#714454; text-decoration:none;">
+  <span>🛰️ Orbital Explorer <small>(Beta)</small></span>
+  <span aria-hidden="true">→</span>
+</a>
   
   <!-- START HEADLINES -->
 
@@ -765,6 +775,13 @@ AI-generated summary of today's collected headlines. Read the original articles 
     marketLink.style.margin = '0';
     controls.append(marketLink);
   }
+
+const orbitalLink = document.getElementById('orbital-explorer-link');
+
+if (orbitalLink) {
+  orbitalLink.style.margin = '0';
+  controls.append(orbitalLink);
+}
   
   let active = '';
   function select(key) {
