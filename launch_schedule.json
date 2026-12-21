@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-21T19:50:56.159272+00:00",
-  "attempted_at": "2026-12-21T19:50:56.159272+00:00",
+  "fetched_at": "2026-12-21T20:55:42.865194+00:00",
+  "attempted_at": "2026-12-21T20:55:42.865194+00:00",
   "launches": [
     {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
@@ -24,13 +24,6 @@
       "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
     },
     {
-      "name": "Vega-C | IRIDE 1",
-      "when": "Dec 23, 2026 09:44 UTC",
-      "provider": "Avio S.p.A",
-      "pad": "Ariane Launch Area 1 (ELV)",
-      "loc": "Guiana Space Centre, French Guiana"
-    },
-    {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "when": "Dec 23, 2026 20:02 UTC",
       "provider": "SpaceX",
@@ -43,6 +36,13 @@
       "provider": "China Aerospace Science and Technology Corporation",
       "pad": "Launch Complex 3 (LC-3/LA-1)",
       "loc": "Xichang Satellite Launch Center, People's Republic of China"
+    },
+    {
+      "name": "Vega-C | IRIDE 1",
+      "when": "Dec 26, 2026 09:44 UTC",
+      "provider": "Avio S.p.A",
+      "pad": "Ariane Launch Area 1 (ELV)",
+      "loc": "Guiana Space Centre, French Guiana"
     },
     {
       "name": "Long March 4B | Unknown Payload",
