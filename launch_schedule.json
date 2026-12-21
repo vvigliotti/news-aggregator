@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-21T18:50:38.877359+00:00",
-  "attempted_at": "2026-12-21T18:50:38.877359+00:00",
+  "fetched_at": "2026-12-21T19:50:56.159272+00:00",
+  "attempted_at": "2026-12-21T19:50:56.159272+00:00",
   "launches": [
     {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
@@ -11,7 +11,7 @@
     },
     {
       "name": "Ariane 62 | Metop-SG B1",
-      "when": "Dec 22, 2026 00:36 UTC",
+      "when": "Dec 23, 2026 00:36 UTC",
       "provider": "Arianespace",
       "pad": "Ariane Launch Area 4",
       "loc": "Guiana Space Centre, French Guiana"
