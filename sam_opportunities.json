@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T07:50:45.620497+00:00",
+  "fetched_at": "2026-12-21T07:55:39.557649+00:00",
   "opportunities": [
     {
       "notice_id": "5500b1b031ac48848647b29873f41279",
@@ -50,18 +50,6 @@
       "relevance_score": 35
     },
     {
-      "notice_id": "2c490d2182554dc189d0366922cf3119",
-      "title": "NASA Announces Ka-Band Satellite Relay Awards for Space Communications",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
-      "posted_date": "2026-11-20",
-      "response_deadline": null,
-      "notice_type": "Special Notice",
-      "solicitation_number": "80MSFC26R0006",
-      "naics_code": null,
-      "link": "https://sam.gov/workspace/contract/opp/2c490d2182554dc189d0366922cf3119/view",
-      "relevance_score": 35
-    },
-    {
       "notice_id": "677a50f890e640b3ba6d25f601e86622",
       "title": "Venture-Class Acquisition of Dedicated and Rideshare (VADR) Launch Services",
       "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA KENNEDY SPACE CENTER",
@@ -95,6 +83,18 @@
       "solicitation_number": "80MSFC-VC5-JOFOC",
       "naics_code": "336415",
       "link": "https://sam.gov/workspace/contract/opp/881825ae9f984cf08c661c03ce932c5c/view",
+      "relevance_score": 34
+    },
+    {
+      "notice_id": "e7937c05970d4c86a27bda67ab38c27d",
+      "title": "Multi-Mission Commercial Launch Services (MCLS)  DRAFT Request for Proposal",
+      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA KENNEDY SPACE CENTER",
+      "posted_date": "2026-12-15",
+      "response_deadline": "2027-01-15T15:00:00-05:00",
+      "notice_type": "Presolicitation",
+      "solicitation_number": "80KSC027R0006",
+      "naics_code": "336414",
+      "link": "https://sam.gov/workspace/contract/opp/e7937c05970d4c86a27bda67ab38c27d/view",
       "relevance_score": 34
     }
   ]
