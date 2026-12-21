@@ -218,6 +218,19 @@
 <meta name="twitter:description" content="Space news aggregator with upcoming launches, Space Force & NASA updates, rockets, satellites, astronomy, commercial space—refreshed every 5 minutes." />
 <meta name="twitter:image" content="https://spaceheadlines.com/images/HeadlineLogo.png" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "SpaceHeadlines", "url": "https://spaceheadlines.com/", "potentialAction": {"@type": "SearchAction", "target": "https://spaceheadlines.com/?q={search_term_string}", "query-input": "required name=search_term_string"}}</script>
+<style>
+  .dashboard-pending body > a.dashboard-toggle {
+    display: none;
+  }
+</style>
+
+<script>
+  document.documentElement.classList.add('dashboard-pending');
+
+  document.addEventListener('DOMContentLoaded', () => {
+    document.documentElement.classList.remove('dashboard-pending');
+  }, { once: true });
+</script>
 </head>
 <body>
   <button onclick="document.body.classList.toggle('dark-mode')" style="float:right">Toggle Dark Mode</button>
