@@ -21,6 +21,84 @@ header{display:flex;justify-content:space-between;align-items:center;padding:22p
 @media(max-width:750px){.layout{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.panel{padding:16px}.intro{align-items:start;flex-direction:column;gap:10px}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.control:first-child{grid-column:1/-1}.status{white-space:normal}.chart{gap:3px}.header-links{gap:10px}.metric-value{font-size:1.35rem}.metric-note{font-size:.72rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;}}
 </style>
+/* Mobile historical obligations chart */
+@media (max-width: 750px) {
+  #trend {
+    height: auto;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 4px;
+  }
+
+  #trend .trend-item {
+    display: grid;
+    grid-template-columns: 4rem minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    min-height: 38px;
+    width: 100%;
+    padding: 4px 0;
+  }
+
+  #trend .trend-label {
+    grid-column: 1;
+    grid-row: 1;
+    text-align: left;
+    font-size: .78rem;
+    white-space: nowrap;
+  }
+
+  #trend .plot {
+    grid-column: 2;
+    grid-row: 1;
+    height: 14px;
+    background: #263950;
+    border: 0;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  #trend .trend-num {
+    grid-column: 3;
+    grid-row: 1;
+    min-width: 4.6rem;
+    margin: 0;
+    font-size: .78rem;
+    text-align: right;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  #trend .zero {
+    left: var(--trend-zero);
+    right: auto;
+    top: 0 !important;
+    bottom: 0;
+    border: 0;
+    border-left: 1px solid #516278;
+    z-index: 1;
+  }
+
+  #trend .column {
+    left: var(--trend-left);
+    width: var(--trend-width);
+    top: 0 !important;
+    height: 100% !important;
+    max-width: none;
+    min-height: 0;
+    transform: none;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #3c79ce, #73b8fb);
+  }
+
+  #trend .column.neg {
+    background: #c77c82;
+  }
+
+  #trend .trend-item.selected .column {
+    background: var(--teal);
+  }
+}
 </head>
 <body>
 <div class="shell">
@@ -104,7 +182,10 @@ ranks($("buyers"),buyerRanks.slice(0,8),nameBuyer,k=>setState(useSub?{subagency:
 const trend=years.map(yr=>[yr,sum(rowsFor({year:String(yr)}))]);
 const low=Math.min(0,...trend.map(x=>x[1])),high=Math.max(0,...trend.map(x=>x[1])),range=high-low||1,zero=high/range*100;
 $("trend-desc").textContent=(q==="all"?"Full fiscal years":"Q"+q+" in each fiscal year")+" · Same indicator and buyer filters. Select a year.";
-$("trend").replaceChildren();for(const [yr,v] of trend){const b=el("button","trend-item"+(String(yr)===y?" selected":""));b.type="button";b.title="FY"+yr+": "+full(v);b.setAttribute("aria-label",b.title);const plot=el("div","plot"),line=el("div","zero"),col=el("div","column"+(v<0?" neg":""));line.style.top=zero+"%";col.style.top=(v>=0?zero-v/range*100:zero)+"%";col.style.height=(Math.abs(v)/range*100)+"%";plot.append(line,col);b.append(plot,el("span","trend-num",fmt(v)),el("span","trend-label","FY"+yr));b.addEventListener("click",()=>setState({year:String(yr)}));$("trend").append(b)}
+$("trend").replaceChildren();for(const [yr,v] of trend){const b=el("button","trend-item"+(String(yr)===y?" selected":""));b.type="button";b.title="FY"+yr+": "+full(v);b.setAttribute("aria-label",b.title);const plot=el("div","plot"),line=el("div","zero"),col=el("div","column"+(v<0?" neg":""));line.style.top=zero+"%";col.style.top=(v>=0?zero-v/range*100:zero)+"%";col.style.height=(Math.abs(v)/range*100)+"%";
+line.style.setProperty("--trend-zero",(100-zero)+"%");
+col.style.setProperty("--trend-left",(v>=0?100-zero:100-zero+v/range*100)+"%");
+col.style.setProperty("--trend-width",(Math.abs(v)/range*100)+"%");plot.append(line,col);b.append(plot,el("span","trend-num",fmt(v)),el("span","trend-label","FY"+yr));b.addEventListener("click",()=>setState({year:String(yr)}));$("trend").append(b)}
 const missionRanks=data.indicators.filter(m=>m.id!=="all").map(m=>[m.id,data.covered_indicators.includes(m.id)?sum(rowsFor({indicator:m.id})):null]).sort((a,b)=>a[1]===null?1:b[1]===null?-1:b[1]-a[1]);
 renderMissions(missionRanks);
 renderRecipients();renderHeat(buyerRanks.slice(0,8),useSub);
