@@ -1,14 +1,7 @@
 {
-  "fetched_at": "2026-12-21T20:55:42.865194+00:00",
-  "attempted_at": "2026-12-21T22:00:34.968398+00:00",
+  "fetched_at": "2026-12-21T22:15:41.422350+00:00",
+  "attempted_at": "2026-12-21T22:15:41.422350+00:00",
   "launches": [
-    {
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "when": "Dec 21, 2026 21:00 UTC",
-      "provider": "SpaceX",
-      "pad": "Orbital Launch Pad 2",
-      "loc": "SpaceX Starbase, TX, USA"
-    },
     {
       "name": "Ariane 62 | Metop-SG B1",
       "when": "Dec 23, 2026 00:36 UTC",
@@ -57,6 +50,13 @@
       "provider": "China Rocket Co. Ltd.",
       "pad": "Rizhao offshore launch location",
       "loc": "Haiyang Oriental Spaceport"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-494",
+      "when": "Dec 28, 2026 01:48 UTC",
+      "provider": "SpaceX",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA"
     }
   ]
 }
