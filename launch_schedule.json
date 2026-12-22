@@ -58,5 +58,36 @@
       "pad": "Haiyang offshore launch location",
       "loc": "Haiyang Oriental Spaceport"
     }
-  ]
+  ],
+  "recent_attempted_at": "2026-12-22T14:14:06.414250+00:00",
+  "recent_launches": [
+    {
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "reported_net_utc": "2026-12-21T21:13:57+00:00",
+      "status": "Launch in Flight",
+      "status_detail": "Launch in Flight",
+      "location": "SpaceX Starbase, TX, USA",
+      "provider": "SpaceX",
+      "last_updated_utc": "2026-12-22T09:14:17Z"
+    },
+    {
+      "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+      "reported_net_utc": "2026-12-21T18:37:00+00:00",
+      "status": "Launch Successful",
+      "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "provider": "ExPace",
+      "last_updated_utc": "2026-12-21T20:05:30Z"
+    },
+    {
+      "name": "Long March 8A | SatNet LEO Group 32",
+      "reported_net_utc": "2026-12-21T00:46:00+00:00",
+      "status": "Launch Successful",
+      "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+      "location": "Wenchang Space Launch Site, People's Republic of China",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "last_updated_utc": "2026-12-22T01:07:38Z"
+    }
+  ],
+  "recent_fetched_at": "2026-12-22T14:14:06.414250+00:00"
 }
