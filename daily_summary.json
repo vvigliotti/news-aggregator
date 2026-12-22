@@ -1,8 +1,10 @@
 {
   "date": "2026-12-22",
-  "summary": "Following a launchpad propellant leak that forced a postponement on December 20, SpaceX successfully launched Starship Flight 16 from Starbase, Texas, on December 21, recovered its Super Heavy booster, reached orbit, and deployed 24 Starlink satellites. In civil space, NASA awarded new contracts to expand moon base development and began planning for future lunar mission control operations, while publishing the final surface images from its long-operating Mars Odyssey orbiter. In military developments, the U.S. Senate confirmed Gen. Miller to lead U.S. Space Command—while the nomination for NORAD leadership remains blocked—and the U.S. Space Force expanded flexible career pathways for Guardians. Internationally, European officials announced that future Galileo navigation satellites will feature reprogrammable signal generators, allowing operators to create new navigation signals while in orbit. In astronomical research, a massive data release from the Gaia space telescope cataloged thousands of new potential exoplanets, while a new four-satellite solar observation group successfully pinpointed a solar storm's arrival time within a 30-minute window. Looking ahead, observers should watch the night sky overnight for the peak of the annual Ursid meteor shower.",
-  "article_count": 62,
+  "summary": "SpaceX achieved its first double-landing full recovery of the Starship megarocket during the Flight 16 test mission, retrieving both the Super Heavy booster and the Ship upper stage at the launch pad following its launch from Starbase, Texas. On orbit, four SpaceX Crew-13 astronauts relocated their Crew Dragon capsule to another International Space Station port to clear space for Boeing's Starliner. The maneuver occurs as NASA prepares to conduct a series of U.S. spacewalks, beginning December 24, to fix a thermal issue after one of the station's external cooling loops shut down unexpectedly on December 21. On the ground, the U.S. State Department cleared potential foreign arms sales, including a $12 billion missile warning satellite constellation for Saudi Arabia, while the U.S. Senate confirmed Space Force Lt. Gen. David N. Miller Jr. to lead U.S. Space Command. In scientific developments, astronomers using data from the SETI Institute's Hat Creek Radio Observatory, the Euclid space telescope, and the Subaru Telescope reported major advances, including candidate stellar streams and early-universe radio-loud supermassive black hole candidates. Rocket Lab is scheduled to launch an Electron rocket carrying the LOXSAT 1 payload on the LOX'd & Loaded mission on December 23 at 04:45 UTC.",
+  "article_count": 80,
   "quota_day": "2026-12-22",
-  "requests_today": 7,
-  "last_attempt_at": null
+  "requests_today": 8,
+  "last_attempt_at": "2026-12-22T22:20:03+00:00",
+  "generated_at": "2026-12-22T22:20:52+00:00",
+  "input_hash": "1df5e0cd95e8a3f5203e13012f4ba26b73a8a067b752eba3972dea92f7b6973c"
 }
