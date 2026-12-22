@@ -911,7 +911,8 @@ Evidence (JSON):
 {data}
 """.strip()
 
-    response = genai.Client(api_key=api_key).models.generate_content(
+    client = genai.Client(api_key=api_key)
+    response = client.models.generate_content(
         model=SUMMARY_MODEL,
         contents=prompt,
         config={"thinking_config": {"thinking_level": "LOW"}}
