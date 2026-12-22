@@ -1,18 +1,10 @@
 {
-  "fetched_at": "2026-12-22T20:25:57.141375+00:00",
-  "attempted_at": "2026-12-22T20:25:57.141375+00:00",
+  "fetched_at": "2026-12-22T21:30:40.859630+00:00",
+  "attempted_at": "2026-12-22T21:30:40.859630+00:00",
   "launches": [
     {
-      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-      "when": "Dec 22, 2026 21:00 UTC",
-      "provider": "Russian Space Forces",
-      "pad": "Unknown Pad",
-      "loc": "Plesetsk Cosmodrome, Russian Federation",
-      "status": "Go for Launch"
-    },
-    {
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-      "when": "Dec 23, 2026 01:45 UTC",
+      "when": "Dec 23, 2026 04:45 UTC",
       "provider": "Rocket Lab",
       "pad": "Rocket Lab Launch Complex 1B",
       "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
@@ -65,6 +57,14 @@
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch"
+    },
+    {
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "when": "Dec 28, 2026 20:00 UTC",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "pad": "Commercial LC-2",
+      "loc": "Wenchang Space Launch Site, People's Republic of China",
+      "status": "To Be Confirmed"
     }
   ],
   "recent_attempted_at": "2026-12-22T20:40:38.561794+00:00",
