@@ -67,16 +67,16 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-22T19:35:42.271980+00:00",
+  "recent_attempted_at": "2026-12-22T20:40:38.561794+00:00",
   "recent_launches": [
     {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "reported_net_utc": "2026-12-21T21:13:57+00:00",
-      "status": "Launch in Flight",
-      "status_detail": "Launch in Flight",
+      "status": "Launch Successful",
+      "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
       "location": "SpaceX Starbase, TX, USA",
       "provider": "SpaceX",
-      "last_updated_utc": "2026-12-22T14:46:48Z"
+      "last_updated_utc": "2026-12-22T19:51:54Z"
     },
     {
       "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
@@ -97,5 +97,5 @@
       "last_updated_utc": "2026-12-22T01:07:38Z"
     }
   ],
-  "recent_fetched_at": "2026-12-22T19:35:42.271980+00:00"
+  "recent_fetched_at": "2026-12-22T20:40:38.561794+00:00"
 }
