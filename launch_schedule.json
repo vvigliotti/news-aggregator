@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-22T19:25:35.450020+00:00",
-  "attempted_at": "2026-12-22T19:25:35.450020+00:00",
+  "fetched_at": "2026-12-22T20:25:57.141375+00:00",
+  "attempted_at": "2026-12-22T20:25:57.141375+00:00",
   "launches": [
     {
       "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
@@ -14,7 +14,7 @@
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
       "when": "Dec 23, 2026 01:45 UTC",
       "provider": "Rocket Lab",
-      "pad": "Unknown Pad",
+      "pad": "Rocket Lab Launch Complex 1B",
       "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "status": "Go for Launch"
     },
