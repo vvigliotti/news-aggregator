@@ -995,7 +995,8 @@ def refresh_daily_summary(items, recent_launches, upcoming, now):
                     if secret:
                         safe_message = safe_message.replace(secret, "[REDACTED]")
                 print(f"Gemini error detail: {safe_message[:800]!r}")
-                print(f"⚠️ Gemini briefing skipped: {type(error).__name__}; 90-minute cooldown active.")            return cache
+                print(f"⚠️ Gemini briefing skipped: {type(error).__name__}; 90-minute cooldown active.")
+            return cache
 
         generated = datetime.now(timezone.utc)
         new_cache = dict(cache)
