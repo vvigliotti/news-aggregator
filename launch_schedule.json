@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-22T02:25:39.836040+00:00",
-  "attempted_at": "2026-12-22T02:25:39.836040+00:00",
+  "fetched_at": "2026-12-22T03:30:38.813955+00:00",
+  "attempted_at": "2026-12-22T03:30:38.813955+00:00",
   "launches": [
     {
       "name": "Ariane 62 | Metop-SG B1",
@@ -31,6 +31,13 @@
       "loc": "Xichang Satellite Launch Center, People's Republic of China"
     },
     {
+      "name": "Electron | BlackSky Gen-3 7",
+      "when": "Dec 26, 2026 05:15 UTC",
+      "provider": "Rocket Lab",
+      "pad": "Unknown Pad",
+      "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+    },
+    {
       "name": "Vega-C | IRIDE 1",
       "when": "Dec 26, 2026 09:44 UTC",
       "provider": "Avio S.p.A",
@@ -50,13 +57,6 @@
       "provider": "China Rocket Co. Ltd.",
       "pad": "Rizhao offshore launch location",
       "loc": "Haiyang Oriental Spaceport"
-    },
-    {
-      "name": "Falcon 9 Block 5 | USSF-494",
-      "when": "Dec 28, 2026 01:48 UTC",
-      "provider": "SpaceX",
-      "pad": "Space Launch Complex 4E",
-      "loc": "Vandenberg SFB, CA, USA"
     }
   ]
 }
