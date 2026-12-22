@@ -67,7 +67,7 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-22T14:14:06.414250+00:00",
+  "recent_attempted_at": "2026-12-22T15:15:56.278383+00:00",
   "recent_launches": [
     {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
@@ -76,7 +76,7 @@
       "status_detail": "Launch in Flight",
       "location": "SpaceX Starbase, TX, USA",
       "provider": "SpaceX",
-      "last_updated_utc": "2026-12-22T09:14:17Z"
+      "last_updated_utc": "2026-12-22T14:46:48Z"
     },
     {
       "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
@@ -97,5 +97,5 @@
       "last_updated_utc": "2026-12-22T01:07:38Z"
     }
   ],
-  "recent_fetched_at": "2026-12-22T14:14:06.414250+00:00"
+  "recent_fetched_at": "2026-12-22T15:15:56.278383+00:00"
 }
