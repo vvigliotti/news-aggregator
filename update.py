@@ -989,8 +989,13 @@ def refresh_daily_summary(items, recent_launches, upcoming, now):
                 write_json_object(SUMMARY_CACHE_FILE, cache)
                 print("⚠️ Gemini quota/rate limit reached; pausing until next Pacific quota day.")
             else:
-                print(f"⚠️ Gemini briefing skipped: {type(error).__name__}; 90-minute cooldown active.")
-            return cache
+                safe_message = message
+                for name in ("GEMINI_API_KEY", "SAM_API_KEY"):
+                    secret = os.environ.get(name)
+                    if secret:
+                        safe_message = safe_message.replace(secret, "[REDACTED]")
+                print(f"Gemini error detail: {safe_message[:800]!r}")
+                print(f"⚠️ Gemini briefing skipped: {type(error).__name__}; 90-minute cooldown active.")            return cache
 
         generated = datetime.now(timezone.utc)
         new_cache = dict(cache)
