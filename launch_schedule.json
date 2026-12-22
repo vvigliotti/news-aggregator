@@ -1,62 +1,70 @@
 {
-  "fetched_at": "2026-12-22T14:05:58.425987+00:00",
-  "attempted_at": "2026-12-22T14:05:58.425987+00:00",
+  "fetched_at": "2026-12-22T15:10:39.157167+00:00",
+  "attempted_at": "2026-12-22T15:10:39.157167+00:00",
   "launches": [
     {
       "name": "Ariane 62 | Metop-SG B1",
       "when": "Dec 23, 2026 00:36 UTC",
       "provider": "Arianespace",
       "pad": "Ariane Launch Area 4",
-      "loc": "Guiana Space Centre, French Guiana"
+      "loc": "Guiana Space Centre, French Guiana",
+      "status": "Go for Launch"
     },
     {
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
       "when": "Dec 23, 2026 01:45 UTC",
       "provider": "Rocket Lab",
       "pad": "Unknown Pad",
-      "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+      "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "status": "Go for Launch"
     },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "when": "Dec 23, 2026 20:02 UTC",
       "provider": "SpaceX",
       "pad": "Space Launch Complex 4E",
-      "loc": "Vandenberg SFB, CA, USA"
+      "loc": "Vandenberg SFB, CA, USA",
+      "status": "Go for Launch"
     },
     {
       "name": "Long March 2C | Unknown Payload",
       "when": "Dec 24, 2026 14:21 UTC",
       "provider": "China Aerospace Science and Technology Corporation",
       "pad": "Launch Complex 3 (LC-3/LA-1)",
-      "loc": "Xichang Satellite Launch Center, People's Republic of China"
+      "loc": "Xichang Satellite Launch Center, People's Republic of China",
+      "status": "Go for Launch"
     },
     {
       "name": "Electron | BlackSky Gen-3 7",
       "when": "Dec 26, 2026 05:15 UTC",
       "provider": "Rocket Lab",
       "pad": "Unknown Pad",
-      "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+      "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "status": "To Be Confirmed"
     },
     {
       "name": "Vega-C | IRIDE 1",
       "when": "Dec 26, 2026 09:44 UTC",
       "provider": "Avio S.p.A",
       "pad": "Ariane Launch Area 1 (ELV)",
-      "loc": "Guiana Space Centre, French Guiana"
+      "loc": "Guiana Space Centre, French Guiana",
+      "status": "To Be Confirmed"
     },
     {
       "name": "Long March 4B | Unknown Payload",
       "when": "Dec 26, 2026 11:32 UTC",
       "provider": "China Aerospace Science and Technology Corporation",
       "pad": "Launch Area 94 (SLS-2 / 603)",
-      "loc": "Jiuquan Satellite Launch Center, People's Republic of China"
+      "loc": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "status": "Go for Launch"
     },
     {
       "name": "Smart Dragon 3 | Geely Constellation Group 07?",
       "when": "Dec 27, 2026 00:41 UTC",
       "provider": "China Rocket Co. Ltd.",
       "pad": "Haiyang offshore launch location",
-      "loc": "Haiyang Oriental Spaceport"
+      "loc": "Haiyang Oriental Spaceport",
+      "status": "Go for Launch"
     }
   ],
   "recent_attempted_at": "2026-12-22T14:14:06.414250+00:00",
