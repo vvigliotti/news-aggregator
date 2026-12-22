@@ -67,7 +67,7 @@
       "status": "To Be Confirmed"
     }
   ],
-  "recent_attempted_at": "2026-12-22T22:50:43.414972+00:00",
+  "recent_attempted_at": "2026-12-22T23:50:48.105800+00:00",
   "recent_launches": [
     {
       "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
@@ -106,5 +106,5 @@
       "last_updated_utc": "2026-12-22T01:07:38Z"
     }
   ],
-  "recent_fetched_at": "2026-12-22T22:50:43.414972+00:00"
+  "recent_fetched_at": "2026-12-22T23:50:48.105800+00:00"
 }
