@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-23T03:55:38.468504+00:00",
-  "attempted_at": "2026-12-23T03:55:38.468504+00:00",
+  "fetched_at": "2026-12-23T05:00:34.697410+00:00",
+  "attempted_at": "2026-12-23T05:00:34.697410+00:00",
   "launches": [
     {
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-      "when": "Dec 23, 2026 04:45 UTC",
+      "when": "Dec 23, 2026 05:16 UTC",
       "provider": "Rocket Lab",
       "pad": "Rocket Lab Launch Complex 1B",
       "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
