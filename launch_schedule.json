@@ -67,7 +67,7 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-23T20:30:37.109280+00:00",
+  "recent_attempted_at": "2026-12-23T21:30:38.325437+00:00",
   "recent_launches": [
     {
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -77,16 +77,7 @@
       "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "provider": "Rocket Lab",
       "last_updated_utc": "2026-12-23T06:46:06Z"
-    },
-    {
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "reported_net_utc": "2026-12-21T21:13:57+00:00",
-      "status": "Launch Successful",
-      "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-      "location": "SpaceX Starbase, TX, USA",
-      "provider": "SpaceX",
-      "last_updated_utc": "2026-12-23T14:50:41Z"
     }
   ],
-  "recent_fetched_at": "2026-12-23T20:30:37.109280+00:00"
+  "recent_fetched_at": "2026-12-23T21:30:38.325437+00:00"
 }
