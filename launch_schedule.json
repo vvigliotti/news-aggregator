@@ -67,8 +67,17 @@
       "status": "To Be Confirmed"
     }
   ],
-  "recent_attempted_at": "2026-12-23T04:40:34.621801+00:00",
+  "recent_attempted_at": "2026-12-23T05:40:35.167476+00:00",
   "recent_launches": [
+    {
+      "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+      "reported_net_utc": "2026-12-23T05:16:00+00:00",
+      "status": "Launch in Flight",
+      "status_detail": "The launch vehicle has lifted off from the launchpad.",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "provider": "Rocket Lab",
+      "last_updated_utc": "2026-12-23T05:36:20Z"
+    },
     {
       "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
       "reported_net_utc": "2026-12-22T21:00:00+00:00",
@@ -97,5 +106,5 @@
       "last_updated_utc": "2026-12-21T20:05:30Z"
     }
   ],
-  "recent_fetched_at": "2026-12-23T04:40:34.621801+00:00"
+  "recent_fetched_at": "2026-12-23T05:40:35.167476+00:00"
 }
