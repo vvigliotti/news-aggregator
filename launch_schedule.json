@@ -1,15 +1,7 @@
 {
-  "fetched_at": "2026-12-23T22:50:38.730612+00:00",
-  "attempted_at": "2026-12-23T22:50:38.730612+00:00",
+  "fetched_at": "2026-12-23T23:55:36.821781+00:00",
+  "attempted_at": "2026-12-23T23:55:36.821781+00:00",
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "when": "Dec 23, 2026 20:02 UTC",
-      "provider": "SpaceX",
-      "pad": "Space Launch Complex 4E",
-      "loc": "Vandenberg SFB, CA, USA",
-      "status": "Go for Launch"
-    },
     {
       "name": "Long March 2C | Unknown Payload",
       "when": "Dec 24, 2026 14:21 UTC",
