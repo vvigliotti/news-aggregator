@@ -59,7 +59,7 @@
       "status": "To Be Confirmed"
     }
   ],
-  "recent_attempted_at": "2026-12-23T13:05:39.606173+00:00",
+  "recent_attempted_at": "2026-12-23T14:10:38.219426+00:00",
   "recent_launches": [
     {
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -98,5 +98,5 @@
       "last_updated_utc": "2026-12-21T20:05:30Z"
     }
   ],
-  "recent_fetched_at": "2026-12-23T13:05:39.606173+00:00"
+  "recent_fetched_at": "2026-12-23T14:10:38.219426+00:00"
 }
