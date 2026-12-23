@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-23T17:35:46.866962+00:00",
-  "attempted_at": "2026-12-23T17:35:46.866962+00:00",
+  "fetched_at": "2026-12-23T18:40:37.885968+00:00",
+  "attempted_at": "2026-12-23T18:40:37.885968+00:00",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -56,6 +56,14 @@
       "provider": "Avio S.p.A",
       "pad": "Ariane Launch Area 1 (ELV)",
       "loc": "Guiana Space Centre, French Guiana",
+      "status": "Go for Launch"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "when": "Dec 30, 2026 18:21 UTC",
+      "provider": "SpaceX",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch"
     }
   ],
