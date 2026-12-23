@@ -1,15 +1,7 @@
 {
-  "fetched_at": "2026-12-23T05:00:34.697410+00:00",
-  "attempted_at": "2026-12-23T05:00:34.697410+00:00",
+  "fetched_at": "2026-12-23T06:00:40.578292+00:00",
+  "attempted_at": "2026-12-23T06:00:40.578292+00:00",
   "launches": [
-    {
-      "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-      "when": "Dec 23, 2026 05:16 UTC",
-      "provider": "Rocket Lab",
-      "pad": "Rocket Lab Launch Complex 1B",
-      "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "status": "Go for Launch"
-    },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "when": "Dec 23, 2026 20:02 UTC",
