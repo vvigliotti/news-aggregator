@@ -3,8 +3,8 @@
   "summary": "SpaceX achieved a major reusability milestone during its Starship Flight 16 test flight, successfully executing a double landing by catching both the Super Heavy booster and the Starship upper stage back at the launch site. In orbit, NASA announced a series of U.S. spacewalks beginning December 24 to repair an external cooling loop on the International Space Station following an unexpected shutdown on December 21. Crew-13 astronauts also relocated their SpaceX Crew Dragon capsule to another station port to accommodate the future arrival of Boeing's Starliner spacecraft. For lunar operations, NASA awarded Voyager Technologies a contract valued at approximately $160 million to deliver Northrop Grumman's Lunar Infrastructure Demonstration-1 payload to the Moon's South Pole as part of initial Moon Base development. In defense space news, the U.S. Senate confirmed Space Force Lieutenant General David N. Miller Jr. to lead U.S. Space Command, and the U.S. State Department cleared a potential $12 billion sale of a missile warning satellite constellation to Saudi Arabia. Looking ahead, Rocket Lab is scheduled to launch an Electron rocket carrying the LOXSAT 1 payload from Mahia Peninsula, New Zealand, on December 23, 2026, at 04:45 UTC.",
   "article_count": 80,
   "quota_day": "2026-12-22",
-  "requests_today": 13,
-  "last_attempt_at": "2026-12-23T06:10:35+00:00",
+  "requests_today": 14,
+  "last_attempt_at": "2026-12-23T07:45:38+00:00",
   "generated_at": "2026-12-23T01:26:34+00:00",
   "input_hash": "715aa3efeeee35bb6a19ba47801fcbb777c7c1497459d0c81958edb88f50bfdb"
 }
