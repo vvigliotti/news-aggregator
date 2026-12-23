@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-23T15:25:50.667270+00:00",
-  "attempted_at": "2026-12-23T15:25:50.667270+00:00",
+  "fetched_at": "2026-12-23T16:30:50.035704+00:00",
+  "attempted_at": "2026-12-23T16:30:50.035704+00:00",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -48,6 +48,14 @@
       "provider": "SpaceX",
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
+      "status": "Go for Launch"
+    },
+    {
+      "name": "Vega-C | IRIDE 1",
+      "when": "Dec 28, 2026 09:44 UTC",
+      "provider": "Avio S.p.A",
+      "pad": "Ariane Launch Area 1 (ELV)",
+      "loc": "Guiana Space Centre, French Guiana",
       "status": "Go for Launch"
     }
   ],
