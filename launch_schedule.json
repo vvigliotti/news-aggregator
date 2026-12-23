@@ -67,7 +67,7 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-23T18:20:58.359370+00:00",
+  "recent_attempted_at": "2026-12-23T19:25:37.912466+00:00",
   "recent_launches": [
     {
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -86,16 +86,7 @@
       "location": "SpaceX Starbase, TX, USA",
       "provider": "SpaceX",
       "last_updated_utc": "2026-12-23T14:50:41Z"
-    },
-    {
-      "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
-      "reported_net_utc": "2026-12-21T18:37:00+00:00",
-      "status": "Launch Successful",
-      "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "provider": "ExPace",
-      "last_updated_utc": "2026-12-21T20:05:30Z"
     }
   ],
-  "recent_fetched_at": "2026-12-23T18:20:58.359370+00:00"
+  "recent_fetched_at": "2026-12-23T19:25:37.912466+00:00"
 }
