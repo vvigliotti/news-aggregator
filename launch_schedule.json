@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-24T16:30:39.599188+00:00",
-  "attempted_at": "2026-12-24T16:30:39.599188+00:00",
+  "fetched_at": "2026-12-24T17:30:44.962567+00:00",
+  "attempted_at": "2026-12-24T17:30:44.962567+00:00",
   "launches": [
     {
       "name": "Long March 4B | Unknown Payload",
@@ -35,19 +35,19 @@
       "status": "Go for Launch"
     },
     {
-      "name": "Falcon 9 Block 5 | USSF-494",
-      "when": "Dec 28, 2026 01:48 UTC",
-      "provider": "SpaceX",
-      "pad": "Space Launch Complex 4E",
-      "loc": "Vandenberg SFB, CA, USA",
-      "status": "Go for Launch"
-    },
-    {
       "name": "Vega-C | IRIDE 1",
       "when": "Dec 28, 2026 09:44 UTC",
       "provider": "Avio S.p.A",
       "pad": "Ariane Launch Area 1 (ELV)",
       "loc": "Guiana Space Centre, French Guiana",
+      "status": "Go for Launch"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-494",
+      "when": "Dec 30, 2026 01:20 UTC",
+      "provider": "SpaceX",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch"
     },
     {
