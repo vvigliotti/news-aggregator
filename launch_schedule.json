@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-24T18:35:34.488058+00:00",
-  "attempted_at": "2026-12-24T18:35:34.488058+00:00",
+  "fetched_at": "2026-12-24T19:35:42.644496+00:00",
+  "attempted_at": "2026-12-24T19:35:42.644496+00:00",
   "launches": [
     {
       "name": "Long March 4B | Unknown Payload",
@@ -8,14 +8,6 @@
       "provider": "China Aerospace Science and Technology Corporation",
       "pad": "Launch Area 94 (SLS-2 / 603)",
       "loc": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "status": "Go for Launch"
-    },
-    {
-      "name": "Electron | BlackSky Gen-3 7",
-      "when": "Dec 26, 2026 12:45 UTC",
-      "provider": "Rocket Lab",
-      "pad": "Unknown Pad",
-      "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "status": "Go for Launch"
     },
     {
@@ -32,6 +24,14 @@
       "provider": "China Rocket Co. Ltd.",
       "pad": "Haiyang offshore launch location",
       "loc": "Haiyang Oriental Spaceport",
+      "status": "Go for Launch"
+    },
+    {
+      "name": "Electron | BlackSky Gen-3 7",
+      "when": "Dec 27, 2026 12:15 UTC",
+      "provider": "Rocket Lab",
+      "pad": "Unknown Pad",
+      "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "status": "Go for Launch"
     },
     {
