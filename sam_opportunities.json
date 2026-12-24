@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-23T08:05:46.145216+00:00",
+  "fetched_at": "2026-12-24T08:10:49.472664+00:00",
   "opportunities": [
+    {
+      "notice_id": "24ec83aa9597405abf6f6eb0aef083ac",
+      "title": "LEASE OF GOVERNMENT LAND AND FACILITIES FOR LAUNCH SUPPORT OPERATIONS CAPE CANAVERAL SPACE FORCE STATION",
+      "agency": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.SPACE SYSTEMS COMMAND.FA2521  45 CONS PK",
+      "posted_date": "2026-12-23",
+      "response_deadline": "2027-02-05T17:00:00-05:00",
+      "notice_type": "Sources Sought",
+      "solicitation_number": "CEI26183",
+      "naics_code": "531120",
+      "link": "https://sam.gov/workspace/contract/opp/24ec83aa9597405abf6f6eb0aef083ac/view",
+      "relevance_score": 38
+    },
     {
       "notice_id": "5500b1b031ac48848647b29873f41279",
       "title": "LEASE OF GOVERNMENT LAND AND FACILITIES FOR LAUNCH SUPPORT OPERATIONS CAPE CANAVERAL SPACE FORCE STATION",
@@ -83,18 +95,6 @@
       "solicitation_number": "80MSFC-VC5-JOFOC",
       "naics_code": "336415",
       "link": "https://sam.gov/workspace/contract/opp/881825ae9f984cf08c661c03ce932c5c/view",
-      "relevance_score": 34
-    },
-    {
-      "notice_id": "4249aa698b3f46a585e79c29dc5e8e37",
-      "title": "NASA MSFC Castor 30B Motor for Space Launch System (SLS)",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA MARSHALL SPACE FLIGHT CENTER",
-      "posted_date": "2026-12-12",
-      "response_deadline": "2026-12-27T09:00:00-06:00",
-      "notice_type": "Special Notice",
-      "solicitation_number": "80MSFC27P0003",
-      "naics_code": "336415",
-      "link": "https://sam.gov/workspace/contract/opp/4249aa698b3f46a585e79c29dc5e8e37/view",
       "relevance_score": 34
     }
   ]
