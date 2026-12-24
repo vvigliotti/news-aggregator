@@ -1,15 +1,7 @@
 {
-  "fetched_at": "2026-12-24T14:25:45.905168+00:00",
-  "attempted_at": "2026-12-24T14:25:45.905168+00:00",
+  "fetched_at": "2026-12-24T15:25:58.876385+00:00",
+  "attempted_at": "2026-12-24T15:25:58.876385+00:00",
   "launches": [
-    {
-      "name": "Long March 2C | Unknown Payload",
-      "when": "Dec 24, 2026 14:21 UTC",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "pad": "Launch Complex 3 (LC-3/LA-1)",
-      "loc": "Xichang Satellite Launch Center, People's Republic of China",
-      "status": "Go for Launch"
-    },
     {
       "name": "Long March 4B | Unknown Payload",
       "when": "Dec 26, 2026 11:32 UTC",
@@ -65,6 +57,14 @@
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch"
+    },
+    {
+      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+      "when": "Dec 31, 2026 00:00 UTC",
+      "provider": "Russian Space Forces",
+      "pad": "Unknown Pad",
+      "loc": "Plesetsk Cosmodrome, Russian Federation",
+      "status": "To Be Determined"
     }
   ],
   "recent_attempted_at": "2026-12-24T15:15:37.946403+00:00",
