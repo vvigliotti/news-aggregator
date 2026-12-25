@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-25T04:55:45.197563+00:00",
-  "attempted_at": "2026-12-25T04:55:45.197563+00:00",
+  "fetched_at": "2026-12-25T06:00:40.196605+00:00",
+  "attempted_at": "2026-12-25T06:00:40.196605+00:00",
   "launches": [
     {
       "name": "Long March 4B | Unknown Payload",
@@ -59,7 +59,7 @@
       "status": "To Be Determined"
     }
   ],
-  "recent_attempted_at": "2026-12-25T04:55:45.482831+00:00",
+  "recent_attempted_at": "2026-12-25T06:00:57.825214+00:00",
   "recent_launches": [
     {
       "name": "Long March 2C | Yaogan 51-01 to 03",
@@ -69,16 +69,7 @@
       "location": "Xichang Satellite Launch Center, People's Republic of China",
       "provider": "China Aerospace Science and Technology Corporation",
       "last_updated_utc": "2026-12-25T01:07:39Z"
-    },
-    {
-      "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-      "reported_net_utc": "2026-12-23T05:16:00+00:00",
-      "status": "Launch Successful",
-      "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "provider": "Rocket Lab",
-      "last_updated_utc": "2026-12-23T23:38:57Z"
     }
   ],
-  "recent_fetched_at": "2026-12-25T04:55:45.482831+00:00"
+  "recent_fetched_at": "2026-12-25T06:00:57.825214+00:00"
 }
