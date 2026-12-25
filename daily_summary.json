@@ -2,9 +2,9 @@
   "date": "2026-12-25",
   "summary": "China Aerospace Science and Technology Corporation successfully launched the Yaogan 51-01 to 03 payloads aboard a Long March 2C rocket from the Xichang Satellite Launch Center on December 24, 2026. Aboard the International Space Station, NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk conducted a Christmas Eve spacewalk to replace a failed external coolant loop pump module that shut down on December 21, though their work was thwarted by a stuck fluid line. On the Red Planet, NASA's Curiosity rover established a new record for the longest-operating surface mission on Mars after surpassing 5,112 sols in Gale Crater. In astronomical research, scientists analyzing James Webb Space Telescope data revealed \"The Bazaar,\" a compact group of five early galaxies at redshift 3.74 assembling into a cluster core. Observations from the Hubble Space Telescope demonstrated a host star's magnetic field siphoning away an exoplanet's escaping atmosphere, and the Coronagraph Instrument for NASA's Nancy Grace Roman Space Telescope surpassed key benchmarks by suppressing stellar glare by more than 10 millionfold. Regarding lunar initiatives, Beijing's human spaceflight agency confirmed that a previously delayed uncrewed moon mission supporting future crewed landings is scheduled for 2027, while NASA's Jet Propulsion Laboratory continues developing the MoonFall flying drone concept targeting a 2028 mission to scout the lunar south pole. Looking ahead, a Long March 4B rocket carrying an unspecified payload is scheduled to launch from the Jiuquan Satellite Launch Center on December 26, 2026, at 11:32 UTC.",
   "article_count": 50,
-  "quota_day": "2026-12-24",
-  "requests_today": 15,
-  "last_attempt_at": "2026-12-25T06:45:48+00:00",
+  "quota_day": "2026-12-25",
+  "requests_today": 1,
+  "last_attempt_at": "2026-12-25T10:50:36+00:00",
   "generated_at": "2026-12-25T06:46:29+00:00",
   "input_hash": "346b4113073e1c2b839b7b559a91bb97295cedc4c407400b401efc0caf218935"
 }
