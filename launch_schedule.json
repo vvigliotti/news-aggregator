@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-25T15:25:39.068131+00:00",
-  "attempted_at": "2026-12-25T15:25:39.068131+00:00",
+  "fetched_at": "2026-12-25T16:30:38.742370+00:00",
+  "attempted_at": "2026-12-25T16:30:38.742370+00:00",
   "launches": [
     {
       "name": "Long March 4B | Unknown Payload",
@@ -59,7 +59,7 @@
       "status": "To Be Determined"
     }
   ],
-  "recent_attempted_at": "2026-12-25T15:25:39.504698+00:00",
+  "recent_attempted_at": "2026-12-25T16:30:40.536298+00:00",
   "recent_launches": [
     {
       "name": "Long March 2C | Yaogan 51-01 to 03",
@@ -71,5 +71,5 @@
       "last_updated_utc": "2026-12-25T01:07:39Z"
     }
   ],
-  "recent_fetched_at": "2026-12-25T15:25:39.504698+00:00"
+  "recent_fetched_at": "2026-12-25T16:30:40.536298+00:00"
 }
