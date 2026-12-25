@@ -59,7 +59,7 @@
       "status": "To Be Determined"
     }
   ],
-  "recent_attempted_at": "2026-12-25T00:45:45.713790+00:00",
+  "recent_attempted_at": "2026-12-25T01:50:36.145225+00:00",
   "recent_launches": [
     {
       "name": "Long March 2C | Yaogan 51-01 to 03",
@@ -68,7 +68,7 @@
       "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
       "location": "Xichang Satellite Launch Center, People's Republic of China",
       "provider": "China Aerospace Science and Technology Corporation",
-      "last_updated_utc": "2026-12-24T15:15:11Z"
+      "last_updated_utc": "2026-12-25T01:07:39Z"
     },
     {
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -80,5 +80,5 @@
       "last_updated_utc": "2026-12-23T23:38:57Z"
     }
   ],
-  "recent_fetched_at": "2026-12-25T00:45:45.713790+00:00"
+  "recent_fetched_at": "2026-12-25T01:50:36.145225+00:00"
 }
