@@ -59,7 +59,7 @@
       "status": "To Be Determined"
     }
   ],
-  "recent_attempted_at": "2026-12-25T17:35:38.070343+00:00",
+  "recent_attempted_at": "2026-12-25T18:35:46.524468+00:00",
   "recent_launches": [
     {
       "name": "Long March 2C | Yaogan 51-01 to 03",
@@ -71,5 +71,5 @@
       "last_updated_utc": "2026-12-25T01:07:39Z"
     }
   ],
-  "recent_fetched_at": "2026-12-25T17:35:38.070343+00:00"
+  "recent_fetched_at": "2026-12-25T18:35:46.524468+00:00"
 }
