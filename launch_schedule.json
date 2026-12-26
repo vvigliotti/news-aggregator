@@ -1,15 +1,7 @@
 {
-  "fetched_at": "2026-12-26T11:10:32.806009+00:00",
-  "attempted_at": "2026-12-26T11:10:32.806009+00:00",
+  "fetched_at": "2026-12-26T12:10:47.376492+00:00",
+  "attempted_at": "2026-12-26T12:10:47.376492+00:00",
   "launches": [
-    {
-      "name": "Long March 4B | Unknown Payload",
-      "when": "Dec 26, 2026 11:32 UTC",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "pad": "Launch Area 94 (SLS-2 / 603)",
-      "loc": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "status": "Go for Launch"
-    },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "when": "Dec 26, 2026 19:18 UTC",
@@ -49,18 +41,28 @@
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch"
+    }
+  ],
+  "recent_attempted_at": "2026-12-26T12:10:47.564005+00:00",
+  "recent_launches": [
+    {
+      "name": "Long March 4B | Unknown Payload",
+      "reported_net_utc": "2026-12-26T11:40:00+00:00",
+      "status": "Go for Launch",
+      "status_detail": "Current T-0 confirmed by official or reliable sources.",
+      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "last_updated_utc": "2026-12-19T10:26:05Z"
     },
     {
       "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-      "when": "Dec 31, 2026 00:00 UTC",
+      "reported_net_utc": "2026-12-26T05:30:00+00:00",
+      "status": "Launch Successful",
+      "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+      "location": "Plesetsk Cosmodrome, Russian Federation",
       "provider": "Russian Space Forces",
-      "pad": "Unknown Pad",
-      "loc": "Plesetsk Cosmodrome, Russian Federation",
-      "status": "To Be Determined"
-    }
-  ],
-  "recent_attempted_at": "2026-12-26T11:10:32.968472+00:00",
-  "recent_launches": [
+      "last_updated_utc": "2026-12-26T11:26:51Z"
+    },
     {
       "name": "Long March 2C | Yaogan 51-01 to 03",
       "reported_net_utc": "2026-12-24T14:27:00+00:00",
@@ -71,5 +73,5 @@
       "last_updated_utc": "2026-12-25T01:07:39Z"
     }
   ],
-  "recent_fetched_at": "2026-12-26T11:10:32.968472+00:00"
+  "recent_fetched_at": "2026-12-26T12:10:47.564005+00:00"
 }
