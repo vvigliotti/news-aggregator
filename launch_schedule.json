@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-26T12:10:47.376492+00:00",
-  "attempted_at": "2026-12-26T12:10:47.376492+00:00",
+  "fetched_at": "2026-12-26T13:15:35.627248+00:00",
+  "attempted_at": "2026-12-26T13:15:35.627248+00:00",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -43,16 +43,16 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-26T12:10:47.564005+00:00",
+  "recent_attempted_at": "2026-12-26T13:15:35.891047+00:00",
   "recent_launches": [
     {
-      "name": "Long March 4B | Unknown Payload",
+      "name": "Long March 4B | Yaogan 56-04 to 09",
       "reported_net_utc": "2026-12-26T11:40:00+00:00",
-      "status": "Go for Launch",
-      "status_detail": "Current T-0 confirmed by official or reliable sources.",
+      "status": "Launch Successful",
+      "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
       "location": "Jiuquan Satellite Launch Center, People's Republic of China",
       "provider": "China Aerospace Science and Technology Corporation",
-      "last_updated_utc": "2026-12-19T10:26:05Z"
+      "last_updated_utc": "2026-12-26T12:31:36Z"
     },
     {
       "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
@@ -73,5 +73,5 @@
       "last_updated_utc": "2026-12-25T01:07:39Z"
     }
   ],
-  "recent_fetched_at": "2026-12-26T12:10:47.564005+00:00"
+  "recent_fetched_at": "2026-12-26T13:15:35.891047+00:00"
 }
