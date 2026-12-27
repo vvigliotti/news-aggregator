@@ -1,10 +1,10 @@
 {
   "date": "2026-12-27",
-  "summary": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk conducted a spacewalk on Sunday, December 27, removing a failed pump module on the International Space Station and installing a spare to help restore the station's second cooling loop, leaving one final spacewalk needed to complete the work. In policy developments, a presidential commission submitted its report proposing recommendations across nine key areas for a Space Academy, meeting a 120-day deadline established by an August 28 executive order from President Trump. Global launch activity includes Rocket Lab launching an Electron rocket with the BlackSky Gen-3 7 payload from Mahia Peninsula, New Zealand, on December 27, and China Rocket Co. Ltd. launching a Smart Dragon 3 rocket carrying Geely Constellation Group 07 from the Haiyang Oriental Spaceport. On December 26, SpaceX launched a Falcon 9 rocket with Starlink Group 15-21 from Vandenberg Space Force Base, China Aerospace Science and Technology Corporation launched a Long March 4B with Yaogan 56-04 to 09 from Jiuquan Satellite Launch Center, and the Russian Space Forces launched a Soyuz 2.1b/Fregat carrying Kosmos 2626? (EKS 7/Tundra 7) from Plesetsk Cosmodrome; Launch Library 2 reports that each vehicle successfully inserted its payload into target orbit. Looking ahead, Avio S.p.A is scheduled to launch a Vega-C rocket carrying the IRIDE 1 mission from the Guiana Space Centre on December 28, 2026, at 09:44 UTC.",
-  "article_count": 12,
+  "summary": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk completed a spacewalk on Sunday, December 27, removing a failed pump module from the International Space Station and bolting a spare into place. One additional spacewalk is required to finish restoring the station's second cooling loop. In recent orbital launch activity, Rocket Lab launched an Electron rocket carrying the BlackSky Gen-3 7 payload from New Zealand's Mahia Peninsula on December 27 at 13:56 UTC, following a Smart Dragon 3 launch by China Rocket Co. Ltd. carrying Geely Constellation Group 07 from the Haiyang Oriental Spaceport earlier that day. These missions follow three successful launches on December 26: a SpaceX Falcon 9 carrying Starlink Group 15-21 from Vandenberg Space Force Base, a Chinese Long March 4B carrying Yaogan 56-04 through 09 from Jiuquan, and a Russian Soyuz 2.1b/Fregat carrying Kosmos 2626? (EKS 7/Tundra 7) from Plesetsk Cosmodrome. On the policy front, a Presidential Commission submitted its Space Academy report following an August executive order directing recommendations across nine key areas. Looking ahead, Avio S.p.A is scheduled to launch a Vega-C rocket carrying the IRIDE 1 mission from the Guiana Space Centre on December 28 at 09:44 UTC.",
+  "article_count": 10,
   "quota_day": "2026-12-27",
-  "requests_today": 7,
-  "last_attempt_at": "2026-12-27T20:20:37+00:00",
-  "generated_at": "2026-12-27T20:20:56+00:00",
-  "input_hash": "c533c5955abbc836972e7ba34a347d3490b626d8844c46a3436b7c1c5a647067"
+  "requests_today": 8,
+  "last_attempt_at": "2026-12-27T22:00:37+00:00",
+  "generated_at": "2026-12-27T22:01:10+00:00",
+  "input_hash": "1f921fb2b3a1539b3e310b77fd8205aea56ffa3fc7e0360f4d3dd8725ff7bcec"
 }
