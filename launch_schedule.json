@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-27T13:21:10.393480+00:00",
-  "attempted_at": "2026-12-27T13:21:10.393480+00:00",
+  "fetched_at": "2026-12-27T14:25:31.806765+00:00",
+  "attempted_at": "2026-12-27T14:25:31.806765+00:00",
   "launches": [
     {
       "name": "Vega-C | IRIDE 1",
@@ -27,16 +27,16 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-27T13:21:10.699469+00:00",
+  "recent_attempted_at": "2026-12-27T14:25:33.169704+00:00",
   "recent_launches": [
     {
       "name": "Electron | BlackSky Gen-3 7",
-      "reported_net_utc": "2026-12-27T12:45:00+00:00",
-      "status": "Go for Launch",
-      "status_detail": "Current T-0 confirmed by official or reliable sources.",
+      "reported_net_utc": "2026-12-27T13:56:00+00:00",
+      "status": "Launch in Flight",
+      "status_detail": "The launch vehicle has lifted off from the launchpad.",
       "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "provider": "Rocket Lab",
-      "last_updated_utc": "2026-12-27T11:33:36Z"
+      "last_updated_utc": "2026-12-27T14:02:21Z"
     },
     {
       "name": "Smart Dragon 3 | Geely Constellation Group 07",
@@ -75,5 +75,5 @@
       "last_updated_utc": "2026-12-26T21:09:07Z"
     }
   ],
-  "recent_fetched_at": "2026-12-27T13:21:10.699469+00:00"
+  "recent_fetched_at": "2026-12-27T14:25:33.169704+00:00"
 }
