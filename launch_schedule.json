@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-27T17:35:35.548502+00:00",
-  "attempted_at": "2026-12-27T17:35:35.548502+00:00",
+  "fetched_at": "2026-12-27T18:35:36.368090+00:00",
+  "attempted_at": "2026-12-27T18:35:36.368090+00:00",
   "launches": [
     {
       "name": "Vega-C | IRIDE 1",
@@ -27,7 +27,7 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-27T17:35:35.733893+00:00",
+  "recent_attempted_at": "2026-12-27T18:35:36.616598+00:00",
   "recent_launches": [
     {
       "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
@@ -75,5 +75,5 @@
       "last_updated_utc": "2026-12-26T21:09:07Z"
     }
   ],
-  "recent_fetched_at": "2026-12-27T17:35:35.733893+00:00"
+  "recent_fetched_at": "2026-12-27T18:35:36.616598+00:00"
 }
