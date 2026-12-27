@@ -1,10 +1,10 @@
 {
   "date": "2026-12-27",
-  "summary": "Global launch operations have seen a surge in activity, including China Rocket Co.'s successful Smart Dragon 3 launch carrying Geely Constellation Group 07 from Haiyang Oriental Spaceport, SpaceX's successful Falcon 9 launch of Starlink Group 15-21 from Vandenberg Space Force Base, CASC's successful Long March 4B deployment of the Yaogan 56-04 through 09 payload from Jiuquan Satellite Launch Center, and the Russian Space Forces' successful Soyuz 2.1b/Fregat launch carrying Kosmos 2626 from Plesetsk Cosmodrome. Aboard the International Space Station, two astronauts are preparing to conduct a second spacewalk on Sunday to continue replacing a failed cooling pump on the orbiting laboratory. In space policy, a Presidential Commission has submitted its Space Academy recommendations report following an executive order issued 120 days prior, according to NASA Administrator Jared Isaacman. In deep space astronomy and technology developments, researchers led by Shuowen Jin confirmed two intensely star-forming, dust-obscured galaxies—AzTECC63 and S2COS-84—dating to the universe's first billion years, while engineers have built a self-burrowing subsurface and undersea probe inspired by fictional sandworms. Looking ahead, Rocket Lab is scheduled to launch an Electron rocket carrying the BlackSky Gen-3 7 payload from Launch Complex 1 in New Zealand on December 27, 2026, at 12:15 UTC.",
-  "article_count": 15,
+  "summary": "Two astronauts aboard the International Space Station are taking a second spacewalk on December 27, 2026, to replace a failed cooling pump and continue restoring the orbiting laboratory's cooling system. In recent orbital deployment activity, China Rocket Co. Ltd. successfully launched a Smart Dragon 3 rocket carrying the Geely Constellation Group 07 payloads from the Haiyang Oriental Spaceport at 00:51 UTC on December 27. This follows a series of successful launches on December 26, including SpaceX's Falcon 9 launch of Starlink Group 15-21 from Vandenberg Space Force Base, China Aerospace Science and Technology Corporation's Long March 4B launch of Yaogan 56-04 to 09 from Jiuquan Satellite Launch Center, and a Russian Space Forces Soyuz 2.1b/Fregat mission carrying Kosmos 2626 from the Plesetsk Cosmodrome. In civil and policy news, a presidential commission has submitted its Space Academy recommendations report pursuant to an August executive order, as highlighted by NASA Administrator Jared Isaacman. In astronomy, researchers led by Shuowen Jin confirmed the discovery of two exceptionally luminous, dust-obscured galaxies, AzTECC63 and S2COS-84, which were actively forming stars within the universe's first billion years. Looking ahead, Avio S.p.A is scheduled to launch a Vega-C rocket carrying the IRIDE 1 mission from the Guiana Space Centre on December 28, 2026, at 09:44 UTC.",
+  "article_count": 14,
   "quota_day": "2026-12-27",
-  "requests_today": 1,
-  "last_attempt_at": "2026-12-27T11:00:56+00:00",
-  "generated_at": "2026-12-27T07:25:59+00:00",
-  "input_hash": "c51c95f25c31416b1acb206b25b9b7a1a08bcef0f3c891807a2001f2b42e06b3"
+  "requests_today": 2,
+  "last_attempt_at": "2026-12-27T12:35:35+00:00",
+  "generated_at": "2026-12-27T12:36:01+00:00",
+  "input_hash": "dd1245bce36895c9a55e643f780838110a2e48a6b239d5d62fdd0373f8c9556d"
 }
