@@ -2,9 +2,9 @@
   "date": "2026-12-27",
   "summary": "Global launch operations have seen a surge in activity, including China Rocket Co.'s successful Smart Dragon 3 launch carrying Geely Constellation Group 07 from Haiyang Oriental Spaceport, SpaceX's successful Falcon 9 launch of Starlink Group 15-21 from Vandenberg Space Force Base, CASC's successful Long March 4B deployment of the Yaogan 56-04 through 09 payload from Jiuquan Satellite Launch Center, and the Russian Space Forces' successful Soyuz 2.1b/Fregat launch carrying Kosmos 2626 from Plesetsk Cosmodrome. Aboard the International Space Station, two astronauts are preparing to conduct a second spacewalk on Sunday to continue replacing a failed cooling pump on the orbiting laboratory. In space policy, a Presidential Commission has submitted its Space Academy recommendations report following an executive order issued 120 days prior, according to NASA Administrator Jared Isaacman. In deep space astronomy and technology developments, researchers led by Shuowen Jin confirmed two intensely star-forming, dust-obscured galaxies—AzTECC63 and S2COS-84—dating to the universe's first billion years, while engineers have built a self-burrowing subsurface and undersea probe inspired by fictional sandworms. Looking ahead, Rocket Lab is scheduled to launch an Electron rocket carrying the BlackSky Gen-3 7 payload from Launch Complex 1 in New Zealand on December 27, 2026, at 12:15 UTC.",
   "article_count": 15,
-  "quota_day": "2026-12-26",
-  "requests_today": 15,
-  "last_attempt_at": "2026-12-27T07:25:41+00:00",
+  "quota_day": "2026-12-27",
+  "requests_today": 1,
+  "last_attempt_at": "2026-12-27T11:00:56+00:00",
   "generated_at": "2026-12-27T07:25:59+00:00",
   "input_hash": "c51c95f25c31416b1acb206b25b9b7a1a08bcef0f3c891807a2001f2b42e06b3"
 }
