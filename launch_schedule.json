@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-27T00:55:36.815557+00:00",
-  "attempted_at": "2026-12-27T00:55:36.815557+00:00",
+  "fetched_at": "2026-12-27T01:55:46.955296+00:00",
+  "attempted_at": "2026-12-27T01:55:46.955296+00:00",
   "launches": [
     {
       "name": "Electron | BlackSky Gen-3 7",
@@ -35,16 +35,16 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-27T00:55:36.970222+00:00",
+  "recent_attempted_at": "2026-12-27T01:55:47.237918+00:00",
   "recent_launches": [
     {
-      "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-      "reported_net_utc": "2026-12-27T00:50:00+00:00",
-      "status": "Go for Launch",
-      "status_detail": "Current T-0 confirmed by official or reliable sources.",
+      "name": "Smart Dragon 3 | Geely Constellation Group 07",
+      "reported_net_utc": "2026-12-27T00:51:00+00:00",
+      "status": "Launch Successful",
+      "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
       "location": "Haiyang Oriental Spaceport",
       "provider": "China Rocket Co. Ltd.",
-      "last_updated_utc": "2026-12-22T05:14:11Z"
+      "last_updated_utc": "2026-12-27T01:44:43Z"
     },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -74,5 +74,5 @@
       "last_updated_utc": "2026-12-26T21:09:07Z"
     }
   ],
-  "recent_fetched_at": "2026-12-27T00:55:36.970222+00:00"
+  "recent_fetched_at": "2026-12-27T01:55:47.237918+00:00"
 }
