@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-28T16:25:41.354256+00:00",
-  "attempted_at": "2026-12-28T16:25:41.354256+00:00",
+  "fetched_at": "2026-12-28T17:30:35.639993+00:00",
+  "attempted_at": "2026-12-28T17:30:35.639993+00:00",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | USSF-494",
@@ -19,16 +19,16 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-28T16:25:41.925374+00:00",
+  "recent_attempted_at": "2026-12-28T17:30:35.938982+00:00",
   "recent_launches": [
     {
       "name": "Vega-C | IRIDE 1",
       "reported_net_utc": "2026-12-28T09:44:25+00:00",
-      "status": "Launch in Flight",
-      "status_detail": "Launch in Flight",
+      "status": "Launch Successful",
+      "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
       "location": "Guiana Space Centre, French Guiana",
       "provider": "Avio S.p.A",
-      "last_updated_utc": "2026-12-28T11:56:07Z"
+      "last_updated_utc": "2026-12-28T16:46:13Z"
     },
     {
       "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
@@ -58,5 +58,5 @@
       "last_updated_utc": "2026-12-26T23:58:59Z"
     }
   ],
-  "recent_fetched_at": "2026-12-28T16:25:41.925374+00:00"
+  "recent_fetched_at": "2026-12-28T17:30:35.938982+00:00"
 }
