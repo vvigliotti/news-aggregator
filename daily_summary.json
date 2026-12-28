@@ -3,8 +3,8 @@
   "summary": "NASA rolled out the Artemis III Space Launch System rocket short stack to Launch Pad 39B at Kennedy Space Center on December 28 for a tanking test to inspect for potential hydrogen leaks. Aboard the International Space Station, NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk completed a spacewalk on December 27, removing a failed coolant pump module and installing a spare to partially restore the orbiting laboratory's second cooling loop, with one additional spacewalk required to finish repairs. In global launch activity, Avio's Vega-C rocket carrying the IRIDE 1 mission launched from the Guiana Space Centre on December 28 and reached flight status, following successful orbital insertions on December 27 by Rocket Lab's Electron rocket carrying BlackSky Gen-3 7 and China Rocket Co.'s Smart Dragon 3 carrying Geely Constellation Group 07. In astronomy news, observations from the James Webb Space Telescope enabled University of Tokyo researchers to identify \"Red Eyes,\" two faint red objects separated by roughly 150 parsecs inside an early galaxy observed 700 million years after the Big Bang, while NASA released Webb images detailing the star cluster NGC 602 in the Small Magellanic Cloud. In computational astrophysics, researchers utilizing artificial intelligence agents developed a winning machine learning model to analyze deep-space images in a major cosmology competition. Looking ahead, SpaceX is scheduled to launch the USSF-494 mission aboard a Falcon 9 rocket from Vandenberg Space Force Base on December 30 at 01:20 UTC.",
   "article_count": 24,
   "quota_day": "2026-12-28",
-  "requests_today": 5,
-  "last_attempt_at": "2026-12-28T15:50:38+00:00",
+  "requests_today": 6,
+  "last_attempt_at": "2026-12-28T17:20:39+00:00",
   "generated_at": "2026-12-28T15:51:04+00:00",
   "input_hash": "bb47700f0983a0188c64143796021790009ae0515d88a01fc04db3f2769112da"
 }
