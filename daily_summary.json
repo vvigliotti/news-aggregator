@@ -1,10 +1,10 @@
 {
   "date": "2026-12-28",
-  "summary": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk completed a spacewalk aboard the International Space Station on Sunday, December 27, successfully removing a failed coolant pump module and bolting a spare into place to help restore the station's second cooling loop. One additional spacewalk will be needed to complete the restoration. In space policy developments, a presidential commission has submitted its recommendations regarding a proposed Space Academy in response to an August 28 executive order, according to NASA Administrator Jared Isaacman. Additionally, several orbital launch missions were reported as successful by Launch Library 2: Rocket Lab launched an Electron rocket carrying the BlackSky Gen-3 7 payload from the Mahia Peninsula in New Zealand on December 27, while China Rocket Co. Ltd. launched a Smart Dragon 3 rocket carrying Geely Constellation Group 07 from the Haiyang Oriental Spaceport on the same day. These follow December 26 operations, which included SpaceX launching a Falcon 9 rocket with Starlink Group 15-21 from Vandenberg Space Force Base and the China Aerospace Science and Technology Corporation launching a Long March 4B rocket carrying Yaogan 56-04 through 09 from the Jiuquan Satellite Launch Center. Looking ahead, SpaceX is scheduled to launch a Falcon 9 rocket carrying the USSF-494 mission from Vandenberg Space Force Base on December 30, 2026, at 01:20 UTC.",
-  "article_count": 13,
+  "summary": "NASA is rolling out its short stack Artemis III Space Launch System rocket to the launch pad on December 28 to perform a fueling test to check for hydrogen leaks. Aboard the International Space Station, NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk conducted a second spacewalk on Sunday, December 27, removing a failed pump module and bolting a spare in its place. The excursion partially restored the station's cooling system, with one additional spacewalk needed to fully restore the second cooling loop. In launch operations, Avio's Vega-C lifted off from the Guiana Space Centre on December 28 carrying the IRIDE 1 payload. Recent successful orbital deployments include Rocket Lab's Electron launch of BlackSky Gen-3 7 on December 27, China Rocket Co.'s Smart Dragon 3 carrying Geely Constellation Group 07, SpaceX's Falcon 9 launch of Starlink Group 15-21, and a Long March 4B mission carrying Yaogan 56-04 to 09. In space policy, a presidential commission submitted its recommendations for a Space Academy to NASA Administrator Jared Isaacman following a 120-day directive. Looking ahead, SpaceX is scheduled to launch a Falcon 9 rocket carrying the USSF-494 mission from Vandenberg Space Force Base on December 30 at 01:20 UTC.",
+  "article_count": 15,
   "quota_day": "2026-12-28",
-  "requests_today": 1,
-  "last_attempt_at": "2026-12-28T09:45:32+00:00",
-  "generated_at": "2026-12-28T09:46:47+00:00",
-  "input_hash": "e3a65094fb3d268bd330fa27ee85ebd5b3f86b9070028733e47e2295561cd5b2"
+  "requests_today": 2,
+  "last_attempt_at": "2026-12-28T11:15:39+00:00",
+  "generated_at": "2026-12-28T11:16:08+00:00",
+  "input_hash": "241c456432e28b7269e8f7709a9b189237d3f62058c69c29b508bd929333a53a"
 }
