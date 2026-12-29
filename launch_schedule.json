@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-29T00:50:37.634722+00:00",
-  "attempted_at": "2026-12-29T00:50:37.634722+00:00",
+  "fetched_at": "2026-12-29T01:50:44.270169+00:00",
+  "attempted_at": "2026-12-29T01:50:44.270169+00:00",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | USSF-494",
@@ -19,7 +19,7 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-29T00:50:37.797104+00:00",
+  "recent_attempted_at": "2026-12-29T01:50:44.599233+00:00",
   "recent_launches": [
     {
       "name": "Vega-C | IRIDE 1",
@@ -28,7 +28,7 @@
       "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
       "location": "Guiana Space Centre, French Guiana",
       "provider": "Avio S.p.A",
-      "last_updated_utc": "2026-12-28T16:46:13Z"
+      "last_updated_utc": "2026-12-29T01:27:41Z"
     },
     {
       "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
@@ -38,16 +38,7 @@
       "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "provider": "Rocket Lab",
       "last_updated_utc": "2026-12-28T00:08:24Z"
-    },
-    {
-      "name": "Smart Dragon 3 | Geely Constellation Group 07",
-      "reported_net_utc": "2026-12-27T00:51:00+00:00",
-      "status": "Launch Successful",
-      "status_detail": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-      "location": "Haiyang Oriental Spaceport",
-      "provider": "China Rocket Co. Ltd.",
-      "last_updated_utc": "2026-12-28T00:08:24Z"
     }
   ],
-  "recent_fetched_at": "2026-12-29T00:50:37.797104+00:00"
+  "recent_fetched_at": "2026-12-29T01:50:44.599233+00:00"
 }
