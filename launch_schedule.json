@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-29T14:30:47.619532+00:00",
-  "attempted_at": "2026-12-29T14:30:47.619532+00:00",
+  "fetched_at": "2026-12-29T15:35:39.481592+00:00",
+  "attempted_at": "2026-12-29T15:35:39.481592+00:00",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | USSF-494",
@@ -19,7 +19,7 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-29T14:30:47.901486+00:00",
+  "recent_attempted_at": "2026-12-29T15:35:39.988960+00:00",
   "recent_launches": [
     {
       "name": "Vega-C | IRIDE 1",
@@ -31,5 +31,5 @@
       "last_updated_utc": "2026-12-29T01:27:41Z"
     }
   ],
-  "recent_fetched_at": "2026-12-29T14:30:47.901486+00:00"
+  "recent_fetched_at": "2026-12-29T15:35:39.988960+00:00"
 }
