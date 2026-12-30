@@ -1,17 +1,8 @@
 {
-  "fetched_at": "2026-12-30T19:55:31.801426+00:00",
-  "attempted_at": "2026-12-30T19:55:31.801426+00:00",
-  "launches": [
-    {
-      "name": "Falcon 9 Block 5 | USSF-494",
-      "when": "Jan 04, 2027 00:11 UTC",
-      "provider": "SpaceX",
-      "pad": "Space Launch Complex 4E",
-      "loc": "Vandenberg SFB, CA, USA",
-      "status": "Go for Launch"
-    }
-  ],
-  "recent_attempted_at": "2026-12-30T19:55:32.102921+00:00",
+  "fetched_at": "2026-12-30T20:55:38.705437+00:00",
+  "attempted_at": "2026-12-30T20:55:38.705437+00:00",
+  "launches": [],
+  "recent_attempted_at": "2026-12-30T20:55:38.982527+00:00",
   "recent_launches": [],
-  "recent_fetched_at": "2026-12-30T19:55:32.102921+00:00"
+  "recent_fetched_at": "2026-12-30T20:55:38.982527+00:00"
 }
