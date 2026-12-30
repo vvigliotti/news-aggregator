@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-29T23:55:35.242622+00:00",
-  "attempted_at": "2026-12-29T23:55:35.242622+00:00",
+  "fetched_at": "2026-12-30T00:55:56.609259+00:00",
+  "attempted_at": "2026-12-30T00:55:56.609259+00:00",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -9,9 +9,17 @@
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-494",
+      "when": "Jan 04, 2027 00:11 UTC",
+      "provider": "SpaceX",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA",
+      "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-29T23:55:35.424332+00:00",
+  "recent_attempted_at": "2026-12-30T00:55:56.897272+00:00",
   "recent_launches": [
     {
       "name": "Vega-C | IRIDE 1",
@@ -23,5 +31,5 @@
       "last_updated_utc": "2026-12-29T01:27:41Z"
     }
   ],
-  "recent_fetched_at": "2026-12-29T23:55:35.424332+00:00"
+  "recent_fetched_at": "2026-12-30T00:55:56.897272+00:00"
 }
