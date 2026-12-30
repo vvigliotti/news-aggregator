@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-30T05:10:38.848096+00:00",
-  "attempted_at": "2026-12-30T05:10:38.848096+00:00",
+  "fetched_at": "2026-12-30T06:10:45.726470+00:00",
+  "attempted_at": "2026-12-30T06:10:45.726470+00:00",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -19,7 +19,7 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2026-12-30T05:10:39.136064+00:00",
+  "recent_attempted_at": "2026-12-30T06:10:45.984554+00:00",
   "recent_launches": [
     {
       "name": "Vega-C | IRIDE 1",
@@ -31,5 +31,5 @@
       "last_updated_utc": "2026-12-29T01:27:41Z"
     }
   ],
-  "recent_fetched_at": "2026-12-30T05:10:39.136064+00:00"
+  "recent_fetched_at": "2026-12-30T06:10:45.984554+00:00"
 }
