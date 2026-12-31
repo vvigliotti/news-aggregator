@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T08:30:37.128224+00:00",
+  "fetched_at": "2026-12-31T08:30:40.482151+00:00",
   "opportunities": [
     {
       "notice_id": "24ec83aa9597405abf6f6eb0aef083ac",
@@ -50,16 +50,16 @@
       "relevance_score": 35
     },
     {
-      "notice_id": "30fcfd0b2e8c4e9f8688a7cff0d3cd82",
-      "title": "Sources Sought Notice: Defense, Aerospace & Range Construction — Simplified Acquisition of Base Engineering Requirements (DARC SABER), Vandenberg Space Force Base, CA",
-      "agency": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.SPACE SYSTEMS COMMAND.FA4610 30 CONS PK",
-      "posted_date": "2026-11-30",
-      "response_deadline": "2026-12-16T12:00:00-08:00",
-      "notice_type": "Sources Sought",
-      "solicitation_number": "DARC-SABER",
-      "naics_code": "236220",
-      "link": "https://sam.gov/workspace/contract/opp/30fcfd0b2e8c4e9f8688a7cff0d3cd82/view",
-      "relevance_score": 35
+      "notice_id": "7e8d4d28d6594bedb82665847796ae63",
+      "title": "Voltage and current transducers for electric propulsion testing",
+      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
+      "posted_date": "2026-12-30",
+      "response_deadline": "2026-12-31T15:00:00-06:00",
+      "notice_type": "Solicitation",
+      "solicitation_number": "80NSSC27950851Q",
+      "naics_code": "334515",
+      "link": "https://sam.gov/workspace/contract/opp/7e8d4d28d6594bedb82665847796ae63/view",
+      "relevance_score": 34
     },
     {
       "notice_id": "677a50f890e640b3ba6d25f601e86622",
@@ -74,18 +74,6 @@
       "relevance_score": 34
     },
     {
-      "notice_id": "65e7c736c4264511b9ab135fa5d219b5",
-      "title": "Voltage and current transducers for electric propulsion testing",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
-      "posted_date": "2026-12-18",
-      "response_deadline": "2026-12-28T15:00:00-06:00",
-      "notice_type": "Solicitation",
-      "solicitation_number": "80NSSC27950851Q",
-      "naics_code": "334515",
-      "link": "https://sam.gov/workspace/contract/opp/65e7c736c4264511b9ab135fa5d219b5/view",
-      "relevance_score": 34
-    },
-    {
       "notice_id": "881825ae9f984cf08c661c03ce932c5c",
       "title": "Vulcan Centaur V Upper Stage for Space Launch System",
       "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA MARSHALL SPACE FLIGHT CENTER",
@@ -95,6 +83,18 @@
       "solicitation_number": "80MSFC-VC5-JOFOC",
       "naics_code": "336415",
       "link": "https://sam.gov/workspace/contract/opp/881825ae9f984cf08c661c03ce932c5c/view",
+      "relevance_score": 34
+    },
+    {
+      "notice_id": "4249aa698b3f46a585e79c29dc5e8e37",
+      "title": "NASA MSFC Castor 30B Motor for Space Launch System (SLS)",
+      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA MARSHALL SPACE FLIGHT CENTER",
+      "posted_date": "2026-12-12",
+      "response_deadline": "2026-12-27T09:00:00-06:00",
+      "notice_type": "Special Notice",
+      "solicitation_number": "80MSFC27P0003",
+      "naics_code": "336415",
+      "link": "https://sam.gov/workspace/contract/opp/4249aa698b3f46a585e79c29dc5e8e37/view",
       "relevance_score": 34
     }
   ]
