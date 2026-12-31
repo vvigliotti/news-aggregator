@@ -1,10 +1,10 @@
 {
   "date": "2026-12-31",
-  "summary": "Two astronauts aboard the International Space Station have successfully completed a third spacewalk to replace a failed coolant pump module outside the orbiting laboratory. On Earth, preparations advance for NASA’s Artemis III mission following the rollout of the Space Launch System \"short stack\" rocket to Kennedy Space Center's Launch Pad 39B in Florida on December 28 ahead of a planned tanking test. The United States has also issued a new National Space Security Strategy under executive order to safeguard American and commercial initiatives on the Moon and beyond, though former officials have voiced concerns regarding its competitive rhetoric. On the commercial front, NASA selected X3M Systems for the Program Analysis and Control VI support contract valued at up to $495 million, with five years of task orders set to begin on April 1, 2027.",
-  "article_count": 49,
-  "quota_day": "2026-12-30",
-  "requests_today": 13,
-  "last_attempt_at": "2026-12-31T06:20:40+00:00",
-  "generated_at": "2026-12-31T06:20:55+00:00",
-  "input_hash": "14a8408d319a134c59d1e1b1d9d9f256562b99ac065b85df7d7f7c5ae2bc7f7a"
+  "summary": "In space policy and orbital operations, the U.S. government released its National Space Security Strategy under an executive order aimed at protecting commercial efforts on the Moon, Mars, and beyond, drawing commentary from former officials and outside experts regarding its assertion of American leadership in space. Aboard the International Space Station, two astronauts successfully replaced a failed coolant pump module on December 29, concluding the third of three spacewalks dedicated to repairing the orbital laboratory's cooling system. Meanwhile, at NASA's Kennedy Space Center in Florida, the Space Launch System \"short stack\" rocket for the Artemis III mission rolled out to Launch Pad 39B on December 28. In astronomical developments, researchers discovered two massive radio shells, each spanning roughly 372,000 light-years, surrounding the elliptical galaxy LEDA 217397, offering new clues into the origin of odd radio circles. Scientists also introduced a \"hot-dust clock\" model to map the evolutionary stages of luminous quasars, confirmed a moderately eccentric orbit for the forming protoplanet WISPIT 2b, doubled the known count of transiting exocomet systems, and analyzed GNSS tracking data from the NinjaSat CubeSat to demonstrate how solar extreme ultraviolet radiation and geomagnetic storms impact Earth's thermosphere and satellite motion.",
+  "article_count": 39,
+  "quota_day": "2026-12-31",
+  "requests_today": 1,
+  "last_attempt_at": "2026-12-31T10:55:40+00:00",
+  "generated_at": "2026-12-31T10:56:03+00:00",
+  "input_hash": "a5317f3412e9905443eb1398f65bb8afa3f5670232fe3da74f81f6632afec354"
 }
