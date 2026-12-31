@@ -1,10 +1,10 @@
 {
   "date": "2026-12-31",
-  "summary": "NASA’s Artemis III Space Launch System rocket has rolled out to Launch Complex 39B at Kennedy Space Center in its short-stack configuration—consisting of its core stage and twin solid rocket boosters—to conduct a tanking test ahead of its low Earth orbit rendezvous and docking test mission. Aboard the International Space Station, two astronauts successfully completed the third of three spacewalks on December 29, installing a new cooling pump module outside the orbital complex. In astrophysics, observations from the James Webb Space Telescope revealed a massive early galaxy, RUBIES-166691, forming nearly half of its stars within an unexpected outer ring structure, while NASA's OSIRIS-APEX spacecraft analyzed sunlight glinting off Earth's oceans to refine techniques for identifying habitable exoplanets. In defense space initiatives, DARPA announced a new effort exploring asteroid mining to produce rocket propellant, following the recent release of a U.S. National Space Security Strategy aimed at protecting commercial operations on the Moon and Mars. Looking ahead, skywatchers in January 2027 will be able to view the Quadrantid meteor shower alongside comet Encke, a supermoon, and Venus near the crescent Moon.",
-  "article_count": 49,
+  "summary": "NASA rolled out the Artemis III Space Launch System rocket in its short stack configuration to Launch Complex 39B at Kennedy Space Center on December 28, preparing for countdown tanking tests ahead of a mission that will send NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio, and European Space Agency astronaut Luca Parmitano to perform low Earth orbit rendezvous and docking demonstrations. Orbiting above, two astronauts aboard the International Space Station successfully completed the installation of a replacement cooling pump during a recent spacewalk. In military space initiatives, DARPA launched an effort exploring asteroid mining for rocket propellant to increase the feasibility of extended space travel, while the administration released President Donald Trump's National Space Security Strategy aimed at protecting commercial ventures on the Moon and Mars. In space science, NASA's OSIRIS-APEX spacecraft observed sunlight glinting off Earth's oceans as a stand-in practice to refine search methods for habitable exoplanets. Concurrently, astronomers analyzing James Webb Space Telescope data discovered an unexpected outer ring of star formation in RUBIES-166691, a massive galaxy from the cosmic dawn, and researchers identified two giant 114-kiloparsec radio shells around elliptical galaxy LEDA 217397 that offer clues to the origin of odd radio circles. Looking ahead to early January 2027, skywatchers can expect the Quadrantid meteor shower, a supermoon, Venus appearing near the crescent Moon, and opportunities to view comet Encke.",
+  "article_count": 46,
   "quota_day": "2026-12-31",
-  "requests_today": 6,
-  "last_attempt_at": "2026-12-31T18:40:52+00:00",
-  "generated_at": "2026-12-31T18:41:18+00:00",
-  "input_hash": "453cd0e62e718582cf0caa9d6d06845117c39134572fe116bb76e6bb40911422"
+  "requests_today": 7,
+  "last_attempt_at": "2026-12-31T20:15:32+00:00",
+  "generated_at": "2026-12-31T20:16:55+00:00",
+  "input_hash": "9fb38f35dc7ba2b41d491e29de28f5775574885a1804dab5dfc904b6b052e98e"
 }
