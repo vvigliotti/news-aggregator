@@ -1,10 +1,10 @@
 {
   "date": "2027-01-02",
-  "summary": "President Donald J. Trump signed the bipartisan NASA Authorization Act into law on December 30, 2026, establishing policy direction and authorizing funding levels for fiscal year 2027 to advance national space priorities, including human lunar exploration and the creation of a Space Academy. In support of upcoming lunar operations, NASA rolled out the Artemis III Space Launch System short stack, consisting of the core stage and twin solid rocket boosters, from the Vehicle Assembly Building to Launch Complex 39B at Kennedy Space Center on December 28. In defense space initiatives, DARPA has begun exploring asteroid mining to produce rocket propellant for more practical long-distance travel, while the U.S. Space Force anticipates increased congressional oversight entering the new year. On the scientific front, NASA's OSIRIS-APEX mission observed Earth to practice identifying signatures of habitable exoplanets, and astronomers utilizing the James Webb Space Telescope revealed that the distant early galaxy RUBIES-166691 is generating nearly half of its new stars within an unexpected outer ring structure. Looking ahead, SpaceX is scheduled to launch a Falcon 9 Block 5 rocket carrying the Amazon Leo (LF-05) payload from Space Launch Complex 40 at Cape Canaveral Space Force Station on January 7, 2027.",
-  "article_count": 28,
+  "summary": "President Donald J. Trump signed the bipartisan NASA Authorization Act into law on December 30, 2026, reauthorizing the agency and establishing legislative funding guidelines for fiscal year 2027. The legislation advances national space exploration priorities, including crewed lunar missions, and directs the establishment of a Space Academy. Following the enactment, NASA Administrator Jared Isaacman addressed the agency workforce to set objectives for the year ahead. Ground operations for deep space exploration also progressed as NASA rolled out the Space Launch System rocket for Artemis III in its short stack configuration—comprising the core stage and twin solid rocket boosters—from the Vehicle Assembly Building to Launch Complex 39B at Kennedy Space Center on December 28. In space technology and science, DARPA initiated research into mining asteroid materials for rocket propellant to enhance long-duration space operations, while NASA's OSIRIS-APEX spacecraft conducted observations of sunlight reflecting off Earth's oceans to test methods for detecting habitable exoplanets. Looking ahead, SpaceX is scheduled to launch a Falcon 9 Block 5 rocket carrying the Amazon Leo (LF-05) mission from Space Launch Complex 40 at Cape Canaveral Space Force Station on January 7, 2027.",
+  "article_count": 26,
   "quota_day": "2027-01-02",
-  "requests_today": 3,
-  "last_attempt_at": "2027-01-02T11:30:32+00:00",
-  "generated_at": "2027-01-02T11:31:17+00:00",
-  "input_hash": "c74bd149784eebf07780a94f98dfe1f0f499868913f8443d78bdca425a981160"
+  "requests_today": 4,
+  "last_attempt_at": "2027-01-02T13:00:32+00:00",
+  "generated_at": "2027-01-02T13:00:49+00:00",
+  "input_hash": "d7a3ef13e6fd224e8c1dc8b0c9e598ad029cd81e59700c4c04d99d80920cfd84"
 }
