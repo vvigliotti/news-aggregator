@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2027-01-02T03:35:42.670165+00:00",
-  "attempted_at": "2027-01-02T03:35:42.670165+00:00",
+  "fetched_at": "2027-01-02T04:40:30.458015+00:00",
+  "attempted_at": "2027-01-02T04:40:30.458015+00:00",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
@@ -19,7 +19,7 @@
       "status": "Go for Launch"
     }
   ],
-  "recent_attempted_at": "2027-01-02T03:35:42.899650+00:00",
+  "recent_attempted_at": "2027-01-02T04:40:30.613294+00:00",
   "recent_launches": [],
-  "recent_fetched_at": "2027-01-02T03:35:42.899650+00:00"
+  "recent_fetched_at": "2027-01-02T04:40:30.613294+00:00"
 }
